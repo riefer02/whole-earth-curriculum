@@ -35,7 +35,7 @@
   <rect x="100" y="300" width="312" height="140" rx="12" fill="#ffffff" stroke="#e0a458" stroke-width="3"/>
   <text x="256" y="330" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#2b3a42">800 + 100 + 120 + 15</text>
   <text x="256" y="364" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#4f6d7a">Add the parts:</text>
-  <text x="256" y="410" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="#e0a458">23 × 45 = 1,035</text>
+  <text x="256" y="410" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="#8a5a1a">23 × 45 = 1,035</text>
 
   <text x="256" y="466" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#4f6d7a">A rectangle is a multiplication you can see.</text>
 </svg>

@@ -17,7 +17,7 @@
   <!-- How bubble -->
   <g>
     <path d="M282 96 Q282 72 320 72 L368 72 Q406 72 406 96 L406 118 Q406 142 368 142 L336 142 L320 164 L328 142 L324 142 Q282 142 282 118 Z" fill="#ffffff" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
-    <text x="344" y="114" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#7a9e7e">How?</text>
+    <text x="344" y="114" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#436b47">How?</text>
   </g>
 
   <!-- Child: one soft silhouette, limbs with weight -->

@@ -6,23 +6,23 @@
   <!-- chain boxes -->
   <rect x="24" y="150" width="78" height="80" rx="8" fill="#6b93b6" opacity="0.45" stroke="#2b3a42" stroke-width="2"/>
   <text x="63" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#222222">mine</text>
-  <text x="63" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#4f6d7a">raw material</text>
+  <text x="63" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#33505f">raw material</text>
 
   <rect x="126" y="150" width="78" height="80" rx="8" fill="#7a9e7e" opacity="0.45" stroke="#2b3a42" stroke-width="2"/>
   <text x="165" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#222222">factory</text>
-  <text x="165" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#4f6d7a">make it</text>
+  <text x="165" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#3d5a68">make it</text>
 
   <rect x="228" y="150" width="78" height="80" rx="8" fill="#e0a458" opacity="0.45" stroke="#2b3a42" stroke-width="2"/>
   <text x="267" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#222222">ship</text>
-  <text x="267" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#4f6d7a">move it</text>
+  <text x="267" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#3d5a68">move it</text>
 
   <rect x="330" y="150" width="78" height="80" rx="8" fill="#6b93b6" opacity="0.45" stroke="#2b3a42" stroke-width="2"/>
   <text x="369" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#222222">shop</text>
-  <text x="369" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#4f6d7a">sell it</text>
+  <text x="369" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#33505f">sell it</text>
 
   <rect x="432" y="150" width="60" height="80" rx="8" fill="#7a9e7e" opacity="0.45" stroke="#2b3a42" stroke-width="2"/>
   <text x="462" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#222222">home</text>
-  <text x="462" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#4f6d7a">use it</text>
+  <text x="462" y="206" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#3d5a68">use it</text>
   <!-- arrows -->
   <line x1="102" y1="190" x2="124" y2="190" stroke="#2b3a42" stroke-width="2"/>
   <line x1="204" y1="190" x2="226" y2="190" stroke="#2b3a42" stroke-width="2"/>

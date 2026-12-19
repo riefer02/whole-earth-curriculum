@@ -63,7 +63,7 @@
   <text x="440" y="226" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#222222">la la la</text>
 
   <!-- music note -->
-  <text x="300" y="230" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#e0a458">♪</text>
+  <text x="300" y="230" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#8a5a1a">♪</text>
 
   <!-- mouse in a coat -->
   <g>

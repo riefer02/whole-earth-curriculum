@@ -6,7 +6,7 @@
   <text x="256" y="34" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#2b3a42" font-weight="bold">Two Kinds of Claim</text>
 
   <!-- Top shelf -->
-  <text x="256" y="72" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#6b93b6" font-weight="bold">Evidence claims — how things are</text>
+  <text x="256" y="72" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#375f7d" font-weight="bold">Evidence claims — how things are</text>
   <rect x="40" y="88" width="200" height="58" fill="#6b93b6" fill-opacity="0.2" stroke="#2b3a42" stroke-width="2" rx="6"/>
   <text x="140" y="112" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">Populations change</text>
   <text x="140" y="132" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">over generations</text>

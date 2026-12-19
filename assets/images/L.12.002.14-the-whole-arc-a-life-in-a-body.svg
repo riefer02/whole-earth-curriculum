@@ -25,5 +25,5 @@
   <circle cx="256" cy="256" r="80" fill="#e0a458" opacity="0.4" stroke="#2b3a42" stroke-width="2"/>
   <text x="256" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#222222">one life</text>
   <text x="256" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#222222">in a body</text>
-  <text x="256" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#4f6d7a">write your tying sentence here</text>
+  <text x="256" y="298" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#3d5a68">write your tying sentence here</text>
 </svg>

@@ -93,14 +93,14 @@
     <!-- step 2 -->
     <rect x="116" y="392" width="88" height="92" rx="10" fill="#ffffff" stroke="#2b3a42" stroke-width="2" stroke-opacity="0.4"/>
     <circle cx="160" cy="414" r="13" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
-    <text x="160" y="420" text-anchor="middle" font-size="16" font-weight="bold" fill="#2b3a42">2</text>
+    <text x="160" y="420" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">2</text>
     <text x="160" y="444" text-anchor="middle" font-size="13" fill="#222222">name how</text>
     <text x="160" y="460" text-anchor="middle" font-size="13" fill="#222222">they felt</text>
 
     <!-- step 3 -->
     <rect x="212" y="392" width="88" height="92" rx="10" fill="#ffffff" stroke="#2b3a42" stroke-width="2" stroke-opacity="0.4"/>
     <circle cx="256" cy="414" r="13" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
-    <text x="256" y="420" text-anchor="middle" font-size="16" font-weight="bold" fill="#2b3a42">3</text>
+    <text x="256" y="420" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">3</text>
     <text x="256" y="444" text-anchor="middle" font-size="13" fill="#222222">ask what</text>
     <text x="256" y="460" text-anchor="middle" font-size="13" fill="#222222">would help</text>
 
@@ -114,7 +114,7 @@
     <!-- step 5 -->
     <rect x="404" y="392" width="88" height="92" rx="10" fill="#ffffff" stroke="#2b3a42" stroke-width="2" stroke-opacity="0.4"/>
     <circle cx="448" cy="414" r="13" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
-    <text x="448" y="420" text-anchor="middle" font-size="16" font-weight="bold" fill="#2b3a42">5</text>
+    <text x="448" y="420" text-anchor="middle" font-size="16" font-weight="bold" fill="#222222">5</text>
     <text x="448" y="444" text-anchor="middle" font-size="13" fill="#222222">check</text>
     <text x="448" y="460" text-anchor="middle" font-size="13" fill="#222222">back</text>
   </g>

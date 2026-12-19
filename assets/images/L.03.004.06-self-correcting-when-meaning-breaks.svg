@@ -15,7 +15,7 @@
   <!-- child pausing with question mark -->
   <circle cx="256" cy="230" r="34" fill="#8f5f3d" stroke="#2b3a42" stroke-width="2"/>
   <path d="M210 332 Q204 268 256 268 Q308 268 302 332 Z" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
-  <text x="256" y="176" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="bold" fill="#e0a458">?</text>
+  <text x="256" y="176" text-anchor="middle" font-family="sans-serif" font-size="44" font-weight="bold" fill="#8a5a1a">?</text>
 
   <!-- three steps around the loop -->
   <g font-family="sans-serif" font-size="15" font-weight="bold" fill="#2b3a42">

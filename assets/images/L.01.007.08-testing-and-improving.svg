@@ -10,7 +10,7 @@
   <!-- ===== 1 · build ===== -->
   <g>
     <rect x="22" y="96" width="140" height="310" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-    <text x="92" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#6b93b6">1 · build</text>
+    <text x="92" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#375f7d">1 · build</text>
     <rect x="64" y="252" width="56" height="22" rx="5" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
     <rect x="70" y="228" width="44" height="22" rx="5" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
     <rect x="76" y="204" width="32" height="22" rx="5" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
@@ -27,7 +27,7 @@
   <!-- ===== 2 · test ===== -->
   <g>
     <rect x="186" y="96" width="140" height="310" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-    <text x="256" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#c47a6b">2 · test</text>
+    <text x="256" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#8a4038">2 · test</text>
     <!-- leaning tower -->
     <rect x="228" y="252" width="56" height="22" rx="5" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
     <rect x="240" y="226" width="44" height="22" rx="5" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
@@ -55,8 +55,8 @@
   <!-- ===== 3 · change one thing ===== -->
   <g>
     <rect x="350" y="96" width="140" height="310" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-    <text x="420" y="118" text-anchor="middle" font-family="sans-serif" font-size="16.0" font-weight="bold" fill="#7a9e7e">3 · change</text>
-    <text x="420" y="138" text-anchor="middle" font-family="sans-serif" font-size="16.0" font-weight="bold" fill="#7a9e7e">one thing</text>
+    <text x="420" y="118" text-anchor="middle" font-family="sans-serif" font-size="16.0" font-weight="bold" fill="#436b47">3 · change</text>
+    <text x="420" y="138" text-anchor="middle" font-family="sans-serif" font-size="16.0" font-weight="bold" fill="#436b47">one thing</text>
     <!-- tower with wide base -->
     <rect x="382" y="252" width="76" height="22" rx="5" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
     <rect x="394" y="228" width="52" height="22" rx="5" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>

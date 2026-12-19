@@ -7,7 +7,7 @@
 
   <!-- LEFT COLUMN -->
   <rect x="18" y="70" width="230" height="330" rx="12" fill="#ffffff" stroke="#7a9e7e" stroke-width="2.5"/>
-  <text x="133" y="102" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#7a9e7e">Can lift</text>
+  <text x="133" y="102" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#436b47">Can lift</text>
 
   <g font-family="sans-serif" font-size="14" fill="#2b3a42">
     <g>
@@ -34,7 +34,7 @@
 
   <!-- RIGHT COLUMN -->
   <rect x="264" y="70" width="230" height="330" rx="12" fill="#ffffff" stroke="#6b93b6" stroke-width="2.5"/>
-  <text x="379" y="102" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6b93b6">Can weigh down</text>
+  <text x="379" y="102" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#375f7d">Can weigh down</text>
 
   <g font-family="sans-serif" font-size="14" fill="#2b3a42">
     <g>

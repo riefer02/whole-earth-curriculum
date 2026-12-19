@@ -16,18 +16,18 @@
     <line x1="464" y1="100" x2="478" y2="100"/>
   </g>
   <text x="420" y="180" text-anchor="middle" font-size="14" fill="#222222">sunlight</text>
-  <text x="420" y="196" text-anchor="middle" font-size="12" fill="#4f6d7a">(nonliving)</text>
+  <text x="420" y="196" text-anchor="middle" font-size="12" fill="#3d5a68">(nonliving)</text>
 
   <!-- Water -->
   <rect x="30" y="300" width="452" height="120" fill="#6b93b6" opacity="0.4"/>
   <path d="M30 300 Q70 288 120 300 T210 300 T300 300 T390 300 T482 300" fill="none" stroke="#2b3a42" stroke-width="2"/>
   <text x="120" y="368" text-anchor="middle" font-size="15" fill="#222222">water</text>
-  <text x="120" y="384" text-anchor="middle" font-size="12" fill="#4f6d7a">(nonliving)</text>
+  <text x="120" y="384" text-anchor="middle" font-size="12" fill="#3d5a68">(nonliving)</text>
 
   <!-- Soil -->
   <rect x="30" y="420" width="452" height="50" fill="#7a9e7e" opacity="0.55"/>
   <text x="200" y="452" text-anchor="middle" font-size="15" fill="#222222">soil</text>
-  <text x="200" y="468" text-anchor="middle" font-size="12" fill="#4f6d7a">(nonliving)</text>
+  <text x="200" y="468" text-anchor="middle" font-size="12" fill="#33505f">(nonliving)</text>
 
   <!-- Plant -->
   <g>
@@ -48,7 +48,7 @@
     <path d="M316 406 Q332 452 346 464" fill="none" stroke="#2b3a42" stroke-width="6" stroke-linecap="round"/>
   </g>
   <text x="300" y="434" text-anchor="middle" font-size="15" fill="#222222">frog</text>
-  <text x="300" y="450" text-anchor="middle" font-size="12" fill="#4f6d7a">(living)</text>
+  <text x="300" y="450" text-anchor="middle" font-size="12" fill="#33505f">(living)</text>
 
   <!-- Dependence arrows -->
   <g stroke="#e0a458" stroke-width="3" fill="none">
@@ -66,7 +66,7 @@
   <!-- Adaptation note -->
   <rect x="250" y="234" width="212" height="56" rx="10" fill="#e0a458" opacity="0.25" stroke="#e0a458" stroke-width="2"/>
   <text x="356" y="256" text-anchor="middle" font-size="14" fill="#222222" font-weight="bold">Adaptation</text>
-  <text x="356" y="276" text-anchor="middle" font-size="13" fill="#4f6d7a">Strong legs help the frog leap away.</text>
+  <text x="356" y="276" text-anchor="middle" font-size="13" fill="#3d5a68">Strong legs help the frog leap away.</text>
 
   <!-- Legend arrows -->
   <g stroke="#e0a458" stroke-width="3" fill="none">

@@ -39,7 +39,7 @@
   <text x="256" y="292" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#2b3a42">Repeated addition</text>
   <text x="256" y="330" text-anchor="middle" font-family="sans-serif" font-size="24" fill="#2b3a42">4 + 4 + 4 = 12</text>
   <text x="256" y="374" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#2b3a42">Multiplication</text>
-  <text x="256" y="416" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="#e0a458">3 × 4 = 12</text>
+  <text x="256" y="416" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="bold" fill="#8a5a1a">3 × 4 = 12</text>
 
   <text x="256" y="478" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#4f6d7a">Counting equal groups fast is multiplication.</text>
 </svg>

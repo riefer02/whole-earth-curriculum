@@ -25,21 +25,21 @@
   <!-- Beat markers: clap, clap, pat -->
   <g>
     <circle cx="96" cy="288" r="30" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
-    <text x="96" y="282" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6b93b6">1</text>
+    <text x="96" y="282" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#375f7d">1</text>
     <text x="96" y="300" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#222222">clap</text>
     <path d="M64 270 Q64 256 80 256" fill="none" stroke="#6b93b6" stroke-width="2.5" stroke-linecap="round"/>
     <path d="M128 270 Q128 256 112 256" fill="none" stroke="#6b93b6" stroke-width="2.5" stroke-linecap="round"/>
   </g>
   <g>
     <circle cx="256" cy="288" r="30" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
-    <text x="256" y="282" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6b93b6">2</text>
+    <text x="256" y="282" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#375f7d">2</text>
     <text x="256" y="300" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#222222">clap</text>
     <path d="M224 270 Q224 256 240 256" fill="none" stroke="#6b93b6" stroke-width="2.5" stroke-linecap="round"/>
     <path d="M288 270 Q288 256 272 256" fill="none" stroke="#6b93b6" stroke-width="2.5" stroke-linecap="round"/>
   </g>
   <g>
     <circle cx="416" cy="288" r="30" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
-    <text x="416" y="282" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#7a9e7e">3</text>
+    <text x="416" y="282" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#436b47">3</text>
     <text x="416" y="300" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#222222">pat</text>
     <path d="M384 270 Q384 256 400 256" fill="none" stroke="#7a9e7e" stroke-width="2.5" stroke-linecap="round"/>
     <path d="M448 270 Q448 256 432 256" fill="none" stroke="#7a9e7e" stroke-width="2.5" stroke-linecap="round"/>

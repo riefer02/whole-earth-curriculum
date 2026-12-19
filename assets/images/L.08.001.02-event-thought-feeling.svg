@@ -8,7 +8,7 @@
 
   <!-- EVENT box -->
   <rect x="60" y="76" width="392" height="86" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
-  <text x="82" y="110" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e0a458">EVENT</text>
+  <text x="82" y="110" font-family="sans-serif" font-size="20" font-weight="bold" fill="#8a5a1a">EVENT</text>
   <text x="82" y="142" font-family="sans-serif" font-size="16" fill="#4f6d7a">what actually happened</text>
 
   <line x1="256" y1="162" x2="256" y2="184" stroke="#2b3a42" stroke-width="3"/>
@@ -16,7 +16,7 @@
 
   <!-- THOUGHT box -->
   <rect x="60" y="190" width="392" height="86" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
-  <text x="82" y="224" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e0a458">THOUGHT</text>
+  <text x="82" y="224" font-family="sans-serif" font-size="20" font-weight="bold" fill="#8a5a1a">THOUGHT</text>
   <text x="82" y="256" font-family="sans-serif" font-size="16" fill="#4f6d7a">the story I tell myself about it</text>
 
   <line x1="256" y1="276" x2="256" y2="298" stroke="#2b3a42" stroke-width="3"/>
@@ -24,7 +24,7 @@
 
   <!-- FEELING box -->
   <rect x="60" y="304" width="392" height="86" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
-  <text x="82" y="338" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e0a458">FEELING</text>
+  <text x="82" y="338" font-family="sans-serif" font-size="20" font-weight="bold" fill="#8a5a1a">FEELING</text>
   <text x="82" y="370" font-family="sans-serif" font-size="16" fill="#4f6d7a">what I feel because of that thought</text>
 
   <!-- Caption -->

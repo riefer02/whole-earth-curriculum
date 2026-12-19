@@ -26,7 +26,7 @@
   <!-- adapt row -->
   <rect x="40" y="224" width="432" height="60" rx="8" fill="#e0a458" opacity="0.3" stroke="#2b3a42" stroke-width="2"/>
   <text x="256" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#222222">adapt when life changes:</text>
-  <text x="256" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4f6d7a">injury · season · a move · a busier job · a new stage of life</text>
+  <text x="256" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#3d5a68">injury · season · a move · a busier job · a new stage of life</text>
   <text x="256" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#222222">A plan that bends is a plan you keep.</text>
   <!-- note -->
   <text x="256" y="392" text-anchor="middle" font-family="Arial, sans-serif" font-size="13.5" fill="#4f6d7a">Every body is different — fit the plan to yours, not someone else's.</text>

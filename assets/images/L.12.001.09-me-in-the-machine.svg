@@ -23,5 +23,5 @@
   <!-- keep space -->
   <rect x="90" y="410" width="332" height="72" rx="12" fill="#7a9e7e" opacity="0.25" stroke="#2b3a42" stroke-width="2"/>
   <text x="256" y="438" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#222222">what I keep</text>
-  <text x="256" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4f6d7a">no feed decides this</text>
+  <text x="256" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#3d5a68">no feed decides this</text>
 </svg>

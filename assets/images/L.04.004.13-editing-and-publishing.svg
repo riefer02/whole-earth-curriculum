@@ -21,7 +21,7 @@
   <!-- Published stamp -->
   <g transform="rotate(-14 260 340)">
     <rect x="208" y="316" width="104" height="40" rx="6" fill="none" stroke="#7a9e7e" stroke-width="3"/>
-    <text x="260" y="342" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#7a9e7e">published</text>
+    <text x="260" y="342" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#436b47">published</text>
   </g>
 
   <!-- Checklist -->

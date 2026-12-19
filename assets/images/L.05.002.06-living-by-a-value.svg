@@ -23,7 +23,7 @@
   <path d="M140 292 Q156 276 172 292 Z" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
   <path d="M148 292 Q156 286 164 292" fill="none" stroke="#2b3a42" stroke-width="2"/>
   <!-- question mark -->
-  <text x="156" y="210" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#e0a458">?</text>
+  <text x="156" y="210" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#8a5a1a">?</text>
 
   <!-- arrow between panels -->
   <path d="M250 236 L262 236" stroke="#4f6d7a" stroke-width="3" fill="none"/>

@@ -25,7 +25,7 @@
   <circle cx="330" cy="330" r="70" fill="#6b93b6" opacity="0.55" stroke="#2b3a42" stroke-width="3"/>
   <path d="M290 300 q30 -20 60 0 q-10 30 -40 34 q-24 -6 -20 -34 Z" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
   <text x="330" y="330" text-anchor="middle" font-size="15" fill="#222222">Earth</text>
-  <text x="330" y="352" text-anchor="middle" font-size="13" fill="#4f6d7a">warm + light</text>
+  <text x="330" y="352" text-anchor="middle" font-size="13" fill="#33505f">warm + light</text>
 
   <!-- plant growing in light -->
   <line x1="440" y1="380" x2="440" y2="330" stroke="#7a9e7e" stroke-width="4"/>

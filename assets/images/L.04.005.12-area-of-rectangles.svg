@@ -16,15 +16,15 @@
   </g>
 
   <!-- labels -->
-  <text x="170" y="104" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6b93b6">length = 6</text>
-  <text x="38" y="196" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">width</text>
-  <text x="38" y="216" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">= 4</text>
+  <text x="170" y="104" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#375f7d">length = 6</text>
+  <text x="38" y="196" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">width</text>
+  <text x="38" y="216" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">= 4</text>
 
   <!-- formula -->
   <rect x="360" y="120" width="130" height="160" rx="12" fill="#ffffff" stroke="#e0a458" stroke-width="3"/>
   <text x="425" y="152" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#2b3a42">Area =</text>
   <text x="425" y="182" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#2b3a42">length × width</text>
-  <text x="425" y="218" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#e0a458">6 × 4 = 24</text>
+  <text x="425" y="218" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#8a5a1a">6 × 4 = 24</text>
   <text x="425" y="252" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#4f6d7a">square units</text>
 
   <text x="256" y="330" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#2b3a42">4 rows of 6 = 24 squares</text>

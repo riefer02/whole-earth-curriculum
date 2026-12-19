@@ -37,7 +37,7 @@
 
   <!-- speed arrows -->
   <g>
-    <text x="44" y="372" font-family="sans-serif" font-size="16" font-weight="bold" fill="#6b93b6">speed</text>
+    <text x="44" y="372" font-family="sans-serif" font-size="16" font-weight="bold" fill="#375f7d">speed</text>
     <path d="M120 368 L196 368" stroke="#2b3a42" stroke-width="2.5" fill="none" stroke-linecap="round"/>
     <path d="M188 360 L198 368 L188 376 Z" fill="#2b3a42"/>
     <text x="120" y="360" font-family="sans-serif" font-size="14" fill="#4f6d7a">slow</text>
@@ -46,7 +46,7 @@
 
   <!-- shapes -->
   <g>
-    <text x="280" y="372" font-family="sans-serif" font-size="16" font-weight="bold" fill="#7a9e7e">shapes</text>
+    <text x="280" y="372" font-family="sans-serif" font-size="16" font-weight="bold" fill="#436b47">shapes</text>
     <circle cx="322" cy="358" r="16" fill="none" stroke="#2b3a42" stroke-width="2.5"/>
     <text x="322" y="394" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4f6d7a">round</text>
     <polygon points="392,334 400,350 418,352 405,364 408,382 392,372 376,382 379,364 366,352 384,350" fill="none" stroke="#2b3a42" stroke-width="2.5"/>

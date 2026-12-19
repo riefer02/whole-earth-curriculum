@@ -40,7 +40,7 @@
   <path d="M292 176 L312 290" stroke="#6b93b6" stroke-width="3" fill="none" marker-end="url(#gh3-L-09-013-06-greenhouse-effect)"/>
   <path d="M256 176 L256 292" stroke="#6b93b6" stroke-width="3" fill="none" marker-end="url(#gh3-L-09-013-06-greenhouse-effect)"/>
 
-  <text x="168" y="250" font-family="sans-serif" font-size="12" fill="#c0563b">heat rises</text>
+  <text x="168" y="250" font-family="sans-serif" font-size="12" fill="#8a4038">heat rises</text>
   <text x="330" y="250" font-family="sans-serif" font-size="12" fill="#4f6d7a">some heat is trapped</text>
 
   <text x="256" y="470" text-anchor="middle" font-family="sans-serif" font-size="12.5" fill="#4f6d7a">Without it Earth would freeze; extra gases hold in too much heat</text>

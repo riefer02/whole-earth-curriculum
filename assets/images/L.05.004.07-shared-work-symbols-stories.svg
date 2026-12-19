@@ -8,7 +8,7 @@
 
   <!-- Panel 1: shared work -->
   <rect x="22" y="64" width="148" height="280" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-  <text x="96" y="92" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#7a9e7e">shared work</text>
+  <text x="96" y="92" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#436b47">shared work</text>
   <!-- beam -->
   <rect x="44" y="140" width="104" height="12" rx="4" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
   <!-- three figures lifting -->
@@ -27,7 +27,7 @@
 
   <!-- Panel 2: symbols -->
   <rect x="182" y="64" width="148" height="280" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-  <text x="256" y="92" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">symbols</text>
+  <text x="256" y="92" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">symbols</text>
   <!-- patterned cloth -->
   <rect x="208" y="112" width="96" height="80" rx="6" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
   <line x1="208" y1="132" x2="304" y2="132" stroke="#7a9e7e" stroke-width="2"/>

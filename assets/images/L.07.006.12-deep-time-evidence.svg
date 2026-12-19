@@ -9,12 +9,12 @@
   <!-- Rock layers -->
   <text x="110" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222222">Rock layers</text>
   <rect x="70" y="72" width="80" height="28" fill="#e8dcc4" stroke="#2b3a42" stroke-width="2"/>
-  <text x="110" y="91" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">youngest</text>
+  <text x="110" y="91" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3d5a68">youngest</text>
   <rect x="70" y="100" width="80" height="28" fill="#ddd0b8" stroke="#2b3a42" stroke-width="2"/>
   <rect x="70" y="128" width="80" height="28" fill="#cfc2aa" stroke="#2b3a42" stroke-width="2"/>
   <rect x="70" y="156" width="80" height="28" fill="#c2b59c" stroke="#2b3a42" stroke-width="2"/>
   <rect x="70" y="184" width="80" height="28" fill="#b0a48e" stroke="#2b3a42" stroke-width="2"/>
-  <text x="110" y="196" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">oldest</text>
+  <text x="110" y="196" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">oldest</text>
   <!-- fossil in oldest layer -->
   <path d="M96 212 q0 -10 10 -10 q4 0 6 3 q2 -3 6 -3 q10 0 10 10 q0 6 -8 6 l-24 0 q-8 0 -8 -6 z" fill="#2b3a42" stroke="#2b3a42" stroke-width="1.5"/>
   <text x="110" y="232" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">fossils in deep layers</text>

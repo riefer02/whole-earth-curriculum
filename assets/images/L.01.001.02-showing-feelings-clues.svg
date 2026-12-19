@@ -25,7 +25,7 @@
     <path d="M75 244 Q91 260 107 244" fill="none" stroke="#2b3a42" stroke-width="2" stroke-linecap="round"/>
     <text x="91" y="300" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#222222">a smile, wide eyes,</text>
     <text x="91" y="320" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#222222">raised eyebrows</text>
-    <text x="91" y="392" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">I see it on the face.</text>
+    <text x="91" y="392" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">I see it on the face.</text>
   </g>
 
   <!-- ===== Card 2: body ===== -->
@@ -52,7 +52,7 @@
     <path d="M238 348 L242 356 L250 348" fill="none" stroke="#4f6d7a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <path d="M274 348 L278 356 L286 348" fill="none" stroke="#4f6d7a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="256" y="374" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#222222">tall, arms up,</text>
-    <text x="256" y="392" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#7a9e7e">I see it in the body.</text>
+    <text x="256" y="392" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#436b47">I see it in the body.</text>
   </g>
 
   <!-- ===== Card 3: voice ===== -->

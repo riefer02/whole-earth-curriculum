@@ -59,7 +59,7 @@
   <!-- dashed welcome arrow into the gap -->
   <path d="M128 342 C 120 330, 130 316, 150 300" fill="none" stroke="#6b93b6" stroke-width="3" stroke-dasharray="6 5"/>
   <path d="M140 296 L 152 298 L 144 310" fill="none" stroke="#6b93b6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="52" y="272" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">you are welcome</text>
+  <text x="52" y="272" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">you are welcome</text>
 
   <!-- banner -->
   <rect x="80" y="434" width="352" height="54" rx="12" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>

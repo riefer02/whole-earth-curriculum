@@ -17,16 +17,16 @@
 
   <g font-family="sans-serif" font-size="13" fill="#222222">
     <rect x="76" y="96" width="88" height="44" rx="6" fill="#f6ead8"/>
-    <text font-size="13" x="120" y="116" text-anchor="middle" font-weight="bold" fill="#8a6d4a">irritation</text>
-    <text x="120" y="132" text-anchor="middle" font-size="12" fill="#8a6d4a">small spark</text>
+    <text font-size="13" x="120" y="116" text-anchor="middle" font-weight="bold" fill="#5a3d22">irritation</text>
+    <text x="120" y="132" text-anchor="middle" font-size="12" fill="#5a3d22">small spark</text>
 
     <rect x="76" y="156" width="88" height="44" rx="6" fill="#f3d9b8"/>
-    <text font-size="13" x="120" y="176" text-anchor="middle" font-weight="bold" fill="#8a6d4a">frustration</text>
-    <text x="120" y="192" text-anchor="middle" font-size="12" fill="#8a6d4a">voice rising</text>
+    <text font-size="13" x="120" y="176" text-anchor="middle" font-weight="bold" fill="#5a3d22">frustration</text>
+    <text x="120" y="192" text-anchor="middle" font-size="12" fill="#5a3d22">voice rising</text>
 
     <rect x="76" y="216" width="88" height="44" rx="6" fill="#eec49a"/>
-    <text font-size="13" x="120" y="236" text-anchor="middle" font-weight="bold" fill="#7a5a33">anger</text>
-    <text x="120" y="252" text-anchor="middle" font-size="12" fill="#7a5a33">words sharper</text>
+    <text font-size="13" x="120" y="236" text-anchor="middle" font-weight="bold" fill="#5a3d22">anger</text>
+    <text x="120" y="252" text-anchor="middle" font-size="12" fill="#5a3d22">words sharper</text>
 
     <rect x="76" y="276" width="88" height="44" rx="6" fill="#e0a458"/>
     <text font-size="13" x="120" y="296" text-anchor="middle" font-weight="bold" fill="#5a3d1e">blow-up</text>
@@ -43,7 +43,7 @@
   <text x="120" y="351" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">each rung harder to step back from</text>
 
   <!-- Ramp (right) -->
-  <text x="390" y="76" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#7a9e7e">de-escalation</text>
+  <text x="390" y="76" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#436b47">de-escalation</text>
 
   <g stroke="#2b3a42" stroke-width="4" stroke-linecap="round">
     <line x1="340" y1="96" x2="440" y2="96"/>

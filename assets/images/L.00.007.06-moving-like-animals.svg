@@ -10,7 +10,7 @@
   <!-- Panel 1: bird -->
   <g>
     <rect x="22" y="96" width="228" height="196" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-    <text x="136" y="122" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#6b93b6">bird</text>
+    <text x="136" y="122" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#375f7d">bird</text>
     <circle cx="136" cy="152" r="16" fill="#f5d6b6" stroke="#2b3a42" stroke-width="2"/>
     <path d="M120 150 Q136 132 152 150" fill="#e0a458"/>
     <circle cx="130" cy="150" r="2.4" fill="#2b3a42"/>
@@ -29,7 +29,7 @@
   <!-- Panel 2: frog -->
   <g>
     <rect x="262" y="96" width="228" height="196" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-    <text x="376" y="122" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#7a9e7e">frog</text>
+    <text x="376" y="122" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#436b47">frog</text>
     <circle cx="376" cy="154" r="16" fill="#ab7a4e" stroke="#2b3a42" stroke-width="2"/>
     <path d="M360 152 Q376 134 392 152" fill="#2b3a42"/>
     <circle cx="370" cy="152" r="2.4" fill="#2b3a42"/>
@@ -49,7 +49,7 @@
   <!-- Panel 3: snake (seated) -->
   <g>
     <rect x="22" y="298" width="228" height="196" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-    <text x="136" y="324" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#c99567">snake</text>
+    <text x="136" y="324" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#7a5230">snake</text>
     <!-- chair -->
     <rect x="118" y="382" width="48" height="10" rx="3" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
     <line x1="124" y1="392" x2="124" y2="434" stroke="#2b3a42" stroke-width="5" stroke-linecap="round"/>

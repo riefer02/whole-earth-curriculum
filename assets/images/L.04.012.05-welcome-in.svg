@@ -65,7 +65,7 @@
   </g>
 
   <!-- labels -->
-  <text x="256" y="90" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#7a9e7e">belonging</text>
+  <text x="256" y="90" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#436b47">belonging</text>
   <text x="430" y="420" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#2b3a42">the door opens</text>
   <text x="430" y="438" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#2b3a42">for everyone</text>
 </svg>

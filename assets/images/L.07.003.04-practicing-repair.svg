@@ -25,7 +25,7 @@
     <rect x="156" y="330" width="64" height="38" rx="6" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
     <text x="188" y="354" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2b3a42">apologize</text>
     <rect x="224" y="330" width="64" height="38" rx="6" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
-    <text x="256" y="354" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2b3a42">listen</text>
+    <text x="256" y="354" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#222222">listen</text>
     <rect x="292" y="330" width="64" height="38" rx="6" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
     <text x="324" y="354" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2b3a42">agree</text>
     <text x="256" y="292" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#4f6d7a">repair rebuilds the bridge</text>

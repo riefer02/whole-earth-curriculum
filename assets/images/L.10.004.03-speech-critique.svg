@@ -26,7 +26,7 @@
 
     <rect x="40" y="300" width="432" height="52" rx="10" fill="#f6ead8"/>
     <text x="60" y="320" font-weight="bold" fill="#2b3a42">3 · Appeal</text>
-    <text x="60" y="340" fill="#8a6d4a">Which carries it — ethos, pathos, or logos?</text>
+    <text x="60" y="340" fill="#5a3d22">Which carries it — ethos, pathos, or logos?</text>
 
     <rect x="40" y="360" width="432" height="52" rx="10" fill="#fdfbf7" stroke="#e0a458" stroke-width="2"/>
     <text x="60" y="380" font-weight="bold" fill="#2b3a42">4 · Asked of me</text>

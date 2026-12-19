@@ -18,7 +18,7 @@
   <!-- empathy bridge -->
   <path d="M142 268 Q256 214 370 268" fill="none" stroke="#e0a458" stroke-width="6" stroke-linecap="round"/>
   <path d="M142 268 Q256 330 370 268" fill="none" stroke="#7a9e7e" stroke-width="6" stroke-linecap="round" stroke-dasharray="9 8"/>
-  <text x="256" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#2b3a42">with</text>
-  <text x="256" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#2b3a42">for</text>
+  <text x="256" y="196" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#fdfbf7">with</text>
+  <text x="256" y="338" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#fdfbf7">for</text>
   <text x="256" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#222222">empathy can reach through a screen</text>
 </svg>

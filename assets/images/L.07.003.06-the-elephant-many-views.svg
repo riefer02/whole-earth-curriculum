@@ -51,7 +51,7 @@
     <circle cx="400" cy="380" r="14" fill="#c99567" stroke="#2b3a42" stroke-width="2"/>
     <text x="420" y="332" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2b3a42">elder</text>
     <text x="388" y="360" font-family="sans-serif" font-size="13" fill="#4f6d7a">"what floods</text>
-    <text x="388" y="378" font-family="sans-serif" font-size="13" fill="#4f6d7a">our home"</text>
+    <text x="388" y="378" font-family="sans-serif" font-size="13" fill="#222222">our home"</text>
   </g>
 
   <text x="256" y="494" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2b3a42">Same river. Four true views. Empathy asks: what does each one see?</text>

@@ -31,6 +31,6 @@
     <path d="M200 116 L190 126 L196 130 Z" fill="none"/>
   </g>
   <!-- center star + perform -->
-  <text x="256" y="250" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#e0a458">★</text>
+  <text x="256" y="250" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#8a5a1a">★</text>
   <text x="256" y="286" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#222222" font-weight="bold">perform</text>
 </svg>

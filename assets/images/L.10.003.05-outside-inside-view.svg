@@ -27,11 +27,11 @@
   <!-- Labels -->
   <g font-family="sans-serif" font-size="12" fill="#8a6d4a">
     <rect x="44" y="232" width="190" height="24" rx="8" fill="#f6ead8"/>
-    <text fill="#8a6d4a" font-size="12" x="139" y="249" text-anchor="middle">"they are all like ___"</text>
+    <text fill="#5a3d22" font-size="12" x="139" y="249" text-anchor="middle">"they are all like ___"</text>
     <rect x="44" y="262" width="190" height="24" rx="8" fill="#f6ead8"/>
-    <text fill="#8a6d4a" font-size="12" x="139" y="279" text-anchor="middle">one story, flattened</text>
+    <text fill="#5a3d22" font-size="12" x="139" y="279" text-anchor="middle">one story, flattened</text>
     <rect x="44" y="292" width="190" height="24" rx="8" fill="#f6ead8"/>
-    <text fill="#8a6d4a" font-size="12" x="139" y="309" text-anchor="middle">labels, not questions</text>
+    <text fill="#5a3d22" font-size="12" x="139" y="309" text-anchor="middle">labels, not questions</text>
   </g>
   <text x="139" y="344" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">sees from a distance</text>
 

@@ -67,7 +67,7 @@
   <text x="225" y="380" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#222222">Are you feeling sad?</text>
   <!-- yes / no -->
   <rect x="356" y="368" width="58" height="26" rx="13" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
-  <text x="385" y="385" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2b3a42">yes</text>
+  <text x="385" y="385" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#222222">yes</text>
   <rect x="424" y="368" width="58" height="26" rx="13" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
   <text x="453" y="385" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2b3a42">no</text>
   <text x="256" y="426" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4f6d7a">A guess is a guess — faces can fool us, so ask and wait.</text>

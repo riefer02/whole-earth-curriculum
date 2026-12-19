@@ -7,7 +7,7 @@
   <text x="256" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2b3a42">Adding and Subtracting Fractions</text>
 
   <!-- Top row: 1/2 + 1/4 = 3/4 -->
-  <text x="256" y="70" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#6b93b6">1/2 + 1/4</text>
+  <text x="256" y="70" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#375f7d">1/2 + 1/4</text>
 
   <!-- 1/2 bar -->
   <rect x="40" y="86" width="120" height="48" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
@@ -38,7 +38,7 @@
   <text x="256" y="186" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4f6d7a">rename: 1/2 = 2/4, then 2/4 + 1/4 = 3/4</text>
 
   <!-- Bottom row: 3/4 - 1/4 = 2/4 -->
-  <text x="256" y="232" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#6b93b6">3/4 − 1/4</text>
+  <text x="256" y="232" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#375f7d">3/4 − 1/4</text>
 
   <!-- 3/4 bar -->
   <rect x="40" y="248" width="160" height="48" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>

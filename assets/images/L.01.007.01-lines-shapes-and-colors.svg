@@ -10,7 +10,7 @@
   <!-- ===== Panel 1: lines ===== -->
   <g>
     <rect x="22" y="96" width="150" height="230" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-    <text x="97" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#6b93b6">lines</text>
+    <text x="97" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#375f7d">lines</text>
     <line x1="40" y1="158" x2="154" y2="158" stroke="#2b3a42" stroke-width="4" stroke-linecap="round"/>
     <text x="97" y="178" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">straight</text>
     <path d="M40 216 Q52 200 64 216 Q76 232 88 216 Q100 200 112 216 Q124 232 136 216 Q148 200 154 216" fill="none" stroke="#2b3a42" stroke-width="4" stroke-linecap="round"/>
@@ -22,7 +22,7 @@
   <!-- ===== Panel 2: shapes ===== -->
   <g>
     <rect x="181" y="96" width="150" height="230" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-    <text x="256" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#7a9e7e">shapes</text>
+    <text x="256" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#436b47">shapes</text>
     <circle cx="210" cy="176" r="22" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
     <text x="210" y="224" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">circle</text>
     <path d="M241 196 L256 154 L271 196 Z" fill="#6b93b6" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>

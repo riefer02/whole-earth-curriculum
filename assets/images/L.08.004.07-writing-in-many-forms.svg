@@ -14,9 +14,9 @@
   <text x="98" y="170" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">beginning</text>
   <text x="98" y="190" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">middle</text>
   <text x="98" y="210" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">end</text>
-  <text x="98" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">"That morning the</text>
-  <text x="98" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">river rose over the</text>
-  <text x="98" y="272" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">stones…"</text>
+  <text x="98" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#33505f">"That morning the</text>
+  <text x="98" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#33505f">river rose over the</text>
+  <text x="98" y="272" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#33505f">stones…"</text>
 
   <!-- argument -->
   <rect x="184" y="84" width="144" height="230" rx="10" fill="#e0a458" opacity="0.6" stroke="#2b3a42" stroke-width="2.5"/>
@@ -26,9 +26,9 @@
   <text x="256" y="170" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">claim</text>
   <text x="256" y="190" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">reasons</text>
   <text x="256" y="210" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">close</text>
-  <text x="256" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">"We should move the</text>
-  <text x="256" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">path higher, because</text>
-  <text x="256" y="272" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">the river floods…"</text>
+  <text x="256" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3d5a68">"We should move the</text>
+  <text x="256" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3d5a68">path higher, because</text>
+  <text x="256" y="272" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3d5a68">the river floods…"</text>
 
   <!-- informational -->
   <rect x="342" y="84" width="144" height="230" rx="10" fill="#7a9e7e" opacity="0.5" stroke="#2b3a42" stroke-width="2.5"/>
@@ -38,9 +38,9 @@
   <text x="414" y="170" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">topic</text>
   <text x="414" y="190" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">facts</text>
   <text x="414" y="210" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">order</text>
-  <text x="414" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">"Each rainy season the</text>
-  <text x="414" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">river rises and covers</text>
-  <text x="414" y="272" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">the low path."</text>
+  <text x="414" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#33505f">"Each rainy season the</text>
+  <text x="414" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#33505f">river rises and covers</text>
+  <text x="414" y="272" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#33505f">the low path."</text>
 
   <text x="256" y="372" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#222222">The form is the shape; the voice is yours.</text>
 </svg>

@@ -7,9 +7,9 @@
   <text x="256" y="42" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2b3a42">Caring, Perspective &amp; Belonging</text>
 
   <!-- Three center words -->
-  <text x="256" y="96" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#e0a458">caring</text>
+  <text x="256" y="96" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#8a5a1a">caring</text>
   <text x="256" y="132" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#6b93b6">perspective</text>
-  <text x="256" y="168" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#7a9e7e">belonging</text>
+  <text x="256" y="168" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="bold" fill="#436b47">belonging</text>
 
   <!-- Eight frames, two columns of four -->
   <g font-family="sans-serif" font-size="13" fill="#222222">

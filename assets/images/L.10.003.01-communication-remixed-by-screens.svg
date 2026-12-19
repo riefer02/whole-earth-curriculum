@@ -59,9 +59,9 @@
   <!-- Cues dropped (crossed) -->
   <g font-family="sans-serif" font-size="13" fill="#8a6d4a">
     <rect x="286" y="216" width="174" height="26" rx="8" fill="#f6ead8"/>
-    <text fill="#8a6d4a" font-size="13" x="373" y="234" text-anchor="middle">tone of voice &#10007;</text>
+    <text fill="#5a3d22" font-size="13" x="373" y="234" text-anchor="middle">tone of voice &#10007;</text>
     <rect x="286" y="248" width="174" height="26" rx="8" fill="#f6ead8"/>
-    <text fill="#8a6d4a" font-size="13" x="373" y="266" text-anchor="middle">face and body &#10007;</text>
+    <text fill="#5a3d22" font-size="13" x="373" y="266" text-anchor="middle">face and body &#10007;</text>
   </g>
 
   <!-- Cues added -->

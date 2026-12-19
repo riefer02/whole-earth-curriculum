@@ -37,7 +37,7 @@
   <rect x="320" y="140" width="20" height="140" rx="10" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
   <rect x="322" y="200" width="16" height="78" rx="8" fill="#e0a458" stroke="#e0a458" stroke-width="2"/>
   <circle cx="330" cy="288" r="14" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <text x="330" y="300" text-anchor="middle" font-size="14" fill="#4f6d7a">temperature</text>
+  <text x="330" y="300" text-anchor="middle" font-size="14" fill="#2b3a42">temperature</text>
   <text x="330" y="330" text-anchor="middle" font-size="14" fill="#4f6d7a">degrees C</text>
 
   <!-- Magnifier -->

@@ -66,5 +66,5 @@
   <rect x="346" y="388" width="120" height="20" rx="4" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2" stroke-dasharray="4 3"/>
 
   <!-- label -->
-  <text x="256" y="292" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#7a9e7e">care for our shared spaces</text>
+  <text x="256" y="292" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#436b47">care for our shared spaces</text>
 </svg>

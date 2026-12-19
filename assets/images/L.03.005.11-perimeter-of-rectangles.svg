@@ -17,14 +17,14 @@
   <text x="220" y="238" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2b3a42">7</text>
   <text x="76" y="158" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2b3a42">3</text>
 
-  <text x="220" y="160" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#4f6d7a">space inside = area</text>
+  <text x="220" y="160" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#3d5a68">space inside = area</text>
   <text x="220" y="62" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#8a5a1a">fence = perimeter</text>
 
   <!-- Answer box -->
   <rect x="90" y="300" width="332" height="130" rx="12" fill="#ffffff" stroke="#e0a458" stroke-width="3"/>
   <text x="256" y="332" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#2b3a42">Add the sides:</text>
   <text x="256" y="368" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#2b3a42">7 + 3 + 7 + 3 = 20</text>
-  <text x="256" y="404" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#e0a458">Perimeter = 20 units</text>
+  <text x="256" y="404" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#8a5a1a">Perimeter = 20 units</text>
 
   <text x="256" y="486" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#4f6d7a">Perimeter is the fence; area is the field.</text>
 </svg>

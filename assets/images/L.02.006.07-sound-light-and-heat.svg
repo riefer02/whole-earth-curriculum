@@ -39,7 +39,7 @@
 
   <rect x="80" y="340" width="352" height="70" rx="12" fill="#7a9e7e" opacity="0.25" stroke="#7a9e7e" stroke-width="2"/>
   <text x="256" y="370" text-anchor="middle" font-size="18" fill="#222222">All three are forms of energy</text>
-  <text x="256" y="394" text-anchor="middle" font-size="15" fill="#4f6d7a">we can sense with our own bodies.</text>
+  <text x="256" y="394" text-anchor="middle" font-size="15" fill="#3d5a68">we can sense with our own bodies.</text>
 
   <text x="256" y="450" text-anchor="middle" font-size="14" fill="#4f6d7a">Energy is the power to make things happen.</text>
 </svg>

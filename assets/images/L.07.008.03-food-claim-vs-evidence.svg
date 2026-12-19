@@ -29,7 +29,7 @@
 
   <!-- RIGHT PANEL -->
   <rect x="266" y="70" width="230" height="330" rx="12" fill="#ffffff" stroke="#2b3a42" stroke-width="2" stroke-opacity="0.35"/>
-  <text x="381" y="98" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#7a9e7e">THE EVIDENCE</text>
+  <text x="381" y="98" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#436b47">THE EVIDENCE</text>
   <text x="381" y="116" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">what can be checked</text>
 
   <g font-family="sans-serif" font-size="14" fill="#2b3a42">

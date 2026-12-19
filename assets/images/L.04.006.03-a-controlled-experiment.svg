@@ -23,7 +23,7 @@
   <!-- Same things -->
   <rect x="36" y="368" width="440" height="60" rx="12" fill="#7a9e7e" opacity="0.22" stroke="#7a9e7e" stroke-width="2"/>
   <text x="256" y="392" text-anchor="middle" font-size="15" fill="#222222">Keep the same: the water, the cups, the place, the time</text>
-  <text x="256" y="414" text-anchor="middle" font-size="15" fill="#4f6d7a">Change only one thing: the cover.</text>
+  <text x="256" y="414" text-anchor="middle" font-size="15" fill="#3d5a68">Change only one thing: the cover.</text>
 
   <!-- Results table -->
   <rect x="70" y="440" width="372" height="60" rx="12" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2"/>

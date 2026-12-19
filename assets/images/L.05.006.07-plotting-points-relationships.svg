@@ -34,8 +34,8 @@
     <text x="56" y="120" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#222222">8</text>
 
     <!-- axis titles -->
-    <text x="252" y="412" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#6b93b6">x-axis (across →)</text>
-    <text x="82" y="86" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#6b93b6">y-axis ↑</text>
+    <text x="252" y="412" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#375f7d">x-axis (across →)</text>
+    <text x="82" y="86" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#375f7d">y-axis ↑</text>
 
     <!-- dashed line through points y = 2x -->
     <line x1="132" y1="300" x2="252" y2="180" stroke="#e0a458" stroke-width="3" stroke-dasharray="7 5"/>

@@ -8,7 +8,7 @@
 
   <!-- Overlap band -->
   <rect x="118" y="96" width="97" height="240" fill="#f0e6d0"/>
-  <text x="166" y="250" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8a6d3b">overlap</text>
+  <text x="166" y="250" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5a3d22">overlap</text>
 
   <!-- Top row: Egypt -->
   <text x="36" y="104" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2b3a42">Egypt — Nile River (Africa)</text>
@@ -21,7 +21,7 @@
 
   <circle cx="118" cy="150" r="6" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
   <text x="124" y="128" text-anchor="start" font-family="sans-serif" font-size="13" fill="#2b3a42">Great Pyramid</text>
-  <text x="130" y="114" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">~2600 BCE</text>
+  <text x="130" y="114" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3d5a68">~2600 BCE</text>
 
   <circle cx="270" cy="150" r="6" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
   <text x="270" y="130" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#2b3a42">New Kingdom</text>

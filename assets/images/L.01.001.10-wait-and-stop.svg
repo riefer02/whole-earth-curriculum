@@ -77,7 +77,7 @@
 
   <!-- calm voice bubble -->
   <rect x="324" y="300" width="90" height="40" rx="18" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
-  <text x="369" y="326" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#2b3a42">stop</text>
+  <text x="369" y="326" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#222222">stop</text>
 
   <text x="380" y="372" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#222222">An open palm and a calm voice.</text>
   <text x="380" y="392" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#222222">I stop to keep everyone</text>

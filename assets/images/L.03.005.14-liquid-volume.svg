@@ -28,7 +28,7 @@
   <rect x="96" y="300" width="320" height="130" rx="12" fill="#ffffff" stroke="#e0a458" stroke-width="3"/>
   <text x="256" y="330" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#2b3a42">4 cups of 250 mL fill the liter:</text>
   <text x="256" y="366" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#2b3a42">250 + 250 + 250 + 250 = 1,000 mL</text>
-  <text x="256" y="404" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#e0a458">1 liter = 1,000 milliliters</text>
+  <text x="256" y="404" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#8a5a1a">1 liter = 1,000 milliliters</text>
 
   <text x="256" y="486" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#4f6d7a">Estimate first, then measure to check.</text>
 </svg>

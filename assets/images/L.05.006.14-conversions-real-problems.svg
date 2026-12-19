@@ -7,7 +7,7 @@
   <text x="256" y="38" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#2b3a42">Using Conversions to Solve Problems</text>
 
   <!-- Combine liquids -->
-  <text x="120" y="72" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#6b93b6">Combine liquids</text>
+  <text x="120" y="72" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#375f7d">Combine liquids</text>
   <rect x="40" y="86" width="60" height="80" rx="6" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
   <text x="70" y="134" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#ffffff">500</text>
   <text x="70" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#ffffff">mL</text>
@@ -20,7 +20,7 @@
   <text x="120" y="222" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2b3a42">= 0.75 L</text>
 
   <!-- Compare distances -->
-  <text x="366" y="72" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#6b93b6">Compare distances</text>
+  <text x="366" y="72" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#375f7d">Compare distances</text>
   <line x1="260" y1="120" x2="466" y2="120" stroke="#2b3a42" stroke-width="4"/>
   <line x1="260" y1="112" x2="260" y2="128" stroke="#2b3a42" stroke-width="3"/>
   <line x1="466" y1="112" x2="466" y2="128" stroke="#2b3a42" stroke-width="3"/>
@@ -33,10 +33,10 @@
   <text x="392" y="214" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2b3a42">1500 > 800</text>
 
   <!-- Compare masses -->
-  <text x="256" y="266" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#6b93b6">Compare masses</text>
+  <text x="256" y="266" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#375f7d">Compare masses</text>
   <ellipse cx="150" cy="360" rx="70" ry="60" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
   <text x="150" y="330" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#222222">1 kg</text>
-  <text x="150" y="386" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4f6d7a">= 1000 g</text>
+  <text x="150" y="386" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#2b3a42">= 1000 g</text>
 
   <ellipse cx="360" cy="380" rx="40" ry="34" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
   <text x="360" y="378" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#222222">250 g</text>

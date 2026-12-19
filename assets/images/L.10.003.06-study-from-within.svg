@@ -32,12 +32,12 @@
   <!-- Left: art and stories -->
   <rect x="16" y="236" width="156" height="40" rx="10" fill="#f6ead8" stroke="#e0a458" stroke-width="2"/>
   <text x="94" y="254" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#5a3d1e">its art &amp; stories</text>
-  <text x="94" y="270" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8a6d4a">songs, tales, images</text>
+  <text x="94" y="270" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5a3d22">songs, tales, images</text>
 
   <!-- Right: institutions -->
   <rect x="340" y="236" width="156" height="40" rx="10" fill="#f6ead8" stroke="#e0a458" stroke-width="2"/>
   <text x="418" y="254" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#5a3d1e">its institutions</text>
-  <text x="418" y="270" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8a6d4a">groups and practices</text>
+  <text x="418" y="270" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5a3d22">groups and practices</text>
 
   <!-- Corner note -->
   <rect x="358" y="48" width="134" height="26" rx="8" fill="#fdfbf7" stroke="#e0a458" stroke-width="1.5"/>

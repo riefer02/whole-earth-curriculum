@@ -18,7 +18,7 @@
   </g>
 
   <!-- caret marking a misspelled word -->
-  <text x="160" y="140" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#e0a458">^</text>
+  <text x="160" y="140" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#8a5a1a">^</text>
   <text x="160" y="108" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8a5a1a">fix spelling</text>
 
   <!-- period being added -->

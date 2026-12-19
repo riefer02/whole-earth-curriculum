@@ -16,7 +16,7 @@
 
   <!-- Evidence column -->
   <rect x="184" y="60" width="144" height="150" rx="8" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-  <text x="256" y="86" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">Evidence given</text>
+  <text x="256" y="86" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">Evidence given</text>
   <text x="256" y="114" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">one small study,</text>
   <text x="256" y="134" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">20 students,</text>
   <text x="256" y="154" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">one week,</text>
@@ -24,7 +24,7 @@
 
   <!-- Further evidence column -->
   <rect x="344" y="60" width="144" height="150" rx="8" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-  <text x="416" y="86" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#7a9e7e">Further evidence</text>
+  <text x="416" y="86" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#436b47">Further evidence</text>
   <text x="416" y="112" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">larger sample</text>
   <text x="416" y="132" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">control group</text>
   <text x="416" y="152" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">repetition</text>

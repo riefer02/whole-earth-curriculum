@@ -55,7 +55,7 @@
 
   <rect x="40" y="340" width="432" height="76" rx="12" fill="#7a9e7e" opacity="0.22" stroke="#7a9e7e" stroke-width="2"/>
   <text x="256" y="368" text-anchor="middle" font-size="18" fill="#222222">Energy goes somewhere and does something.</text>
-  <text x="256" y="392" text-anchor="middle" font-size="16" fill="#4f6d7a">It is never destroyed — only moved or changed.</text>
+  <text x="256" y="392" text-anchor="middle" font-size="16" fill="#3d5a68">It is never destroyed — only moved or changed.</text>
 
   <rect x="40" y="428" width="432" height="52" rx="12" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2"/>
   <text x="256" y="452" text-anchor="middle" font-size="16" fill="#222222">Find three transfers around you:</text>

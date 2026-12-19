@@ -35,7 +35,7 @@
 
   <!-- equivalence callout -->
   <rect x="52" y="168" width="416" height="86" rx="12" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-  <text x="260" y="196" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#6b93b6">One point, four names</text>
+  <text x="260" y="196" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#375f7d">One point, four names</text>
   <text x="260" y="226" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#222222">0.5 = 5/10 = 50/100 = 1/2</text>
   <text x="260" y="244" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4f6d7a">all at the same place on the line</text>
 

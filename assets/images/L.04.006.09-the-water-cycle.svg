@@ -39,7 +39,7 @@
   <rect x="40" y="300" width="432" height="120" fill="#7a9e7e" opacity="0.35"/>
   <path d="M60 300 Q90 288 120 300 T180 300 T240 300 T300 300 T360 300 T420 300 T470 300" fill="none" stroke="#2b3a42" stroke-width="2"/>
   <text x="145" y="360" text-anchor="middle" font-size="15" fill="#222222" font-weight="bold">collection</text>
-  <text x="350" y="360" text-anchor="middle" font-size="15" fill="#4f6d7a">lake &amp; ocean</text>
+  <text x="350" y="360" text-anchor="middle" font-size="15" fill="#3d5a68">lake &amp; ocean</text>
 
   <!-- Return arrows -->
   <path d="M90 330 Q60 390 90 410" fill="none" stroke="#4f6d7a" stroke-width="3"/>

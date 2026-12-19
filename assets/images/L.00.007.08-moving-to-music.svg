@@ -10,7 +10,7 @@
   <!-- Panel 1: fast -->
   <g>
     <rect x="22" y="96" width="150" height="330" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-    <text x="97" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#6b93b6">fast</text>
+    <text x="97" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#375f7d">fast</text>
     <circle cx="97" cy="160" r="15" fill="#c99567" stroke="#2b3a42" stroke-width="2"/>
     <path d="M82 158 Q97 140 112 158" fill="#2b3a42"/>
     <circle cx="91" cy="158" r="2.4" fill="#2b3a42"/>
@@ -37,7 +37,7 @@
   <!-- Panel 2: slow (seated) -->
   <g>
     <rect x="181" y="96" width="150" height="330" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-    <text x="256" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#7a9e7e">slow</text>
+    <text x="256" y="124" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#436b47">slow</text>
     <!-- chair -->
     <rect x="234" y="294" width="10" height="38" rx="4" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
     <rect x="238" y="328" width="44" height="10" rx="3" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>

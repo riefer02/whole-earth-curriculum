@@ -8,8 +8,8 @@
 
   <!-- Top: quadrilateral -->
   <rect x="156" y="72" width="200" height="64" rx="10" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
-  <text x="256" y="100" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2b3a42">Quadrilateral</text>
-  <text x="256" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2b3a42">4 sides, 4 angles</text>
+  <text x="256" y="100" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#222222">Quadrilateral</text>
+  <text x="256" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#222222">4 sides, 4 angles</text>
 
   <line x1="256" y1="136" x2="256" y2="160" stroke="#2b3a42" stroke-width="2"/>
   <line x1="256" y1="160" x2="140" y2="160" stroke="#2b3a42" stroke-width="2"/>
@@ -19,8 +19,8 @@
 
   <!-- Rectangles -->
   <rect x="64" y="184" width="152" height="64" rx="10" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
-  <text x="140" y="212" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2b3a42">Rectangle</text>
-  <text x="140" y="234" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#2b3a42">4 right angles</text>
+  <text x="140" y="212" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#222222">Rectangle</text>
+  <text x="140" y="234" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">4 right angles</text>
 
   <!-- Rhombus -->
   <rect x="296" y="184" width="152" height="64" rx="10" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
@@ -35,9 +35,9 @@
 
   <!-- Square -->
   <rect x="166" y="296" width="180" height="64" rx="10" fill="#7a9e7e" stroke="#2b3a42" stroke-width="3"/>
-  <text x="256" y="324" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2b3a42">Square</text>
-  <text x="256" y="338" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">4 equal sides AND</text>
-  <text x="256" y="354" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">4 right angles</text>
+  <text x="256" y="324" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#222222">Square</text>
+  <text x="256" y="338" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">4 equal sides AND</text>
+  <text x="256" y="354" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">4 right angles</text>
 
   <rect x="96" y="390" width="320" height="70" rx="12" fill="#ffffff" stroke="#e0a458" stroke-width="3"/>
   <text x="256" y="418" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#2b3a42">A square is a rectangle AND a rhombus.</text>

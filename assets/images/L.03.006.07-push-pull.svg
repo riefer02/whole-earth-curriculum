@@ -39,5 +39,5 @@
   <!-- bottom note -->
   <rect x="60" y="390" width="392" height="76" rx="12" fill="#6b93b6" opacity="0.18" stroke="#6b93b6" stroke-width="2"/>
   <text x="256" y="420" text-anchor="middle" font-size="18" fill="#222222">A force is a push or a pull.</text>
-  <text x="256" y="448" text-anchor="middle" font-size="16" fill="#4f6d7a">It starts, stops, speeds up, slows down, or turns.</text>
+  <text x="256" y="448" text-anchor="middle" font-size="16" fill="#3d5a68">It starts, stops, speeds up, slows down, or turns.</text>
 </svg>

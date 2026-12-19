@@ -44,7 +44,7 @@
 
     <line x1="312" y1="184" x2="312" y2="206" stroke="#2b3a42" stroke-width="2"/>
     <rect x="256" y="206" width="112" height="26" rx="8" fill="#f6ead8" stroke="#e0a458" stroke-width="2"/>
-    <text x="312" y="223" fill="#8a6d4a">evidence</text>
+    <text x="312" y="223" fill="#5a3d22">evidence</text>
 
     <line x1="418" y1="184" x2="418" y2="206" stroke="#2b3a42" stroke-width="2"/>
     <rect x="364" y="206" width="108" height="26" rx="8" fill="#eaf2ea" stroke="#7a9e7e" stroke-width="2"/>

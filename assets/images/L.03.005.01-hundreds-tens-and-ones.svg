@@ -46,7 +46,7 @@
   <text x="392" y="128" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2b3a42">4 hundreds + 3 tens</text>
   <text x="392" y="148" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#2b3a42">+ 2 ones</text>
   <text x="392" y="200" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#2b3a42">400 + 30 + 2</text>
-  <text x="392" y="268" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#e0a458">432</text>
+  <text x="392" y="268" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#8a5a1a">432</text>
 
   <text x="256" y="462" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#4f6d7a">Ten ones make a ten. Ten tens make a hundred.</text>
 </svg>

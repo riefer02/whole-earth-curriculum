@@ -13,12 +13,12 @@
   <!-- end selves -->
   <rect x="24" y="80" width="150" height="64" rx="12" fill="#7a9e7e" opacity="0.3" stroke="#2b3a42" stroke-width="2"/>
   <text x="99" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#222222">hoped-for</text>
-  <text x="99" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4f6d7a">self</text>
+  <text x="99" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#3d5a68">self</text>
   <rect x="181" y="80" width="150" height="64" rx="12" fill="#e0a458" opacity="0.3" stroke="#2b3a42" stroke-width="2"/>
   <text x="256" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#222222">feared</text>
-  <text x="256" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4f6d7a">self</text>
+  <text x="256" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#3d5a68">self</text>
   <rect x="338" y="80" width="150" height="64" rx="12" fill="#6b93b6" opacity="0.3" stroke="#2b3a42" stroke-width="2"/>
   <text x="413" y="110" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#222222">expected</text>
-  <text x="413" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4f6d7a">self</text>
+  <text x="413" y="132" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#3d5a68">self</text>
   <text x="256" y="478" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#4f6d7a">which path becomes the goal?</text>
 </svg>

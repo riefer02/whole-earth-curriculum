@@ -10,7 +10,7 @@
   <g>
     <rect x="20" y="84" width="150" height="180" rx="14" fill="#ffffff" stroke="#7a9e7e" stroke-width="3"/>
     <circle cx="44" cy="104" r="14" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
-    <text x="44" y="109" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2b3a42">1</text>
+    <text x="44" y="109" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#222222">1</text>
     <text x="95" y="110" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#222222">first</text>
     <!-- hopping figure -->
     <circle cx="72" cy="170" r="17" fill="#c99567" stroke="#2b3a42" stroke-width="2"/>
@@ -47,7 +47,7 @@
   <g>
     <rect x="342" y="84" width="150" height="180" rx="14" fill="#ffffff" stroke="#6b93b6" stroke-width="3"/>
     <circle cx="366" cy="104" r="14" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
-    <text x="366" y="109" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2b3a42">3</text>
+    <text x="366" y="109" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#222222">3</text>
     <text x="417" y="110" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#222222">last</text>
     <!-- balancing figure -->
     <circle cx="394" cy="168" r="17" fill="#d9a066" stroke="#2b3a42" stroke-width="2"/>

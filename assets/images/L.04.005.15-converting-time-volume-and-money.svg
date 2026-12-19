@@ -18,7 +18,7 @@
 
   <!-- Volume card -->
   <rect x="182" y="80" width="150" height="250" rx="12" fill="#ffffff" stroke="#7a9e7e" stroke-width="3"/>
-  <text x="257" y="110" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#7a9e7e">Volume</text>
+  <text x="257" y="110" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#436b47">Volume</text>
   <rect x="225" y="132" width="64" height="80" rx="6" fill="#7a9e7e" stroke="#2b3a42" stroke-width="3"/>
   <rect x="232" y="152" width="50" height="52" rx="4" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
   <line x1="225" y1="148" x2="289" y2="148" stroke="#2b3a42" stroke-width="2"/>
@@ -33,7 +33,7 @@
   <circle cx="438" cy="160" r="20" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
   <text x="438" y="166" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2b3a42">1</text>
   <rect x="382" y="186" width="66" height="34" rx="3" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
-  <text x="415" y="209" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2b3a42">100</text>
+  <text x="415" y="209" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#222222">100</text>
   <text x="415" y="244" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#2b3a42">100 small = 1 large</text>
   <text x="415" y="276" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4f6d7a">rhythm: 100</text>
 

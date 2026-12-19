@@ -18,7 +18,7 @@
   <!-- shadowed figure -->
   <circle cx="101" cy="250" r="16" fill="#c9c4ba"/>
   <rect x="85" y="268" width="32" height="34" rx="9" fill="#c9c4ba"/>
-  <text x="101" y="292" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">who is left out?</text>
+  <text x="101" y="292" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#33505f">who is left out?</text>
 
   <!-- Medicine -->
   <rect x="183" y="64" width="146" height="250" rx="12" fill="#fdfbf7" stroke="#e0a458" stroke-width="2"/>
@@ -31,7 +31,7 @@
   <text x="256" y="222" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8a6d4a">their own care</text>
   <circle cx="256" cy="250" r="16" fill="#c9c4ba"/>
   <rect x="240" y="268" width="32" height="34" rx="9" fill="#c9c4ba"/>
-  <text x="256" y="292" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#8a6d4a">who is left out?</text>
+  <text x="256" y="292" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5a3d22">who is left out?</text>
 
   <!-- School -->
   <rect x="338" y="64" width="146" height="250" rx="12" fill="#fdfbf7" stroke="#7a9e7e" stroke-width="2"/>
@@ -44,7 +44,7 @@
   <text x="411" y="222" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3a5a3a">who learns easily</text>
   <circle cx="411" cy="250" r="16" fill="#c9c4ba"/>
   <rect x="395" y="268" width="32" height="34" rx="9" fill="#c9c4ba"/>
-  <text x="411" y="292" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3a5a3a">who is left out?</text>
+  <text x="411" y="292" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2a4a30">who is left out?</text>
 
   <text x="256" y="360" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4f6d7a">Language is a gate: whoever sets the language sets</text>
   <text x="256" y="382" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#4f6d7a">who is at home in the room and who is a stranger in it.</text>

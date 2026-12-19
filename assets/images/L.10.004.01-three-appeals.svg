@@ -25,7 +25,7 @@
   <text x="256" y="270" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#222222">feeling —</text>
   <text x="256" y="288" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#222222">what do I feel?</text>
   <rect x="201" y="308" width="110" height="30" rx="8" fill="#f6ead8"/>
-  <text x="256" y="328" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8a6d4a">a stirring image</text>
+  <text x="256" y="328" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#5a3d22">a stirring image</text>
 
   <!-- Logos column -->
   <rect x="338" y="64" width="146" height="300" rx="12" fill="#fdfbf7" stroke="#6b93b6" stroke-width="2"/>

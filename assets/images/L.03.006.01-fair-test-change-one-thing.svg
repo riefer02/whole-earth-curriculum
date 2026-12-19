@@ -40,5 +40,5 @@
   <!-- bottom note -->
   <rect x="120" y="410" width="272" height="60" rx="12" fill="#e0a458" opacity="0.25" stroke="#e0a458" stroke-width="2"/>
   <text x="256" y="446" text-anchor="middle" font-size="18" fill="#222222">Only ONE thing changes.</text>
-  <text x="256" y="468" text-anchor="middle" font-size="15" fill="#4f6d7a">Everything else stays the same.</text>
+  <text x="256" y="468" text-anchor="middle" font-size="15" fill="#3d5a68">Everything else stays the same.</text>
 </svg>

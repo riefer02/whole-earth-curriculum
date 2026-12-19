@@ -8,7 +8,7 @@
 
   <!-- Left: helpful -->
   <rect x="26" y="80" width="222" height="250" rx="16" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-  <text x="137" y="116" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#7a9e7e">helpful</text>
+  <text x="137" y="116" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#436b47">helpful</text>
   <!-- check -->
   <circle cx="137" cy="150" r="20" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
   <path d="M126 150 L134 158 L150 140" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>

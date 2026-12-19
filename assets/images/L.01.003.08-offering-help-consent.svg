@@ -76,7 +76,7 @@
     <path d="M104 418 L140 414 L140 442 Q140 452 126 452 L118 452 Q104 452 104 442 Z" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
     <line x1="102" y1="424" x2="142" y2="420" stroke="#2b3a42" stroke-width="3" stroke-linecap="round"/>
   </g>
-  <text x="139" y="404" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#7a9e7e">yes, please</text>
+  <text x="139" y="404" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#436b47">yes, please</text>
   <text x="139" y="466" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">we lift it together</text>
 
   <!-- Outcome 2: no thank you -->

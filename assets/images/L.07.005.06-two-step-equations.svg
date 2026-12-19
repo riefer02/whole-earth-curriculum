@@ -52,12 +52,12 @@
   <text x="256" y="206" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#222222">undo in reverse order</text>
 
   <text x="40" y="234" font-family="sans-serif" font-size="15" fill="#222222">Step 1 — undo "+ 3": subtract 3 from both sides</text>
-  <text x="60" y="258" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">2x + 3 − 3 = 11 − 3</text>
-  <text x="60" y="282" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">2x = 8</text>
+  <text x="60" y="258" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">2x + 3 − 3 = 11 − 3</text>
+  <text x="60" y="282" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">2x = 8</text>
 
   <text x="40" y="316" font-family="sans-serif" font-size="15" fill="#222222">Step 2 — undo "× 2": divide both sides by 2</text>
-  <text x="60" y="340" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">2x ÷ 2 = 8 ÷ 2</text>
-  <text x="60" y="364" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">x = 4</text>
+  <text x="60" y="340" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">2x ÷ 2 = 8 ÷ 2</text>
+  <text x="60" y="364" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">x = 4</text>
 
   <text x="256" y="392" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#222222">check: 2 × 4 + 3 = 8 + 3 = 11 ✓</text>
 

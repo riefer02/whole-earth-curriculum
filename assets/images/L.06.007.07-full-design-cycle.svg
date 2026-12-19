@@ -13,7 +13,7 @@
 
   <!-- outer document band -->
   <rect x="28" y="68" width="456" height="356" fill="none" stroke="#7a9e7e" stroke-width="4" rx="200" stroke-dasharray="10 7"/>
-  <text x="256" y="88" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#7a9e7e">document every step</text>
+  <text x="256" y="88" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#436b47">document every step</text>
 
   <!-- four steps around a loop -->
   <!-- research (top) -->

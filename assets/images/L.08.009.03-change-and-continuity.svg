@@ -13,8 +13,8 @@
   <text x="138" y="166" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">feet, camels, sails, ships, internet</text>
   <text x="138" y="190" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">money: salt, shells, cacao,</text>
   <text x="138" y="206" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">coins, paper, electronic credit</text>
-  <text x="138" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">(each new technology changed</text>
-  <text x="138" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">how — and who gained)</text>
+  <text x="138" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">(each new technology changed</text>
+  <text x="138" y="256" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">how — and who gained)</text>
 
   <!-- stayed column -->
   <rect x="266" y="72" width="216" height="250" rx="8" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>

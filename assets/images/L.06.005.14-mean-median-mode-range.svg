@@ -17,7 +17,7 @@
     <text x="220" y="342" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">4</text>
     <text x="280" y="342" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">5</text>
     <text x="460" y="342" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#222222">20</text>
-    <text x="260" y="372" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#6b93b6">books read</text>
+    <text x="260" y="372" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="bold" fill="#375f7d">books read</text>
 
     <g fill="#2b3a42">
       <circle cx="40" cy="310" r="6"/><circle cx="40" cy="294" r="6"/>

@@ -20,7 +20,7 @@
   <!-- right panel: return to calm -->
   <rect x="266" y="70" width="218" height="360" rx="12" fill="#7a9e7e" opacity="0.25" stroke="#2b3a42" stroke-width="2"/>
   <text x="375" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#222222">parasympathetic</text>
-  <text x="375" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#4f6d7a">the return to calm</text>
+  <text x="375" y="120" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#3d5a68">the return to calm</text>
   <circle cx="375" cy="188" r="34" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
   <path d="M338 222 Q338 204 375 204 Q412 204 412 222 L424 300 L404 360 L375 376 L346 360 L326 300 Z" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
   <path d="M340 250 Q310 272 298 322" fill="none" stroke="#2b3a42" stroke-width="2" stroke-linecap="round"/>
@@ -30,6 +30,6 @@
   <text x="375" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#222222">heart settles</text>
   <text x="375" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#222222">breath slows</text>
   <text x="375" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#222222">muscles release</text>
-  <text x="375" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4f6d7a">lets you rest and repair</text>
+  <text x="375" y="394" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#3d5a68">lets you rest and repair</text>
   <text x="256" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="15.0" fill="#222222">Trouble is a wave that never turns off — not the wave itself.</text>
 </svg>

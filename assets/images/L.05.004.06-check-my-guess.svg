@@ -29,7 +29,7 @@
 
   <!-- Right panel -->
   <rect x="262" y="64" width="228" height="250" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
-  <text x="376" y="92" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#7a9e7e">check with them</text>
+  <text x="376" y="92" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#436b47">check with them</text>
 
   <!-- two children talking -->
   <circle cx="340" cy="150" r="18" fill="#d9a06b" stroke="#2b3a42" stroke-width="2"/>

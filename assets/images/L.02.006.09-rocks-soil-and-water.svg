@@ -10,7 +10,7 @@
 
   <!-- Soil middle -->
   <rect x="40" y="212" width="432" height="96" fill="#e0a458" opacity="0.35" stroke="#2b3a42" stroke-width="3"/>
-  <text x="100" y="252" font-size="16" fill="#4f6d7a">soil</text>
+  <text x="100" y="252" font-size="16" fill="#3d5a68">soil</text>
   <!-- small stones in soil -->
   <ellipse cx="180" cy="270" rx="10" ry="7" fill="#4f6d7a" stroke="#2b3a42" stroke-width="2"/>
   <ellipse cx="320" cy="240" rx="8" ry="6" fill="#4f6d7a" stroke="#2b3a42" stroke-width="2"/>

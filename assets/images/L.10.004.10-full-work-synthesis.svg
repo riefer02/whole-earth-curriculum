@@ -17,12 +17,12 @@
   <text x="373" y="90" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2b3a42">Central argument</text>
   <text x="373" y="118" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#3a5a6a">the thing it was</text>
   <text x="373" y="136" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#3a5a6a">trying to show</text>
-  <text x="373" y="168" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">(from the argument chain)</text>
+  <text x="373" y="168" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#3d5a68">(from the argument chain)</text>
 
   <rect x="28" y="250" width="222" height="170" rx="12" fill="#f6ead8" stroke="#e0a458" stroke-width="2"/>
   <text x="139" y="276" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2b3a42">How they connect</text>
-  <text x="139" y="304" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8a6d4a">how does the work</text>
-  <text x="139" y="322" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#8a6d4a">argue its theme?</text>
+  <text x="139" y="304" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#5a3d22">how does the work</text>
+  <text x="139" y="322" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#5a3d22">argue its theme?</text>
 
   <rect x="262" y="250" width="222" height="170" rx="12" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2"/>
   <text x="373" y="276" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#2b3a42">My supported judgment</text>

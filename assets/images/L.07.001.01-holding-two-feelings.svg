@@ -40,7 +40,7 @@
   </g>
 
   <!-- Center AND -->
-  <text x="256" y="238" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#e0a458">AND</text>
+  <text x="256" y="238" text-anchor="middle" font-family="sans-serif" font-size="40" font-weight="bold" fill="#8a5a1a">AND</text>
 
   <!-- Right panel: sad -->
   <g>

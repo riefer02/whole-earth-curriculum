@@ -29,8 +29,8 @@
 
   <!-- formulas -->
   <rect x="300" y="166" width="190" height="80" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2" rx="6"/>
-  <text x="395" y="192" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6b93b6">C = π × d</text>
-  <text x="395" y="218" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6b93b6">C = 2 × π × r</text>
+  <text x="395" y="192" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#375f7d">C = π × d</text>
+  <text x="395" y="218" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#375f7d">C = 2 × π × r</text>
   <text x="395" y="240" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">π ≈ 3.14</text>
 
   <!-- approximations across cultures -->

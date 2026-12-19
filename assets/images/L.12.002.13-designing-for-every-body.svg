@@ -24,6 +24,6 @@
   <!-- handrail -->
   <path d="M404 320 L404 360 L428 360" fill="none" stroke="#2b3a42" stroke-width="2" stroke-linecap="round"/>
   <text x="375" y="428" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#222222">many ways in —</text>
-  <text x="375" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#4f6d7a">every body welcome</text>
+  <text x="375" y="444" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#3d5a68">every body welcome</text>
   <text x="256" y="482" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#222222">A ramp is not a favor — it is a door.</text>
 </svg>

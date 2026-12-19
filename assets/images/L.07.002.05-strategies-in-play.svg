@@ -9,7 +9,7 @@
   <!-- Spacing box -->
   <g>
     <rect x="40" y="96" width="150" height="74" rx="10" fill="#ffffff" stroke="#6b93b6" stroke-width="2"/>
-    <text x="115" y="126" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#6b93b6">Spacing</text>
+    <text x="115" y="126" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#375f7d">Spacing</text>
     <text x="115" y="144" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">where will each</text>
     <text x="115" y="160" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">person be?</text>
   </g>
@@ -17,7 +17,7 @@
   <!-- Timing box -->
   <g>
     <rect x="40" y="196" width="150" height="74" rx="10" fill="#ffffff" stroke="#7a9e7e" stroke-width="2"/>
-    <text x="115" y="226" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#7a9e7e">Timing</text>
+    <text x="115" y="226" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#436b47">Timing</text>
     <text x="115" y="244" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">when will we</text>
     <text x="115" y="260" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">move or pass?</text>
   </g>

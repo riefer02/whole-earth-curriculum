@@ -13,12 +13,12 @@
     <rect x="70" y="-18" width="26" height="20" rx="6" fill="#4f6d7a"/>
     <rect x="12" y="12" width="96" height="126" rx="16" fill="#fdfbf7" stroke="#4f6d7a" stroke-width="2"/>
     <text x="60" y="56" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2b3a42">today</text>
-    <text x="60" y="86" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#7a9e7e">&#10003;</text>
+    <text x="60" y="86" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="bold" fill="#436b47">&#10003;</text>
     <text x="60" y="118" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#222222">rest day</text>
   </g>
 
   <!-- Help side (left labels) -->
-  <text x="60" y="360" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#7a9e7e">helps</text>
+  <text x="60" y="360" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="bold" fill="#436b47">helps</text>
   <g font-family="sans-serif" font-size="14" fill="#222222">
     <text fill="#222222" font-size="14" x="60" y="384" text-anchor="middle">steps</text>
     <text fill="#222222" font-size="14" x="60" y="404" text-anchor="middle">activity</text>

@@ -28,10 +28,10 @@
     <text x="48" y="120">45</text>
     <text x="108" y="166" fill="#ffffff">sold 18</text>
     <text x="48" y="188">27</text>
-    <text x="132" y="224">left</text>
+    <text x="132" y="224" fill="#222222">left</text>
     <text x="260" y="224">+12</text>
     <text x="48" y="254">39</text>
-    <text x="168" y="290">in all</text>
+    <text x="168" y="290" fill="#222222">in all</text>
   </g>
 
   <!-- Steps -->

@@ -9,8 +9,8 @@
   <!-- center circle -->
   <circle cx="256" cy="250" r="66" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
   <text x="256" y="244" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#222222">government</text>
-  <text x="256" y="268" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4f6d7a">decides for</text>
-  <text x="256" y="284" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4f6d7a">everyone</text>
+  <text x="256" y="268" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#2b3a42">decides for</text>
+  <text x="256" y="284" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#2b3a42">everyone</text>
 
   <!-- connectors -->
   <line x1="256" y1="184" x2="256" y2="140" stroke="#2b3a42" stroke-width="2"/>
