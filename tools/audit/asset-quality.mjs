@@ -28,6 +28,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { execFileSync, execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
@@ -54,6 +55,17 @@ const ONLY_PATH = val('--path');
 const TOP = Number.parseInt(val('--top', '25'), 10);
 const REPORT = val('--report');
 const RENDER_CONCURRENCY = 8;
+const REVIEWED_FILE = path.join(ROOT, 'tools', 'audit', 'reviewed-advisories.json');
+const REVIEWED = loadReviewed();
+const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
+
+function loadReviewed() {
+  try {
+    return JSON.parse(fs.readFileSync(REVIEWED_FILE, 'utf8'));
+  } catch {
+    return {};
+  }
+}
 
 // --- house rules ------------------------------------------------------------
 // docs/art-style.md: 512px canvas, 12px type floor, calm low-saturation palette.
@@ -899,8 +911,19 @@ async function main() {
       }
     }
 
-    const score = findings.reduce((s, f) => s + f.weight, 0);
-    const highCount = findings.filter((f) => f.severity === 'high').length;
+    const fileHash = sha256(fs.readFileSync(file));
+    const reviewedFindings = [];
+    const activeFindings = findings.filter((f) => {
+      const entry = REVIEWED[f.rule]?.[name];
+      if (entry && entry.sha256 === fileHash) {
+        reviewedFindings.push({ rule: f.rule, severity: f.severity, detail: f.detail, note: entry.note });
+        return false;
+      }
+      return true;
+    });
+
+    const score = activeFindings.reduce((s, f) => s + f.weight, 0);
+    const highCount = activeFindings.filter((f) => f.severity === 'high').length;
     const priority =
       highCount > 0 || score >= 12
         ? 'high'
@@ -918,7 +941,8 @@ async function main() {
       alt: lessonInfo?.asset.alt ?? null,
       score,
       priority,
-      findings,
+      findings: activeFindings,
+      ...(reviewedFindings.length ? { reviewed: reviewedFindings } : {}),
       metrics,
       render: render.get(name) ?? null,
       history: history
@@ -949,15 +973,24 @@ async function main() {
 
   // Aggregate counts by rule.
   const byRule = new Map();
+  const reviewedByRule = new Map();
   for (const rec of records) {
     for (const f of rec.findings) {
       if (!byRule.has(f.rule)) byRule.set(f.rule, { rule: f.rule, ...RULES[f.rule], assets: [] });
       byRule.get(f.rule).assets.push(rec.file);
     }
+    for (const f of rec.reviewed ?? []) {
+      if (!reviewedByRule.has(f.rule)) reviewedByRule.set(f.rule, { rule: f.rule, assets: [] });
+      reviewedByRule.get(f.rule).assets.push(rec.file);
+    }
   }
   const ruleSummary = [...byRule.values()].sort(
     (a, b) => b.assets.length - a.assets.length || a.rule.localeCompare(b.rule),
   );
+  const reviewedSummary = [...reviewedByRule.values()].sort(
+    (a, b) => b.assets.length - a.assets.length || a.rule.localeCompare(b.rule),
+  );
+  const reviewedCount = reviewedSummary.reduce((sum, r) => sum + r.assets.length, 0);
 
   const priorityCounts = { high: 0, medium: 0, low: 0, clear: 0 };
   for (const r of records) priorityCounts[r.priority] += 1;
@@ -982,7 +1015,9 @@ async function main() {
       avgScore: Number((v.score / v.total).toFixed(2)),
     }));
 
-  const neverRevised = records.filter((r) => r.history?.neverRevised);
+  const neverRevised = records.filter((r) =>
+    r.findings.some((f) => f.rule === 'never-revised'),
+  );
   const revisedLast = {};
   for (const r of records) {
     const d = r.history?.last?.date ?? 'unknown';
@@ -1002,6 +1037,10 @@ async function main() {
             lessons: lessons.length,
             priority: priorityCounts,
             neverRevised: neverRevised.length,
+            reviewed: {
+              total: reviewedCount,
+              rules: reviewedSummary.map((r) => ({ rule: r.rule, assets: r.assets.length })),
+            },
             unreferenced: unreferenced.length,
             missingRefs: missingRefs.length,
           },
@@ -1035,13 +1074,21 @@ async function main() {
   push(
     `Priority: ${priorityCounts.high} high, ${priorityCounts.medium} medium, ${priorityCounts.low} low, ${priorityCounts.clear} clear.`,
   );
+  const neverRevisedAll = records.filter((r) => r.history?.neverRevised).length;
   push(
-    `Cohorts: ${neverRevised.length} never revised after authoring; ` +
+    `Cohorts: ${neverRevisedAll} never revised after authoring (${neverRevised.length} active); ` +
       Object.entries(revisedLast)
         .sort()
         .map(([m, c]) => `${m}: ${c}`)
         .join(', '),
   );
+  if (reviewedCount) {
+    push(
+      `Reviewed advisories dismissed: ${reviewedCount} (` +
+        reviewedSummary.map((r) => `${r.rule} ${r.assets.length}`).join(', ') +
+        ').',
+    );
+  }
   push(
     `Coverage: ${referenced.size} asset reference(s); ${unreferenced.length} unreferenced; ${missingRefs.length} missing.`,
   );
@@ -1120,9 +1167,12 @@ async function main() {
       records,
       lessons,
       ruleSummary,
+      reviewedSummary,
+      reviewedCount,
       priorityCounts,
       gradeRows,
       neverRevised,
+      neverRevisedAll,
       revisedLast,
       unreferenced,
       missingRefs,
@@ -1138,9 +1188,12 @@ function buildMarkdownReport({
   records,
   lessons,
   ruleSummary,
+  reviewedSummary,
+  reviewedCount,
   priorityCounts,
   gradeRows,
   neverRevised,
+  neverRevisedAll,
   revisedLast,
   unreferenced,
   missingRefs,
@@ -1158,7 +1211,16 @@ function buildMarkdownReport({
   lines.push(
     `- Priority queue: **${priorityCounts.high} high**, **${priorityCounts.medium} medium**, **${priorityCounts.low} low**, ${priorityCounts.clear} clear.`,
   );
-  lines.push(`- Never revised since authoring: **${neverRevised.length}**.`);
+  if (reviewedCount) {
+    lines.push(
+      `- Reviewed advisory dismissals: **${reviewedCount}** (${reviewedSummary
+        .map((r) => `${r.rule} ${r.assets.length}`)
+        .join(', ')}); see \`tools/audit/reviewed-advisories.json\`.`,
+    );
+  }
+  lines.push(
+    `- Never revised after authoring: **${neverRevisedAll}** (${neverRevised.length} active finding(s)).`,
+  );
   lines.push(`- Coverage: ${unreferenced.length} unreferenced SVG(s), ${missingRefs.length} missing reference(s).`);
   lines.push(
     `- Last-changed cohort: ${Object.entries(revisedLast)
@@ -1172,7 +1234,18 @@ function buildMarkdownReport({
   lines.push('| Rule | Severity | Weight | Assets |');
   lines.push('|---|---|---:|---:|');
   for (const r of ruleSummary) lines.push(`| \`${r.rule}\` | ${r.severity} | ${r.weight} | ${r.assets.length} |`);
+  if (!ruleSummary.length) lines.push('| _none_ | | | 0 |');
   lines.push('');
+  if (reviewedSummary?.length) {
+    lines.push('## Reviewed advisory dismissals');
+    lines.push('');
+    lines.push('These advisory findings were inspected and accepted as intentional; the ledger stores the reviewed file hash so any edit reopens the finding.');
+    lines.push('');
+    lines.push('| Rule | Assets |');
+    lines.push('|---|---:|');
+    for (const r of reviewedSummary) lines.push(`| \`${r.rule}\` | ${r.assets.length} |`);
+    lines.push('');
+  }
   lines.push('## Grade distribution');
   lines.push('');
   lines.push('| Grade | Assets | High | Medium | Low | Clear | Avg score |');

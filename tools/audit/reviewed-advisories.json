@@ -1,0 +1,558 @@
+{
+  "updated": "2026-12-19",
+  "note": "Advisory findings accepted after visual review. Each entry carries the SHA-256 of the file as reviewed; if the file changes, the dismissal expires and the rule reports again.",
+  "labels-float-free": {
+    "assets/images/L.03.006.05-states-of-matter.svg": {
+      "sha256": "0ff26c66bd0cffb61002277558938868d3d3484a740e59e983385902712317c3",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.10.011.09-ecosystem-services.svg": {
+      "sha256": "ebca30d5c0dc9ad5284b8ec85512c14a45036feebaee88ff0ed13925c88db106",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.10.001.08-beyond-the-labels.svg": {
+      "sha256": "b1fabfe7c364c5afe8ccebbae404863922a31229d5a21dd18a343148dc5b3906",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.00.001.04-feeling-clues.svg": {
+      "sha256": "b56aa80ab5e875182e034ddb339f71440405dea6e2d1a3a7b839f1ea27708104",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.00.001.07-things-we-share.svg": {
+      "sha256": "eff522d2e1c8b6ce6fb3c2d50a12d96ef7ce5b9e0d0e825978755c6a0bc2c9e5",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.00.003.02-universe-story.svg": {
+      "sha256": "09a85c082a96324df64d2fbb7128fa1213d83859703b12bff1a7e8a48adf06c3",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.00.004.07-glad-or-sad.svg": {
+      "sha256": "be5bacb7488ffb3917e68ffad3bdb7daa640069d07cd06f28277812675041fd2",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.00.005.08-my-name-in-marks.svg": {
+      "sha256": "f3d0aaa48653cbb4b904d79467f651399bbca2838459b10a7c215aa67949d378",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.00.006.10-capstone.svg": {
+      "sha256": "87c4de799e359f3980227dda82f4e4e86278afd55506053b14240fdf9c993c4d",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.00.013.02-the-groups-i-belong-to.svg": {
+      "sha256": "90b27215230cc2b9e0d6da17136f4be55057907cd43923a696e1be5869c53b36",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.00.013.04-all-of-me-all-of-us-celebration-and-care.svg": {
+      "sha256": "22c3d00dd5d052b326bef856fbfa0ce0016bb530b1a4fb094d62841ef8a65483",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.01.001.03-sentence-frame.svg": {
+      "sha256": "ec13aa795d33428443422368336f558df101b6862f876cba2aff0d1304211558",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.01.004.09-writing-letters-and-words.svg": {
+      "sha256": "daf1e2ebd07465e78b5b8f4fab46dbe67371a161f2241c586c08c5fd776e85d9",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.02.002.01-five-senses-five-doors.svg": {
+      "sha256": "2ec110e9cbaf7e72a275364e4c35a6d050fcfd4863e165d96ec38b66bea6c9b2",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.02.002.02-what-each-sense-tells-me.svg": {
+      "sha256": "6183df0772c6a56e8d08efc18901834361ced090fdbbb1e7dfcd3974dfa5e7be",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.02.008.03-balanced-meals-around-the-world.svg": {
+      "sha256": "f940ee12549756b8dd12b05be7aa84983c5f3983bd88ee81a38a0ebdfc5df748",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.02.008.05-why-we-wash-our-hands.svg": {
+      "sha256": "4da4e3c8e128b371ecb9decf8a5e83c4992c6ff34f7850bec6a605bc3dbd6250",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.02.008.07-my-trusted-adults-home-and-school.svg": {
+      "sha256": "aed5bdfadb3842a1dbbb0aa8afbc28eebcce8bfbf835116c4c88dbd81bc1b81a",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.02.008.08-asking-for-help-when-i-need-it.svg": {
+      "sha256": "9314559233743d7ad0af022ad43e7a2aa49bd74877e72f885d9839e585bc868c",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.001.02-mixed-feelings.svg": {
+      "sha256": "e7c30aed7269b45b03b5ee260ed2fe42e3d61995e0ef186741102e4c5ef8ba1d",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.006.06-heating-cooling.svg": {
+      "sha256": "1cdaa8d7fea93ec1c0ef973c6fdfa40a2d4f857ceb2c7101ba1269965aab1779",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.008.02-food-energy-to-grow-play-and-learn.svg": {
+      "sha256": "591f3ca993205c18beb8744161fa629788e370f262688643db21671b61209882",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.008.03-water-my-bodys-everyday-drink.svg": {
+      "sha256": "27a901de211b0533c1aec2974fe050e3203766982cc65753bd3d8b1dc69e6080",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.008.05-where-my-food-comes-from.svg": {
+      "sha256": "e4dfde41f826803766996a7af292c9d7fb1da703b88b12df2442c75d64d2d426",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.008.06-from-farm-and-garden-to-my-table.svg": {
+      "sha256": "1a98198ce0e93f934e8be49d2478f21c75ace220459c1fbbac6a8565fd1928ca",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.008.07-first-aid-for-minor-hurts.svg": {
+      "sha256": "8180ac27bbfddb9b1e526b1f2d5e514aacd3ff28195c7398b7f91a4ed6cdd75b",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.009.03-two-peoples-basic-needs.svg": {
+      "sha256": "cbd5ce7475af540ed5125197079714e5d06e96aac6584f27edd8aac3a7fae770",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.009.05-why-people-move.svg": {
+      "sha256": "6471871824c5d921994e1db5bea1dd1634962faff312bb7b2ba477ed010be57a",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.009.09-two-peoples-two-places.svg": {
+      "sha256": "5cda216e881cf27b514e6ee31b3d8865fd05dba1e3fe51985c3782a5a40c83c9",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.03.009.10-people-places-and-long-ago-capstone.svg": {
+      "sha256": "0a51ec4667496e0257bf6c597472fa3efa6ff683b86f7c213bce233761157eaf",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.04.008.04-respect-every-way-of-eating.svg": {
+      "sha256": "7d9d2d3f88f7a7feec6bf4ce0791c594bb1f59ced9c21bb392bf9059ada8c1ee",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.04.009.03-a-day-long-ago-a-day-today.svg": {
+      "sha256": "7e1750cf4631e7e22e08d4fe081ab8684ad11d5c298d5fe9239a0cbf7ed3c380",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.003.02-body-signals.svg": {
+      "sha256": "bc8e469592cfdfce6b6fa7e28b4002fef0e46e176a5995489819d26b2120b8e5",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.003.03-bodies-grow-at-different-rates.svg": {
+      "sha256": "06e34836fb4a5324bbcec55a4fcf4d5e490fff7dfec926d35db4d4ddb50f8d00",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.003.05-practice-builds-skill.svg": {
+      "sha256": "0c74e4dda6448bb8c44001c60047757d1873429be5dda650888cb5b293562bbb",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.003.07-movement-helps-the-heart.svg": {
+      "sha256": "3f539eed384a15d8b53f95e5cd5cf5a73db39c3c8f77da7aa02db32167c256da",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.004.06-check-my-guess.svg": {
+      "sha256": "436cae48866c44adf2aba0e0d10ccfab1677f47e81e12dccf5fb7c492e5c78d0",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.005.01-paraphrase-a-speakers-points.svg": {
+      "sha256": "0a8b9f389b87e8c17b41340a17bebeeb40198cfaafe8f3085bbbdf84875ecdd0",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.005.02-asking-clarifying-questions.svg": {
+      "sha256": "50cdb1f875e042080d8ea2cb932def1ad862c69f5e201bf947b1e5463f65dea1",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.005.08-purpose-and-point-of-view.svg": {
+      "sha256": "90a0c3f5ddc3a7161517649dc812d34ccb5f45621dcbcdbdb4af4bddeb3e0481",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.005.11-gathering-facts-from-sources.svg": {
+      "sha256": "faa4446095e77ca85c0d51290a84463f7b288a31ea31e25a64a0ed65b3b63b24",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.005.15-present-my-report.svg": {
+      "sha256": "25659ebfbe5bf245519847b52d7a1ff22d280716259118431548555f2022d37a",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.009.01-fuel-and-build.svg": {
+      "sha256": "73157637deb47a59f8fb549dba6a5cdcfa7f99992dba7db82405ea891e324187",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.009.02-protect-and-regulate.svg": {
+      "sha256": "69d524e7e90dd10505d963378da7efe4bbe64c1526f17e5ea6398580c9b90a76",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.009.03-too-little-over-time.svg": {
+      "sha256": "cb1afa675a33e41b81d9e50e5d597978b5e0bd194e85a2684f1da9731b3f8fb1",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.009.06-what-to-say.svg": {
+      "sha256": "a6f1a05b0b24368808ca32549b3a18c5f96da949f5ce5218b7162fa7a9854f8c",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.010.04-origin-stories.svg": {
+      "sha256": "abdd4ec7391f05a18a5e15b28cdff899368a2a7138bfe9078c7f384f9e631cba",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.05.011.07-comparing-countries.svg": {
+      "sha256": "3291ffa26731a1e2cb1b46b67eb42e423e05b8d02cbc509003f7c7e1ba0051cb",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.06.001.09-goal-cycle.svg": {
+      "sha256": "d8fff66af2f4f31261a89b3f6466a4e5954bde19de21c63c2db543a971e00f5e",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.06.004.12-formatting-my-argument-with-technology.svg": {
+      "sha256": "01808a69b50d598a1795b4aefb3aa1cc90027100562198541cb71ef33805fa0e",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.06.011.01-tools-design-needs-wants-values.svg": {
+      "sha256": "6d7d7e89851bcc3a83b9daf163af52e53baa32396837dc44759d626ae4000941",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.06.011.02-technology-access-fairness.svg": {
+      "sha256": "653d116391c03e9c63ae28e51e083af93e68b9299f601115fbf89e7ca93b2e79",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.06.011.04-persuasion-loaded-words-images.svg": {
+      "sha256": "a45cdce3582cf522239f7f1dc967f0a365c119094e0f01bf73a5872383564be8",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.07.001.01-holding-two-feelings.svg": {
+      "sha256": "c14cbca49384073fcc4b0a8059cde21c40e35536c5c16e60ea2181a2f3946716",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.07.001.05-changing-story.svg": {
+      "sha256": "392caa45f7184b8f9ab318b569da935e80c1c222653788a16a27c653cf0b07dd",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.07.001.07-label-vs-person.svg": {
+      "sha256": "f40dfc3dc3da13a14fc0a1aa04a3be813f33ea0875163d81eee69550c16ca6cd",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.07.003.07-seeking-to-understand.svg": {
+      "sha256": "eda98982181714031717d4007dadfb07c89779d86c34c4fec69a8d277e14bef1",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.08.006.03-model-revision.svg": {
+      "sha256": "7ff08f960ff50cf11308c0ec6b6fbae99338cbf7de4399306a801c321c98706c",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.08.006.08-star-lifecycle.svg": {
+      "sha256": "441a8a3a999eacf6629def3f2565d3055fbcf62fbe7ce63c17447ae32a68e1e5",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.09.005.02-consent-choices.svg": {
+      "sha256": "3e2a4a2296d5da5bec8f5ed6407ad7afd20e577403a43ab72c64ad8128ed73e0",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.09.006.02-synthesize-spoken-sources.svg": {
+      "sha256": "414f04239cfb0a124952edad83071763cc6627808c0b6274ecf382cbfd976895",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.09.008.06-atom-bonding.svg": {
+      "sha256": "9a84d0ce061e883bb087005ffcb82fc83e7b8302d2e0edc706d0e6c6e2e99c6b",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.09.011.02-consequences-ripple.svg": {
+      "sha256": "3c786739439f2f5f9f3bff321ab58f915c5ca59ef3580f316741ffaf90b12d0c",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.09.011.03-duties-branches.svg": {
+      "sha256": "e4641f4ad2cbe4171acc4215cad48e31aa1f68b3dc406f0832f76778a82e7983",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.09.011.04-virtue-loop.svg": {
+      "sha256": "4e9f81bc76955f5001afa87dface12105a3a10b65cd0a31d7b9b40e14e475b77",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.09.011.06-conscience-loop.svg": {
+      "sha256": "0683dc1a74fac7eba1dbe7251a70b9e3be6380185ed7c264d742268e5d8ea3b8",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.09.011.09-human-rights-map.svg": {
+      "sha256": "6726492b4fc0749fbe0ab8881a71a5dde1c525dc3534efc0d32206283c1174f0",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.10.001.03-mirror-in-my-pocket.svg": {
+      "sha256": "6587530f5369f8db315fa66f8fbea862b700cfa90bf4845a4d9a60b53439fe10",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.10.001.06-who-told-me-who-i-am.svg": {
+      "sha256": "99c036baddc5138f56c109bdd47650c5f1bca15d3b1abfeb2d2e87ec7731e939",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.10.001.07-identity-across-time-place.svg": {
+      "sha256": "84f4389b917bd9ed527eb665ad406c6ece7f7a89e287aa80706829bd373a5979",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.10.001.09-my-considered-position.svg": {
+      "sha256": "37bd539e88a7c718d4a807da47f61f4ba6884169dfde3f7095403273fb6d806f",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.10.001.12-acting-on-my-judgment.svg": {
+      "sha256": "7e525413d974cf865de57943e4dc01e0610b46195881becc8c4df0b1e7a9b9c3",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.10.002.10-diet-claim-evidence.svg": {
+      "sha256": "dee35a1f57980cb767b1cae553790de87248eff902392a5b22f1e05a99c88de1",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.10.010.01-ethics-as-reasoned-weighing.svg": {
+      "sha256": "eee7fa022b845a1d4b6e57cc2b12dfcf7e49e14a4c0ffadfa69ebfb8ce345646",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.11.002.08-movement-traditions.svg": {
+      "sha256": "b4d0b4068323d7e72b17f196f4581d20c000d01d3ef668b595216354392925d8",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.11.006.09-the-atom.svg": {
+      "sha256": "a5211492fb40020e16d6b12fc01ea82f7e634f56f94ddd7d25b8a7616d897f17",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    },
+    "assets/images/L.11.008.09-two-views-of-disability.svg": {
+      "sha256": "566792435f1e67cddcfbd796aa683c521b7dab7ba0cbbe6e806f53f3933040ba",
+      "note": "Reviewed in rendered contact sheet: the small circles are illustration elements (faces, icons, particles, or swatches), not callout markers."
+    }
+  },
+  "text-in-transformed-group": {
+    "assets/images/L.11.010.02-responsibility-when-choices-are-shaped.svg": {
+      "sha256": "aff3099f130f1dd4356cd18e91a05a75426a1c6275383d564ec9932b2c50b7f7",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.10.001.08-beyond-the-labels.svg": {
+      "sha256": "b1fabfe7c364c5afe8ccebbae404863922a31229d5a21dd18a343148dc5b3906",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.04.004.13-editing-and-publishing.svg": {
+      "sha256": "041a311cab214725967e8fd672dbabc93a7412a80d5341b33db8b1e6dc7d0e93",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.05.012.06-water-cycle.svg": {
+      "sha256": "8a4d3a97f0ca9bf0b82168916dfa8bc09b83769624bf98249a51a5d72dc1c270",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.06.005.07-tables-graphs-two-quantities.svg": {
+      "sha256": "adecc88bfb0d9cf430d26194c5896217a214b68d736e22fc372ed50db53f74c4",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.06.005.09-area-volume.svg": {
+      "sha256": "1328e95fb7df8b3ded485a2f470dda90f972142834133cfc8893934defd51aef",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.10.002.07-progressive-effort-recovery.svg": {
+      "sha256": "e78271acba17b6c47f2fb4ad56447bc533d787afafdc582364933233ea7759e2",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.10.002.11-food-footprint.svg": {
+      "sha256": "07f590a9bd6df76d766cfacd9b076e73403feb6cfa81e4244e202929485e6ae1",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.10.006.01-reading-data-mean-and-range.svg": {
+      "sha256": "56b87a0f21f5be2ee38fa134c515d296dc68ede71bb80693c79fb8002a92139f",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.11.002.02-breath-square.svg": {
+      "sha256": "b23e2c05ae6c3334933c7bf790428c1aba1bf2c3e4daa48752076a2a0af88ec4",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.11.004.03-speech-architecture.svg": {
+      "sha256": "82662cc0d79e65f240920c75762f1efd075012fff82b7e15f95afa0d87054721",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    },
+    "assets/images/L.11.005.05-vectors-size-and-direction.svg": {
+      "sha256": "1bf5a22b6586dbfb41319365f47e0c450c01e57dd8f97257f0b92200bb32d9b4",
+      "note": "Reviewed in rendered contact sheet: deliberate rotated/transformed label or annotation, legible inside the frame."
+    }
+  },
+  "never-revised": {
+    "assets/images/L.03.006.05-states-of-matter.svg": {
+      "sha256": "0ff26c66bd0cffb61002277558938868d3d3484a740e59e983385902712317c3",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.10.011.09-ecosystem-services.svg": {
+      "sha256": "ebca30d5c0dc9ad5284b8ec85512c14a45036feebaee88ff0ed13925c88db106",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.010.02-responsibility-when-choices-are-shaped.svg": {
+      "sha256": "aff3099f130f1dd4356cd18e91a05a75426a1c6275383d564ec9932b2c50b7f7",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.02.006.06-materials-and-their-jobs.svg": {
+      "sha256": "5b102359b35a3fec528026aa399363af0895eed0eb37937b2a8b7c6f8c31cd71",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.02.011.03-where-info-comes-from.svg": {
+      "sha256": "1399537916c30463898764f1f0ceae0c8c8d711bbcacd32a4af38284a0948556",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.02.011.04-true-info-or-selling.svg": {
+      "sha256": "35ddaa3b37247dd421e1ecb7e9f61e0231dda29a73dbd4e1518ff9230e427088",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.03.006.03-food-chain.svg": {
+      "sha256": "8664c332b2ae655eec797c5976cc3c98282a023dfd6e53b665586659ed26fce7",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.03.011.02-one-job-then-and-now.svg": {
+      "sha256": "6bce9bd91fe41c920d87a725381deadeca484ecc14304cd0b9763ca94f0ff036",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.03.011.03-advertisement-or-information.svg": {
+      "sha256": "07fd1f1d1fb499ba4ea2880e28459628ff4cd580241c6d6072092d9ea6b18a3c",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.03.011.07-runs-out-or-comes-back.svg": {
+      "sha256": "bfe9856030d781d7b1e2d147a81aebd0d2dd49427bd30f0f235a333f4b8af2b3",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.03.011.08-one-resource-using-less.svg": {
+      "sha256": "b95026b4d38bd4aa179984df691ebbb5496027fb3ed10f8464fabcfe07439289",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.04.006.05-living-and-nonliving-ecosystem-web.svg": {
+      "sha256": "b1b504eed241e32d608120bfc145a184572a6e6b91439ec23536a3e345e3c090",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.04.007.01-depth-in-art.svg": {
+      "sha256": "abc95bdddd9ece69b07e694c23782e07e6c0ee32fb4db0696e0b26d501c0c677",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.04.007.04-reading-a-melody.svg": {
+      "sha256": "1011c93367603179e18064371432b831c364cd428da5a403f7421ca4b1877ab3",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.06.003.01-friendship-changes.svg": {
+      "sha256": "f69f8ac3957dac94f89efb12acbfcf8c497e40034fb614e3c75cb9367c7be8e6",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.06.003.05-empathy-vs-sympathy.svg": {
+      "sha256": "7caecab2f132db79b0fd635ee50d0a6bb855428dca5d4cf51c415bc3967d7aab",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.06.003.06-perspective-taking.svg": {
+      "sha256": "460dd0e1a998bca8a0607730216c49f8ebb00d463dc7acc490242c7d9c793a5d",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.06.012.05-together-and-fair.svg": {
+      "sha256": "b415942eca6c0870b9501bd8bfc7f2d8eec9121f1c3b503592dd1b320cb24219",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.07.003.09-when-a-community-changes.svg": {
+      "sha256": "8cc4c9daa9b824f48194947ce6510dd37a4d2420c5ffa9a2dca1c25267a8b777",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.08.008.02-four-keys-food-safety.svg": {
+      "sha256": "f846c2a411a6cc652dd45219cd55ab3a34a91b6249e976c92934047760f2c1fc",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.08.008.03-balanced-meal.svg": {
+      "sha256": "0c991ef08335d7fd13d7402c53f1e59b6ecbe3822dd0938280b8a8fa38b5f872",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.08.008.05-eating-patterns-day.svg": {
+      "sha256": "edbf29046e8e64225576ef3a5de0b72a062425f36c8012b7f0bb1868e2cce842",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.10.011.06-fact-vs-interpretation.svg": {
+      "sha256": "05ee5241eeb5ba84580917f7a6bd692bfef83b4514fa98ccb9e4c36ea0a7e741",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.10.011.13-sustainability-evaluation.svg": {
+      "sha256": "842de11201e428205da433ac1473dafcaefa049b4495bd2ab74a40d38a8c47e4",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.002.07-one-practice-many-bodies.svg": {
+      "sha256": "70e3f9b1e26dcf190598fd791506b1008f2357ec39fffdf4182276a600f35941",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.010.06-changing-an-unjust-law.svg": {
+      "sha256": "0e9468b7d35fe50ca7dd94d1e3409b6be74efcf38bc870c380d84e43fd3ca9b3",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.010.10-a-problem-we-cant-solve-alone.svg": {
+      "sha256": "18241f10cc7fe72c3f6c28bf188a3d7544c94fe1811793b78cfb93503eb3a180",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.010.12-solidarity-across-distance.svg": {
+      "sha256": "8be7bd20a99d7c784f7ebea93a69f7d781337b0085fc37c49ad09f9e619d6010",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.010.13-one-conflict-many-sides.svg": {
+      "sha256": "d3f4f7103ac5958678f97cabdcaa07aef9857eacc2831603355d957f9ab03a2e",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.011.02-the-debate-over-regulating-a-technology.svg": {
+      "sha256": "ea716c2e447de64709fa6f006bcd68e6728f3871b03c8e8638306ae61f4e5723",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.011.04-arguing-for-fairer-access.svg": {
+      "sha256": "29fa80dec94e76dec17a15b0e91fb2e4f4042eb498b98669da4f876284575b10",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.011.08-arguing-for-what-should-change.svg": {
+      "sha256": "960e614a76590531662e2ea28c7428a34f12e692e7e683dd3a9c48697b1fc1fd",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.011.10-the-water-cycle.svg": {
+      "sha256": "529c3f8c7fdf9a17683861b06a598f826c488c2163c88ef76de8bf822836bd51",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.011.12-the-more-than-human-world.svg": {
+      "sha256": "cb23022274af9489d0591d3efe279383f32ecd98a23a2a2aaa7be95d70b069c6",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.012.01-values-purpose-meaning.svg": {
+      "sha256": "3a509a7073a8a3d0c763c4dcd6a8d426790a3ed4c0a19a06675424d8a835e461",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.11.012.06-mutual-aid-accountability.svg": {
+      "sha256": "b96bddb25580a7bdb11211938ec2b320fc6244b9dd302b5917d2e742eed0f2a7",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.001.02-feeling-and-fairness.svg": {
+      "sha256": "7447508acc0ccc22e5d0852485ccbd8584ad18bf51d649df54b26955af63ad81",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.001.06-one-self-across-contexts.svg": {
+      "sha256": "8d86cb79ac29975de9f94aad08899ad2a5feafabd1fee84ba89d50edddd447c2",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.001.13-through-the-setback.svg": {
+      "sha256": "870f1b0c505f7b5823321c565e86d6bf34935c7059ab807a4b179ff4f907c882",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.001.14-what-sustains-me.svg": {
+      "sha256": "c478e4faf7b7d86e9a2dda7b831b0d9e5c89afa36c48126e8635c07595b5ffc5",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.002.01-the-body-that-thinks-and-feels.svg": {
+      "sha256": "d193046768b6bf8a5ae2d93c139109fcee9a2b38b3aaaa63d7cdfd72245525eb",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.002.04-a-framework-i-can-carry-and-explain.svg": {
+      "sha256": "4e79b66c9e7bf8cf0222223c707ebbcfb046312587804a3272255007b386712a",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.003.06-many-views-one-problem.svg": {
+      "sha256": "22b6b92fd5d89d070d986b94068fa3cb90325abb86117e967414914f46d4d4ce",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.003.09-whos-in-whos-out.svg": {
+      "sha256": "6c8b215e041b13ce5a498097b98ac079e6cf99d1abfb327592f1fa768230cec7",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.003.12-mutual-aid-not-just-charity.svg": {
+      "sha256": "7ca20e6b98393961ee5e2e944eb74d219968bd4a9e36be807bbfbd84264dfd0b",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.003.13-local-action-global-solidarity.svg": {
+      "sha256": "159cb3179dbc19b6c1d3daed5038b0237f3259304346d34ef2a0b0312c051f78",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.003.14-the-ethic-i-carry-forward.svg": {
+      "sha256": "8692feab137716c1020d5b9c8d0027536b734e21126ec61e705eb57a851d4a2c",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    },
+    "assets/images/L.12.012.02-my-meaningful-life-goal-handing-myself-to-adult-life.svg": {
+      "sha256": "853e4fdcd2c26053ab51c5fc19109c31ae4ec07e1e2591df01d481f7ccbbc20e",
+      "note": "Reviewed in rendered contact sheet on 2026-12-19: visually sound; no further revision needed."
+    }
+  }
+}

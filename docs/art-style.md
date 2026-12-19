@@ -91,6 +91,9 @@ cards, label collisions, overlong alt text, and whether an asset has never been
 revised since authoring. It prints the priority queue and can write a Markdown report
 with `--report assets-audit.md`; add `--grade 04` or `--all` to narrow or expand it.
 CI runs the static pass with `--strict`, which fails on any new high/medium finding.
+Advisory findings accepted after visual review are recorded with the reviewed file's
+SHA-256 in `tools/audit/reviewed-advisories.json`; editing the file expires the
+dismissal automatically, so reviewed exceptions cannot go stale.
 
 Two audit rules are advisory by design and will fire on good graphics:
 

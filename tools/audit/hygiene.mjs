@@ -22,6 +22,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -60,8 +61,34 @@ const BOILERPLATE = [
 ];
 
 const findings = [];
-const flag = (group, file, rule, detail, severity) =>
+
+// Advisory findings accepted after visual review carry the reviewed file's
+// SHA-256 in this ledger; any later edit expires the dismissal automatically.
+const REVIEWED_FILE = path.join(ROOT, 'tools', 'audit', 'reviewed-advisories.json');
+let REVIEWED = {};
+try {
+  REVIEWED = JSON.parse(fs.readFileSync(REVIEWED_FILE, 'utf8'));
+} catch {
+  REVIEWED = {};
+}
+const hashCache = new Map();
+const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
+function isReviewed(rule, relPath) {
+  const entry = REVIEWED[rule]?.[relPath];
+  if (!entry?.sha256) return false;
+  if (!hashCache.has(relPath)) {
+    try {
+      hashCache.set(relPath, sha256(fs.readFileSync(path.join(ROOT, relPath))));
+    } catch {
+      return false;
+    }
+  }
+  return hashCache.get(relPath) === entry.sha256;
+}
+const flag = (group, file, rule, detail, severity) => {
+  if (isReviewed(rule, file)) return;
   findings.push({ group, file, rule, detail, severity });
+};
 
 function walk(dir, match) {
   const out = [];
