@@ -47,6 +47,7 @@ const val = (flag, dflt = null) => {
 const SHOW_ALL = has('--all');
 const AS_JSON = has('--json');
 const DO_RENDER = has('--render');
+const STRICT = has('--strict');
 const NO_GIT = has('--no-git');
 const GRADE = val('--grade');
 const ONLY_PATH = val('--path');
@@ -932,6 +933,19 @@ async function main() {
   }
 
   records.sort((a, b) => b.score - a.score || a.file.localeCompare(b.file));
+
+  if (STRICT) {
+    const blocking = records.filter((r) =>
+      r.findings.some((f) => f.severity === 'high' || f.severity === 'medium'),
+    );
+    if (blocking.length) {
+      console.error(`FAIL: ${blocking.length} asset(s) have high/medium findings.`);
+      for (const r of blocking.slice(0, 20)) {
+        console.error(`  ${r.file}: ${r.findings.filter((f) => f.severity !== 'low').map((f) => f.rule).join(', ')}`);
+      }
+      process.exit(1);
+    }
+  }
 
   // Aggregate counts by rule.
   const byRule = new Map();
