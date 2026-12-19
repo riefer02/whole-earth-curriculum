@@ -259,7 +259,7 @@ function auditSvg(file) {
     flag('asset', name, 'no-viewbox', 'no viewBox — will not scale', 'must-fix');
     return;
   }
-  const [, , vw] = vb.split(/[\s,]+/).map(Number);
+  const [vx, , vw] = vb.split(/[\s,]+/).map(Number);
 
   if (!/role="img"/.test(src)) flag('asset', name, 'no-role-img', 'missing role="img"', 'must-fix');
   if (!/<title[\s>]/.test(src)) flag('asset', name, 'no-title', 'missing <title>', 'must-fix');
@@ -285,9 +285,9 @@ function auditSvg(file) {
     const w = estWidth(t.content, t.size);
     const left = t.anchor === 'middle' ? t.x - w / 2 : t.anchor === 'end' ? t.x - w : t.x;
     const right = left + w;
-    if (right > vw - 2 || left < 2) {
+    if (right > vx + vw - 2 || left < vx + 2) {
       flag('asset', name, 'text-off-canvas',
-        `"${t.content.slice(0, 38)}" ends at ${Math.round(right)}px of ${vw}`, 'must-fix');
+        `"${t.content.slice(0, 38)}" ends at ${Math.round(right - vx)}px of ${vw}`, 'must-fix');
     }
     if (t.size !== Math.round(t.size * 2) / 2) {
       flag('asset', name, 'auto-fitted-type',

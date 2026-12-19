@@ -67,9 +67,15 @@ const FAINT_STD = 0.095;
 const PREFERRED_ALT_MIN = 40;
 const LONG_ALT = 320;
 const LONG_DESC = 700;
-const TEXT_HEAVY_TEXTS = 8;
-const TEXT_HEAVY_SHAPES = 5;
-const TEXT_OVERLOAD = 30;
+// "Text-heavy" is a wall of labels with barely any drawn structure. A concept
+// card with a handful of coloured boxes and 8-12 labels is a normal infographic,
+// not a failure; calibrated against the 1,694-graphic corpus.
+const TEXT_HEAVY_RULES = [
+  { texts: 8, shapes: 2 },
+  { texts: 14, shapes: 3 },
+];
+const TEXT_OVERLOAD_TEXTS = 30;
+const TEXT_OVERLOAD_RATIO = 4; // text runs per drawn element
 
 const RULES = {
   'render-failed': { severity: 'high', weight: 10 },
@@ -609,11 +615,13 @@ function analyzeStatic(file, src, lessonInfo, history) {
     );
   }
 
-  if (vw !== HOUSE_WIDTH) {
-    add('wide-canvas', `viewBox is ${vw}x${vh}, not 512px wide`);
+  if (vw > HOUSE_WIDTH) {
+    add('wide-canvas', `viewBox is ${vw}px wide (>512px), which shrinks effective type`);
   }
 
-  // Off-canvas text and transformed text — same geometry as tools/audit/hygiene.mjs.
+  // Off-canvas text and transformed text — same geometry as tools/audit/hygiene.mjs,
+  // relative to the viewBox origin (some trimmed canvases start at x/y > 0).
+  const vx = vb?.x ?? 0;
   const offCanvas = [];
   const transformed = [];
   for (const t of runs) {
@@ -624,9 +632,9 @@ function analyzeStatic(file, src, lessonInfo, history) {
     const w = t.content.length * t.size * 0.47;
     const left = t.anchor === 'middle' ? t.x - w / 2 : t.anchor === 'end' ? t.x - w : t.x;
     const right = left + w;
-    if (right > vw - 2 || left < 2) {
+    if (right > vx + vw - 2 || left < vx + 2) {
       offCanvas.push(
-        `"${t.content.slice(0, 28)}" spans ${left.toFixed(0)}..${right.toFixed(0)} of ${vw}px`,
+        `"${t.content.slice(0, 28)}" spans ${(left - vx).toFixed(0)}..${(right - vx).toFixed(0)} of ${vw}px`,
       );
     }
   }
@@ -717,14 +725,20 @@ function analyzeStatic(file, src, lessonInfo, history) {
 
   // Composition signals that do not need a renderer.
   const textCount = texts.length;
-  if (textCount >= TEXT_HEAVY_TEXTS && m.visualElements <= TEXT_HEAVY_SHAPES) {
+  if (TEXT_HEAVY_RULES.some((r) => textCount >= r.texts && m.visualElements <= r.shapes)) {
     add(
       'text-heavy',
-      `${textCount} text runs vs ${m.visualElements} drawing element(s) — mostly a text card`,
+      `${textCount} text runs vs ${m.visualElements} drawing element(s) — a wall of text with almost no drawn structure`,
     );
   }
-  if (textCount >= TEXT_OVERLOAD) {
-    add('text-overload', `${textCount} text runs on one 512px canvas — crowded`);
+  if (
+    textCount >= TEXT_OVERLOAD_TEXTS &&
+    textCount / Math.max(m.visualElements, 1) >= TEXT_OVERLOAD_RATIO
+  ) {
+    add(
+      'text-overload',
+      `${textCount} text runs against ${m.visualElements} drawing element(s) — ${Math.round(textCount / Math.max(m.visualElements, 1))} labels per element`,
+    );
   }
 
   // Lesson alt/desc weight (readability for screen-reader users).
