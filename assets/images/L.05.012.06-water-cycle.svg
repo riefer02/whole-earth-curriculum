@@ -78,7 +78,7 @@
 
   <!-- ocean -->
   <path d="M428,502 Q444,490 460,502 L500,502 L500,530 L428,530 Z" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
-  <text x="464" y="496" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">ocean</text>
+  <text x="464" y="544" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">ocean</text>
 
   <text x="256" y="556" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2b3a42">Why it cycles: the Sun pushes water up; gravity pulls it down;</text>
   <text x="256" y="572" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">water is reused, not made new.</text>

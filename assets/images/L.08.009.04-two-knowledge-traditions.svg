@@ -35,6 +35,22 @@
   <text x="376" y="272" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">(sailing guides and</text>
   <text x="376" y="288" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#2b3a42">written tables)</text>
 
+  <!-- wayfinding icon: star, waves, cloud -->
+  <g stroke="#2b3a42" stroke-width="2" stroke-linejoin="round">
+    <polygon points="136,300 142,316 158,322 142,328 136,344 130,328 114,322 130,316" fill="#eef3f8"/>
+    <path d="M92 338 q11 -8 22 0 t22 0" fill="none" stroke="#4f6d7a" stroke-linecap="round"/>
+    <path d="M164 306 q9 -10 18 0 q8 -4 12 4 h-34 q2 -7 4 -4 z" fill="#ffffff" stroke="#2b3a42" stroke-width="1.8"/>
+  </g>
+
+  <!-- astrolabe icon: sun and compass ring -->
+  <g stroke="#2b3a42" stroke-width="2" stroke-linejoin="round">
+    <circle cx="376" cy="322" r="18" fill="#eef3f8"/>
+    <circle cx="376" cy="322" r="9" fill="#ffffff"/>
+    <path d="M376 296 v8 M376 340 v8 M350 322 h8 M394 322 h8" fill="none" stroke-linecap="round"/>
+    <path d="M376 322 L388 310" fill="none" stroke-linecap="round"/>
+    <circle cx="376" cy="322" r="3" fill="#e0a458"/>
+  </g>
+
   <!-- agreement band -->
   <rect x="24" y="376" width="464" height="128" rx="8" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
   <text x="256" y="396" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#222222">Where they agree: both read the sky and sea —</text>

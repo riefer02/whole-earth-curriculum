@@ -34,5 +34,27 @@
   <text x="330" y="420" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#4f6d7a">you — formal</text>
   <text x="256" y="437" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#4f6d7a">the language requires a choice</text>
 
+  <!-- row icons: family, tea, respect -->
+  <g stroke="#2b3a42" stroke-width="1.5">
+    <circle cx="454" cy="126" r="4.5" fill="#e6bb92"/>
+    <circle cx="473" cy="126" r="4.5" fill="#ab7a4e"/>
+    <circle cx="463.5" cy="136" r="3.5" fill="#f5d6b6"/>
+    <path d="M445 146 q0 -10 9 -10 q9 0 9 10 z" fill="#6b93b6"/>
+    <path d="M465 146 q0 -11 8 -11 q8 0 8 11 z" fill="#7a9e7e"/>
+    <path d="M455 148 q0 -8 8.5 -8 q8.5 0 8.5 8 z" fill="#e0a458"/>
+  </g>
+  <g stroke="#2b3a42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M446 250 h28 v12 q0 8 -14 8 q-14 0 -14 -8 z" fill="#eef3f8"/>
+    <path d="M474 254 q10 0 8 8 q-2 7 -10 6" fill="none"/>
+    <line x1="440" y1="274" x2="480" y2="274" stroke="#2b3a42" stroke-width="2" stroke-linecap="round"/>
+    <path d="M455 242 q-3 -5 0 -9 M465 242 q-3 -5 0 -9" fill="none" stroke="#4f6d7a"/>
+  </g>
+  <g stroke="#2b3a42" stroke-width="2" stroke-linejoin="round">
+    <rect x="445" y="378" width="26" height="18" rx="6" fill="#eef3f8"/>
+    <path d="M451 396 l-3 8 l10 -8 z" fill="#eef3f8"/>
+    <rect x="460" y="388" width="26" height="18" rx="6" fill="#eef4ee"/>
+    <path d="M468 406 l7 7 l3 -9 z" fill="#eef4ee"/>
+  </g>
+
   <text x="256" y="482" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#2b3a42">A language sorts the world the way its speakers value it.</text>
 </svg>

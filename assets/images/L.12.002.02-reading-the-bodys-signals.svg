@@ -9,10 +9,10 @@
     <circle cx="240" cy="116" r="34"/>
     <rect x="230" y="144" width="20" height="18" rx="8"/>
     <rect x="204" y="152" width="72" height="168" rx="30"/>
-    <path d="M210 172 L186 286" stroke="#dfe9ef" stroke-width="18" stroke-linecap="round" fill="none"/>
-    <path d="M270 172 L294 286" stroke="#dfe9ef" stroke-width="18" stroke-linecap="round" fill="none"/>
-    <path d="M222 308 L214 418" stroke="#dfe9ef" stroke-width="24" stroke-linecap="round" fill="none"/>
-    <path d="M258 308 L266 418" stroke="#dfe9ef" stroke-width="24" stroke-linecap="round" fill="none"/>
+    <path d="M210 172 L186 286" stroke="#b7bfc4" stroke-width="30.6" stroke-linecap="round" fill="none"/>
+    <path d="M270 172 L294 286" stroke="#b7bfc4" stroke-width="30.6" stroke-linecap="round" fill="none"/>
+    <path d="M222 308 L214 418" stroke="#b7bfc4" stroke-width="40.8" stroke-linecap="round" fill="none"/>
+    <path d="M258 308 L266 418" stroke="#b7bfc4" stroke-width="40.8" stroke-linecap="round" fill="none"/>
     <ellipse cx="212" cy="424" rx="13" ry="6"/>
     <ellipse cx="268" cy="424" rx="13" ry="6"/>
   </g>

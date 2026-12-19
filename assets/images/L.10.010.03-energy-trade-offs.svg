@@ -20,7 +20,7 @@
       <path d="M256 160 L256 100"/>
       <path d="M244 104 L268 104"/>
       <path d="M256 104 L234 88 M256 104 L278 88"/>
-      <circle cx="256" cy="100" r="4" fill="#2b3a42"/>
+      <circle cx="256" cy="100" r="4" fill="#233036"/>
       <path d="M240 160 L272 160"/>
     </g>
     <!-- forest -->
@@ -32,7 +32,7 @@
       <path d="M438 160 L438 126"/>
       <path d="M428 130 L438 106 L448 130 Z"/>
     </g>
-    <line x1="30" y1="196" x2="482" y2="196" stroke="#2b3a42" stroke-width="2"/>
+    <line x1="30" y1="196" x2="482" y2="196" stroke="#233036" stroke-width="3.4"/>
     <g font-size="12" fill="#2b3a42">
       <text fill="#2b3a42" text-anchor="middle" font-size="12" x="40" y="216" font-weight="bold">benefits</text>
       <text fill="#2b3a42" text-anchor="middle" font-size="12" x="86" y="236">electricity, water</text>

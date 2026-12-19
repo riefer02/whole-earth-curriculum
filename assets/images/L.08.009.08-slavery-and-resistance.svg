@@ -32,6 +32,22 @@
     <text x="376" y="278" text-anchor="middle">language, music, family, faith</text>
   </g>
 
+  <!-- broken chain icon (left panel) -->
+  <g fill="none" stroke="#fdfbf7" stroke-width="3" stroke-linecap="round">
+    <path d="M84 326 a12 12 0 0 1 12 -12 h10 a12 12 0 0 1 0 24 h-4"/>
+    <path d="M188 346 a12 12 0 0 1 -12 12 h-10 a12 12 0 0 1 0 -24 h4"/>
+    <line x1="140" y1="318" x2="150" y2="332" stroke="#e0a458"/>
+    <line x1="124" y1="340" x2="134" y2="354" stroke="#e0a458"/>
+  </g>
+
+  <!-- born-again culture icon: sprouting plant (right panel) -->
+  <g stroke="#2b3a42" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M376 354 v-44" fill="none" stroke="#222222"/>
+    <path d="M376 334 q-22 -16 -30 -2 q15 12 30 2 z" fill="#436b47"/>
+    <path d="M376 322 q22 -18 32 -4 q-16 13 -32 4 z" fill="#436b47"/>
+    <path d="M376 344 q-18 -8 -26 4 q12 10 26 -4 z" fill="#2b3a42"/>
+  </g>
+
   <text x="256" y="428" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2b3a42">Enslaved people never accepted it — they resisted, in ways large and small.</text>
   <text x="256" y="452" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#4f6d7a">Told with care: dignity and agency at the center, never as spectacle.</text>
 </svg>

@@ -8,8 +8,17 @@
   <!-- Grid -->
   <g stroke="#2b3a42" stroke-width="2" fill="#ffffff">
     <rect x="150" y="120" width="220" height="220"/>
+    <rect x="151" y="121" width="108" height="108" fill="#eef4ee" stroke="none"/>
+    <rect x="261" y="121" width="108" height="108" fill="#eef4ee" stroke="none"/>
+    <rect x="151" y="231" width="108" height="108" fill="#eef4ee" stroke="none"/>
+    <rect x="261" y="231" width="108" height="108" fill="#f6ede2" stroke="none"/>
     <line x1="260" y1="120" x2="260" y2="340"/>
     <line x1="150" y1="230" x2="370" y2="230"/>
+  </g>
+  <!-- phenotype key: dominant and recessive seeds -->
+  <g stroke="#2b3a42" stroke-width="1.8">
+    <circle cx="52" cy="388" r="7" fill="#8f7ab8"/>
+    <circle cx="52" cy="410" r="7" fill="#fdfbf7"/>
   </g>
 
   <!-- Parent alleles -->

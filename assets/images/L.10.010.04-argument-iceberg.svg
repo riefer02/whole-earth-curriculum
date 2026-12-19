@@ -3,13 +3,13 @@
   <desc id="desc-L-10-010-04-argument-iceberg">An iceberg floating in water. Above the waterline a stated claim is written. Below the waterline several hidden assumptions are written on lines. The water is lightly shaded.</desc>
   <rect width="512" height="512" fill="#fdfbf7"/>
   <!-- water -->
-  <rect x="20" y="230" width="472" height="220" fill="#d9e4ec"/>
+  <rect x="20" y="230" width="472" height="220" fill="#c3cdd4"/>
   <!-- iceberg above water -->
-  <path d="M206 230 L236 150 L276 118 L312 150 L336 230 Z" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2"/>
+  <path d="M206 230 L236 150 L276 118 L312 150 L336 230 Z" fill="#fdfbf7" stroke="#27343b" stroke-width="2.7"/>
   <!-- iceberg below water -->
-  <path d="M206 230 L226 300 L250 360 L268 400 L292 360 L316 300 L336 230 Z" fill="#e8eef2" stroke="#4f6d7a" stroke-width="2"/>
+  <path d="M206 230 L226 300 L250 360 L268 400 L292 360 L316 300 L336 230 Z" fill="#d1d6da" stroke="#47626e" stroke-width="2.7"/>
   <!-- waterline -->
-  <line x1="20" y1="230" x2="492" y2="230" stroke="#2b3a42" stroke-width="2"/>
+  <line x1="20" y1="230" x2="492" y2="230" stroke="#27343b" stroke-width="2.7"/>
   <g font-family="sans-serif" text-anchor="middle">
     <text text-anchor="middle" x="271" y="158" font-size="13" fill="#222222" stroke="#fdfbf7" stroke-width="4" paint-order="stroke">stated claim</text>
     <text text-anchor="middle" x="271" y="178" font-size="12" fill="#4f6d7a">(what is said)</text>

@@ -25,4 +25,34 @@
 
   <text x="256" y="448" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#222222">A message that cares tells the truth</text>
   <text x="256" y="478" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#222222">and asks people to help, not to buy.</text>
+
+  <!-- field icons: source, use less, purpose, audience -->
+  <g fill="none" stroke="#4f6d7a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M394 226 q-2 -9 8 -10 q3 -8 12 -5 q8 -1 9 7 q7 1 6 8 z" fill="#eef3f8" stroke="#2b3a42"/>
+    <line x1="402" y1="232" x2="400" y2="240"/>
+    <line x1="411" y1="232" x2="409" y2="240"/>
+    <line x1="420" y1="232" x2="418" y2="240"/>
+  </g>
+  <!-- tap for use less -->
+  <g stroke="#4f6d7a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="391" y="286" width="30" height="10" rx="4" fill="#eef3f8" stroke="#2b3a42"/>
+    <path d="M421 291 q12 0 10 10 q-1 5 -8 7" fill="none" stroke="#2b3a42"/>
+    <path d="M400 286 h16 v-8 h-16 z" fill="#eef3f8" stroke="#2b3a42"/>
+    <path d="M411 304 q-4 5 0 8 q4 -3 0 -8 z" fill="#6b93b6" stroke="#2b3a42"/>
+  </g>
+  <!-- megaphone for purpose -->
+  <g stroke="#2b3a42" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M390 332 h10 l18 -8 v26 l-18 -8 h-10 z" fill="#eef3f8"/>
+    <path d="M426 330 q7 7 0 15" fill="none"/>
+    <path d="M405 344 l4 10 h8 l-4 -10" fill="#eef3f8"/>
+  </g>
+  <!-- three listeners for audience -->
+  <g stroke="#2b3a42" stroke-width="1.6">
+    <circle cx="397" cy="361" r="5" fill="#e6bb92"/>
+    <circle cx="411" cy="357" r="5.5" fill="#ab7a4e"/>
+    <circle cx="425" cy="361" r="5" fill="#f5d6b6"/>
+    <path d="M388 378 q0 -10 9 -10 q9 0 9 10 z" fill="#6b93b6"/>
+    <path d="M402 378 q0 -11 9 -11 q9 0 9 11 z" fill="#7a9e7e"/>
+    <path d="M416 378 q0 -10 9 -10 q9 0 9 10 z" fill="#e0a458"/>
+  </g>
 </svg>

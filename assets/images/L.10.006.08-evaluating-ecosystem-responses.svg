@@ -9,6 +9,24 @@
   <text x="172" y="76" font-family="sans-serif" font-size="13" fill="#4f6d7a" font-weight="bold">Aim</text>
   <text x="334" y="76" font-family="sans-serif" font-size="13" fill="#4f6d7a" font-weight="bold">Score</text>
 
+  <!-- response icons -->
+  <g stroke="#2b3a42" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- restoration: sprout -->
+    <path d="M148 108 v-14" fill="none"/>
+    <path d="M148 96 q-12 -10 -16 -2 q8 8 16 2 z" fill="#7a9e7e"/>
+    <path d="M148 92 q12 -10 16 -2 q-8 8 -16 2 z" fill="#7a9e7e"/>
+    <!-- protected area: tree -->
+    <path d="M144 148 h8 v-12" fill="none" stroke="#8a5a1a"/>
+    <circle cx="148" cy="130" r="8" fill="#7a9e7e"/>
+    <!-- regulation: rules sheet -->
+    <rect x="138" y="168" width="20" height="24" rx="3" fill="#ffffff" stroke="#4f6d7a"/>
+    <line x1="142" y1="176" x2="154" y2="176" stroke="#4f6d7a" stroke-width="2"/>
+    <line x1="142" y1="182" x2="152" y2="182" stroke="#4f6d7a" stroke-width="2"/>
+    <!-- biosecurity: shield -->
+    <path d="M148 214 l10 4 v8 q0 8 -10 12 q-10 -4 -10 -12 v-8 z" fill="#eef3f8" stroke="#4f6d7a"/>
+    <path d="M143 227 l4 4 l7 -8" fill="none" stroke="#436b47"/>
+  </g>
+
   <g font-family="sans-serif" font-size="13">
     <!-- Restoration -->
     <text font-size="13" x="44" y="110" fill="#2b3a42" font-weight="bold">Restoration</text>

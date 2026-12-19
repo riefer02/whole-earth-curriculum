@@ -7,6 +7,45 @@
   <text x="256" y="42" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#2b3a42">Known Facts Open New Facts</text>
 
   <!-- Multiplication table (compact 6x6 shown) -->
+  <!-- multiplication table cells -->
+  <rect x="40" y="78" width="32" height="30" fill="#eef4ee" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="72" y="78" width="32" height="30" fill="#eef4ee" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="104" y="78" width="32" height="30" fill="#eef4ee" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="136" y="78" width="32" height="30" fill="#eef4ee" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="168" y="78" width="32" height="30" fill="#eef4ee" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="200" y="78" width="32" height="30" fill="#eef4ee" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="40" y="108" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="72" y="108" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="104" y="108" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="136" y="108" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="168" y="108" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="200" y="108" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="40" y="138" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="72" y="138" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="104" y="138" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="136" y="138" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="168" y="138" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="200" y="138" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="40" y="168" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="72" y="168" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="104" y="168" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="136" y="168" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="168" y="168" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="200" y="168" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="40" y="198" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="72" y="198" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="104" y="198" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="136" y="198" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="168" y="198" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="200" y="198" width="32" height="30" fill="#ffffff" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="40" y="228" width="32" height="30" fill="#f8ead6" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="72" y="228" width="32" height="30" fill="#f8ead6" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="104" y="228" width="32" height="30" fill="#f8ead6" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="136" y="228" width="32" height="30" fill="#f8ead6" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="168" y="228" width="32" height="30" fill="#f8ead6" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="200" y="228" width="32" height="30" fill="#f8ead6" stroke="#d9e3e9" stroke-width="1"/>
+  <rect x="40" y="78" width="192" height="180" fill="none" stroke="#2b3a42" stroke-width="2"/>
+
   <text x="120" y="72" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#4f6d7a">× table</text>
   <g font-family="sans-serif" font-size="13" text-anchor="middle">
     <g fill="#2b3a42">
