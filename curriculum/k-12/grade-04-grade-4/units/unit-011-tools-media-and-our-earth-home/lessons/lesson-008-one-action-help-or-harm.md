@@ -58,7 +58,7 @@ context_variants:
     note: Learners who finish early investigate a second action and propose a care action; others complete one investigation sheet
 assets:
   - path: assets/images/L.04.011.08-one-action-help-or-harm.svg
-    alt: "Two pictures of the same stream bank, side by side, labeled before and after. On the left, the stream is littered with bottles and wrappers and the bank is bare — labeled harm. On the right, the same stream is clean and a young tree is planted on the bank — labeled help. Captions name who and what is affected: litter can wash into the water and hurt fish and birds, while planting shades the bank and holds the soil. Labels carry the meaning so it prints in grayscale."
+    alt: "Two panels of the same stream bank. LITTERED — HARM: bottles and wrappers lie on the bare bank and in the water, which can hurt fish and birds. PLANTED — HELP: the stream is clean, a young tree shades it and its roots hold the soil, and fish and birds have a clean home. Every action is a choice."
     kind: image
     source: original
 duration_minutes: 45

@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early add a third living and third nonliving part and a new dependence arrow; others sort the given cards
 assets:
   - path: assets/images/L.04.011.05-ecosystem-parts.svg
-    alt: "A pond-and-garden ecosystem drawing with labeled parts. Nonliving parts — sun, water, soil, rock — are on one side; living parts — a tree, a bird, a fish, a worm — are on the other. Arrows show dependence: the tree depends on the sun, water, and soil; the bird depends on the tree; the fish depends on the water. A key labels which parts are living and which are nonliving, so the meaning does not depend on color and it prints in grayscale."
+    alt: "A pond-and-garden scene with arrows showing dependence. Living parts: tree, bird, fish, worm. Nonliving parts: sun, water, soil, rock. Arrows show the tree depends on sun, water, and soil; the bird on the tree; and the fish on the water. A key groups living and nonliving parts."
     kind: image
     source: original
 duration_minutes: 45

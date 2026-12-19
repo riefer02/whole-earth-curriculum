@@ -1,27 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" font-family="sans-serif">
-  <title>Two tools for one job: carrying water</title>
-  <desc>Two tools for carrying water are drawn side by side. On the left, a wide-mouth clay pot; on the right, a narrow-neck bottle with a lid. A label says the job is carrying water. Under each tool a short line says who it works better for.</desc>
-  <rect width="760" height="360" fill="#fdfbf7"/>
-  <text x="380" y="40" text-anchor="middle" font-size="22" fill="#222222" font-weight="bold">The job: carrying water</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title-L-04-011-02-two-tools desc-L-04-011-02-two-tools" font-family="sans-serif">
+  <title id="title-L-04-011-02-two-tools">Two tools for one job: carrying water</title>
+  <desc id="desc-L-04-011-02-two-tools">Two tools for carrying water sit side by side. On the left is a wide-mouth clay pot with water in its open top; it is best for scooping from a well and pouring at home. On the right is a narrow-neck bottle with a lid, shown holding blue water; it is best for carrying water a long way without spilling. A footer says which is better depends on the person and the situation. Labels and shapes, not color alone, carry the meaning.</desc>
 
-  <!-- Left tool: wide-mouth pot -->
-  <g>
-    <text x="190" y="86" text-anchor="middle" font-size="18" fill="#4f6d7a" font-weight="bold">A wide-mouth pot</text>
-    <path d="M140 250 q-40 -70 0 -140 q40 -70 100 -70 q60 0 100 70 q40 70 0 140 z" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-    <ellipse cx="240" cy="180" rx="100" ry="16" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-    <ellipse cx="240" cy="180" rx="62" ry="9" fill="#6b93b6"/>
-    <text x="190" y="300" text-anchor="middle" font-size="14" fill="#222222">Best for scooping from a well</text>
-    <text x="190" y="320" text-anchor="middle" font-size="14" fill="#222222">and pouring at home.</text>
-  </g>
+  <rect width="512" height="512" fill="#fdfbf7"/>
 
-  <!-- Right tool: narrow-neck bottle -->
-  <g>
-    <text x="570" y="86" text-anchor="middle" font-size="18" fill="#4f6d7a" font-weight="bold">A narrow-neck bottle</text>
-    <path d="M530 250 q-20 -20 -20 -46 l0 -10 q0 -18 14 -18 q14 0 14 18 l0 26 q0 6 6 6 l52 0 q6 0 6 -6 l0 -26 q0 -18 14 -18 q14 0 14 18 l0 10 q0 26 -20 46 q-20 30 -80 30 q-60 0 -80 -30 z" fill="#6b93b6" stroke="#2b3a42" stroke-width="3"/>
-    <rect x="556" y="166" width="28" height="16" rx="4" fill="#2b3a42"/>
-    <text x="570" y="300" text-anchor="middle" font-size="14" fill="#222222">Best for carrying a long way</text>
-    <text x="570" y="320" text-anchor="middle" font-size="14" fill="#222222">without spilling.</text>
-  </g>
+  <text x="256" y="36" text-anchor="middle" font-size="24" font-weight="bold" fill="#2b3a42">Two Tools for One Job</text>
+  <text x="256" y="58" text-anchor="middle" font-size="13" fill="#4f6d7a">The job: carrying water</text>
 
-  <text x="380" y="352" text-anchor="middle" font-size="16" fill="#4f6d7a">Which is better depends on the person and the situation.</text>
+  <!-- Left panel: wide-mouth pot -->
+  <rect x="16" y="76" width="234" height="292" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="133" y="104" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">WIDE-MOUTH POT</text>
+  <!-- pot body -->
+  <path d="M71 168 Q70 216 98 244 Q133 262 168 244 Q196 216 195 168 Z" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- open water surface -->
+  <ellipse cx="133" cy="168" rx="62" ry="16" fill="#6b93b6" stroke="#2b3a42" stroke-width="2.5"/>
+  <ellipse cx="133" cy="168" rx="48" ry="10" fill="#8fb3d1"/>
+  <path d="M84 214 Q133 228 182 214" fill="none" stroke="#b97f37" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="133" y="292" text-anchor="middle" font-size="13" font-weight="bold" fill="#2b3a42">Best for:</text>
+  <text x="133" y="314" text-anchor="middle" font-size="13" fill="#222222">Scooping from a well</text>
+  <text x="133" y="334" text-anchor="middle" font-size="13" fill="#222222">and pouring at home.</text>
+
+  <!-- Right panel: narrow-neck bottle -->
+  <rect x="262" y="76" width="234" height="292" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="379" y="104" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">NARROW-NECK BOTTLE</text>
+  <!-- bottle body -->
+  <path d="M365 142 L365 168 Q338 180 338 212 L338 244 Q338 266 360 266 L398 266 Q420 266 420 244 L420 212 Q420 180 393 168 L393 142 Z" fill="#6b93b6" stroke="#2b3a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- water and highlight -->
+  <path d="M347 216 Q379 204 411 216 L411 242 Q411 256 396 256 L362 256 Q347 256 347 242 Z" fill="#4f86b0"/>
+  <path d="M351 188 Q347 200 349 214" fill="none" stroke="#d9e8f2" stroke-width="4" stroke-linecap="round"/>
+  <!-- cap / lid -->
+  <rect x="360" y="126" width="38" height="18" rx="5" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5"/>
+  <line x1="367" y1="135" x2="391" y2="135" stroke="#8a5a1a" stroke-width="2"/>
+  <text x="379" y="292" text-anchor="middle" font-size="13" font-weight="bold" fill="#2b3a42">Best for:</text>
+  <text x="379" y="314" text-anchor="middle" font-size="13" fill="#222222">Carrying water a long</text>
+  <text x="379" y="334" text-anchor="middle" font-size="13" fill="#222222">way without spilling.</text>
+
+  <!-- Footer: better depends on the situation -->
+  <rect x="16" y="382" width="480" height="100" rx="14" fill="#f4efe4" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="256" y="416" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">Which is better? It depends.</text>
+  <text x="256" y="442" text-anchor="middle" font-size="13" fill="#222222">On the person, the job, and the situation.</text>
+  <text x="256" y="466" text-anchor="middle" font-size="12.5" fill="#4f6d7a">Both tools do the same job — with different strengths.</text>
 </svg>

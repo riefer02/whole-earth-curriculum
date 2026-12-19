@@ -53,7 +53,7 @@ context_variants:
     note: Learners who finish early compare a third pair and explain a trade-off; others compare one given pair
 assets:
   - path: assets/images/L.04.011.02-two-tools.svg
-    alt: "Two tools for carrying water are drawn side by side. On the left, a wide-mouth clay pot; on the right, a narrow-neck bottle with a lid. A label says the job is carrying water. Under each tool a short line says who it works better for: the wide pot for scooping and pouring at home, the lidded bottle for carrying without spilling. Labels carry the meaning so it prints in grayscale."
+    alt: "Two tools for one job: carrying water. Left: a wide-mouth clay pot, best for scooping from a well and pouring at home. Right: a narrow-neck bottle with a lid, best for carrying water a long way without spilling. A footer says which is better depends on the person and the situation."
     kind: image
     source: original
 duration_minutes: 45

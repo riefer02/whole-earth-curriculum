@@ -1,65 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" role="img" font-family="sans-serif">
-  <title>The steps of designing a tool</title>
-  <desc>Five rounded boxes in a row with arrows between them show the steps of designing a tool: Need, Imagine, Make, Test, Improve. Each box has a small simple picture and a one-line example about a grain scoop.</desc>
-  <rect width="900" height="260" fill="#fdfbf7"/>
-  <g stroke="#2b3a42" stroke-width="3" fill="none">
-    <!-- Box 1: Need -->
-    <rect x="10" y="50" width="150" height="150" rx="14" fill="#fdfbf7"/>
-    <text stroke="none" x="85" y="28" text-anchor="middle" font-size="20" fill="#222222" font-weight="bold">1. Need</text>
-    <circle cx="60" cy="95" r="12" fill="#e0a458"/>
-    <text stroke="none" x="60" y="100" text-anchor="middle" font-size="16" fill="#222222">!</text>
-    <text stroke="none" x="85" y="140" text-anchor="middle" font-size="13" fill="#222222">Find a problem:</text>
-    <text stroke="none" x="85" y="158" text-anchor="middle" font-size="13" fill="#222222">lifting grain by</text>
-    <text stroke="none" x="85" y="176" text-anchor="middle" font-size="13" fill="#222222">hand is slow</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title-L-04-011-01-design-steps desc-L-04-011-01-design-steps" font-family="sans-serif">
+  <title id="title-L-04-011-01-design-steps">Five steps for designing a tool</title>
+  <desc id="desc-L-04-011-01-design-steps">Five numbered cards stacked vertically with downward arrows show the design loop for a grain scoop. 1 Need — lifting grain by hand is slow. 2 Imagine — picture a curved scoop on a handle. 3 Make — build the scoop from wood or clay. 4 Test — fill it with grain and lift. Does it hold? 5 Improve — make the cup deeper and test it again. Each card has a small picture of the grain scoop. Shapes and words, not color, carry the meaning.</desc>
 
-    <!-- arrow 1 -->
-    <line x1="160" y1="125" x2="192" y2="125" stroke-width="3"/>
-    <polygon points="192,120 204,125 192,130" fill="#2b3a42"/>
+  <rect width="512" height="512" fill="#fdfbf7"/>
 
-    <!-- Box 2: Imagine -->
-    <rect x="204" y="50" width="150" height="150" rx="14" fill="#fdfbf7"/>
-    <text stroke="none" x="279" y="28" text-anchor="middle" font-size="20" fill="#222222" font-weight="bold">2. Imagine</text>
-    <path d="M244 105 q10 -20 24 -20 q14 0 24 20 q-24 16 -48 0" fill="#6b93b6"/>
-    <text stroke="none" x="279" y="140" text-anchor="middle" font-size="13" fill="#222222">Think of ideas:</text>
-    <text stroke="none" x="279" y="158" text-anchor="middle" font-size="13" fill="#222222">a curved cup</text>
-    <text stroke="none" x="279" y="176" text-anchor="middle" font-size="13" fill="#222222">on a handle</text>
+  <text x="256" y="36" text-anchor="middle" font-size="24" font-weight="bold" fill="#2b3a42">Designing a Tool to Meet a Need</text>
+  <text x="256" y="58" text-anchor="middle" font-size="13" fill="#4f6d7a">A worked example: a scoop for grain</text>
 
-    <!-- arrow 2 -->
-    <line x1="354" y1="125" x2="386" y2="125" stroke-width="3"/>
-    <polygon points="386,120 398,125 386,130" fill="#2b3a42"/>
-
-    <!-- Box 3: Make -->
-    <rect x="398" y="50" width="150" height="150" rx="14" fill="#fdfbf7"/>
-    <text stroke="none" x="473" y="28" text-anchor="middle" font-size="20" fill="#222222" font-weight="bold">3. Make</text>
-    <rect x="443" y="92" width="28" height="36" rx="6" fill="#7a9e7e"/>
-    <line x1="471" y1="110" x2="495" y2="110" stroke-width="5" stroke="#2b3a42"/>
-    <text stroke="none" x="473" y="140" text-anchor="middle" font-size="13" fill="#222222">Choose and build</text>
-    <text stroke="none" x="473" y="158" text-anchor="middle" font-size="13" fill="#222222">one idea into</text>
-    <text stroke="none" x="473" y="176" text-anchor="middle" font-size="13" fill="#222222">a real thing</text>
-
-    <!-- arrow 3 -->
-    <line x1="548" y1="125" x2="580" y2="125" stroke-width="3"/>
-    <polygon points="580,120 592,125 580,130" fill="#2b3a42"/>
-
-    <!-- Box 4: Test -->
-    <rect x="592" y="50" width="150" height="150" rx="14" fill="#fdfbf7"/>
-    <text stroke="none" x="667" y="28" text-anchor="middle" font-size="20" fill="#222222" font-weight="bold">4. Test</text>
-    <path d="M628 106 l14 14 l28 -30" fill="none" stroke="#4f6d7a" stroke-width="5" stroke-linecap="round"/>
-    <text stroke="none" x="667" y="140" text-anchor="middle" font-size="13" fill="#222222">Try it out:</text>
-    <text stroke="none" x="667" y="158" text-anchor="middle" font-size="13" fill="#222222">does it hold</text>
-    <text stroke="none" x="667" y="176" text-anchor="middle" font-size="13" fill="#222222">the grain?</text>
-
-    <!-- arrow 4 -->
-    <line x1="742" y1="125" x2="774" y2="125" stroke-width="3"/>
-    <polygon points="774,120 786,125 774,130" fill="#2b3a42"/>
-
-    <!-- Box 5: Improve -->
-    <rect x="786" y="50" width="110" height="150" rx="14" fill="#fdfbf7"/>
-    <text stroke="none" x="841" y="28" text-anchor="middle" font-size="20" fill="#222222" font-weight="bold">5. Improve</text>
-    <path d="M806 106 q10 -16 22 -16 q12 0 22 16 l-22 12 -22 -12" fill="#e0a458"/>
-    <text stroke="none" x="841" y="140" text-anchor="middle" font-size="13" fill="#222222">Fix it:</text>
-    <text stroke="none" x="841" y="158" text-anchor="middle" font-size="13" fill="#222222">make the</text>
-    <text stroke="none" x="841" y="176" text-anchor="middle" font-size="13" fill="#222222">cup deeper</text>
+  <!-- downward connectors between the five steps -->
+  <g fill="#4f6d7a">
+    <polygon points="42,143 54,143 48,152"/>
+    <polygon points="42,221 54,221 48,230"/>
+    <polygon points="42,299 54,299 48,308"/>
+    <polygon points="42,377 54,377 48,386"/>
   </g>
-  <text x="450" y="236" text-anchor="middle" font-size="15" fill="#4f6d7a">Designing is a loop — you try, test, and improve.</text>
+
+  <!-- 1. Need -->
+  <rect x="16" y="76" width="480" height="66" rx="12" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="48" cy="109" r="17" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
+  <text x="48" y="114" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">1</text>
+  <text x="76" y="103" font-size="15" font-weight="bold" fill="#2b3a42">Need</text>
+  <text x="76" y="124" font-size="13" fill="#222222">Lifting grain by hand is slow.</text>
+  <path d="M430 123 Q450 94 470 123 Z" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="441" cy="114" r="3" fill="#8a5a1a"/>
+  <circle cx="453" cy="107" r="3" fill="#8a5a1a"/>
+  <circle cx="462" cy="116" r="3" fill="#8a5a1a"/>
+
+  <!-- 2. Imagine -->
+  <rect x="16" y="154" width="480" height="66" rx="12" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="48" cy="187" r="17" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
+  <text x="48" y="192" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">2</text>
+  <text x="76" y="181" font-size="15" font-weight="bold" fill="#2b3a42">Imagine</text>
+  <text x="76" y="202" font-size="13" fill="#222222">Picture a curved scoop on a handle.</text>
+  <ellipse cx="450" cy="188" rx="28" ry="20" fill="#ffffff" stroke="#4f6d7a" stroke-width="2" stroke-dasharray="5 4"/>
+  <circle cx="422" cy="200" r="4" fill="#ffffff" stroke="#4f6d7a" stroke-width="2"/>
+  <circle cx="414" cy="209" r="2.5" fill="#ffffff" stroke="#4f6d7a" stroke-width="2"/>
+  <path d="M435 182 q5 20 23 18 q4 -9 2 -18 z" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="458" y1="184" x2="471" y2="176" stroke="#2b3a42" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 3. Make -->
+  <rect x="16" y="232" width="480" height="66" rx="12" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="48" cy="265" r="17" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
+  <text x="48" y="270" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">3</text>
+  <text x="76" y="259" font-size="15" font-weight="bold" fill="#2b3a42">Make</text>
+  <text x="76" y="280" font-size="13" fill="#222222">Build the scoop from wood or clay.</text>
+  <path d="M426 252 q2 28 27 26 q7 -12 3 -26 z" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="456" y1="254" x2="480" y2="242" stroke="#4f6d7a" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- 4. Test -->
+  <rect x="16" y="310" width="480" height="66" rx="12" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="48" cy="343" r="17" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
+  <text x="48" y="348" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">4</text>
+  <text x="76" y="337" font-size="15" font-weight="bold" fill="#2b3a42">Test</text>
+  <text x="76" y="358" font-size="13" fill="#222222">Fill it with grain and lift. Does it hold?</text>
+  <path d="M424 330 q2 26 24 24 q6 -10 3 -24 z" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="451" y1="332" x2="466" y2="324" stroke="#4f6d7a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="437" cy="334" r="2.5" fill="#e0a458"/>
+  <circle cx="445" cy="338" r="2.5" fill="#e0a458"/>
+  <path d="M468 352 l6 6 l12 -15" fill="none" stroke="#436b47" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 5. Improve -->
+  <rect x="16" y="388" width="480" height="66" rx="12" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="48" cy="421" r="17" fill="#6b93b6" stroke="#2b3a42" stroke-width="2"/>
+  <text x="48" y="426" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">5</text>
+  <text x="76" y="415" font-size="15" font-weight="bold" fill="#2b3a42">Improve</text>
+  <text x="76" y="436" font-size="13" fill="#222222">Make the cup deeper and test it again.</text>
+  <path d="M424 408 q-2 34 27 32 q9 -14 4 -32 z" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="455" y1="410" x2="464" y2="405" stroke="#4f6d7a" stroke-width="5" stroke-linecap="round"/>
+  <line x1="476" y1="438" x2="476" y2="408" stroke="#4f6d7a" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="470,416 476,404 482,416" fill="#4f6d7a"/>
+
+  <text x="256" y="488" text-anchor="middle" font-size="14" fill="#4f6d7a">Designing is a loop — test and improve.</text>
 </svg>

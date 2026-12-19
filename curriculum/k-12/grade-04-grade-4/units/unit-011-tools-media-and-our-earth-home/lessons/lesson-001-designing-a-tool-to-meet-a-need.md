@@ -54,7 +54,7 @@ context_variants:
     note: Learners who finish early add a second need and describe two steps; others name one need and one step
 assets:
   - path: assets/images/L.04.011.01-design-steps.svg
-    alt: "Five rounded boxes in a row with arrows between them show the steps of designing a tool: Need, Imagine, Make, Test, Improve. Each box has a small simple picture and a one-line example about a grain scoop, so the meaning does not depend on color and it prints in grayscale."
+    alt: "Five numbered cards stacked with arrows show the design loop for a grain scoop: 1 Need — lifting grain by hand is slow; 2 Imagine — a curved scoop on a handle; 3 Make — build it from wood or clay; 4 Test — fill it with grain and lift; 5 Improve — make the cup deeper and test again."
     kind: image
     source: original
 duration_minutes: 45

@@ -1,54 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 434" role="img" font-family="sans-serif">
-  <title>Producers, consumers, and decomposers</title>
-  <desc>A cycle diagram with three labeled boxes and arrows. Producers — a grass plant — make food from sunlight. Consumers — a rabbit — eat plants. Decomposers — a mushroom and an earthworm — break dead things down back into the soil, which feeds the plant again.</desc>
-  <rect width="820" height="434" fill="#fdfbf7"/>
-  <text x="410" y="40" text-anchor="middle" font-size="22" fill="#222222" font-weight="bold">Three jobs in an ecosystem — a circle with no waste</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title-L-04-011-06-producers-consumers-decomposers desc-L-04-011-06-producers-consumers-decomposers" font-family="sans-serif">
+  <title id="title-L-04-011-06-producers-consumers-decomposers">Producers, consumers, and decomposers</title>
+  <desc id="desc-L-04-011-06-producers-consumers-decomposers">A cycle diagram with three labeled cards and connecting arrows. PRODUCER — a grass plant with the sun — makes food from sunlight; examples are grass and a tree. CONSUMER — a rabbit — eats other living things; examples are a rabbit and a bird. DECOMPOSER — a mushroom and an earthworm — breaks dead things into soil; examples are a mushroom and an earthworm. Arrows loop from producer to consumer to decomposer and back to the producer, labelled soil nutrients. A caption says decomposers return nutrients to the soil, which feeds the producer again. Words and shapes, not color alone, carry the meaning.</desc>
 
-  <!-- Box: Producer -->
-  <rect x="40" y="120" width="220" height="216" rx="14" fill="#7a9e7e" stroke="#2b3a42" stroke-width="3"/>
-  <text x="150" y="160" text-anchor="middle" font-size="18" fill="#222222" font-weight="bold">PRODUCER</text>
-  <circle cx="120" cy="200" r="16" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <g stroke="#2b3a42" stroke-width="3">
-    <line x1="150" y1="210" x2="150" y2="250"/>
-    <line x1="130" y1="222" x2="118" y2="236"/>
-    <line x1="170" y1="222" x2="182" y2="236"/>
+  <rect width="512" height="512" fill="#fdfbf7"/>
+  <text x="256" y="34" text-anchor="middle" font-size="24" font-weight="bold" fill="#2b3a42">Three Jobs in an Ecosystem</text>
+  <text x="256" y="56" text-anchor="middle" font-size="13" fill="#4f6d7a">Producers, consumers, and decomposers — a circle with no waste.</text>
+
+  <!-- Producer card (top centre) -->
+  <rect x="136" y="76" width="240" height="118" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="256" y="102" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">PRODUCER</text>
+  <!-- grass + sun icon -->
+  <circle cx="160" cy="122" r="8" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
+  <g stroke="#2b3a42" stroke-width="2" stroke-linecap="round">
+    <line x1="160" y1="109" x2="160" y2="105"/>
+    <line x1="147" y1="122" x2="143" y2="122"/>
+    <line x1="150" y1="112" x2="147" y2="109"/>
+    <line x1="170" y1="112" x2="173" y2="109"/>
   </g>
-  <text x="150" y="290" text-anchor="middle" font-size="14" fill="#222222">Job: makes food</text>
-  <text x="150" y="308" text-anchor="middle" font-size="14" fill="#222222">from sunlight.</text>
-  <text x="150" y="326" text-anchor="middle" font-size="14" fill="#222222">Example: grass, a tree.</text>
+  <path d="M152 158 Q154 140 159 132 Q164 140 166 158 Z" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M164 158 Q168 146 173 140 Q175 148 173 158 Z" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
+  <text x="200" y="134" font-size="13" fill="#222222">Makes food from sunlight.</text>
+  <text x="200" y="156" font-size="13" fill="#222222">Example: grass, a tree.</text>
 
-  <!-- Box: Consumer -->
-  <rect x="300" y="120" width="220" height="216" rx="14" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-  <text x="410" y="160" text-anchor="middle" font-size="18" fill="#222222" font-weight="bold">CONSUMER</text>
-  <ellipse cx="410" cy="210" rx="34" ry="24" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <circle cx="436" cy="200" r="4" fill="#2b3a42"/>
-  <ellipse cx="376" cy="176" rx="7" ry="14" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <ellipse cx="396" cy="172" rx="7" ry="14" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <text x="410" y="290" text-anchor="middle" font-size="14" fill="#222222">Job: eats other</text>
-  <text x="410" y="308" text-anchor="middle" font-size="14" fill="#222222">living things.</text>
-  <text x="410" y="326" text-anchor="middle" font-size="14" fill="#222222">Example: a rabbit, a bird.</text>
+  <!-- Decomposer card (bottom left) -->
+  <rect x="16" y="286" width="228" height="162" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="130" y="312" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">DECOMPOSER</text>
+  <!-- mushroom and worm icon -->
+  <path d="M34 366 Q58 334 82 366 Z" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="51" y="366" width="14" height="28" rx="3" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="49" cy="354" r="3.5" fill="#fdfbf7" stroke="#2b3a42" stroke-width="1.5"/>
+  <circle cx="68" cy="350" r="3" fill="#fdfbf7" stroke="#2b3a42" stroke-width="1.5"/>
+  <path d="M36 410 q9 -9 18 0 q9 9 18 0 q9 -9 16 2" fill="none" stroke="#2b3a42" stroke-width="4" stroke-linecap="round"/>
+  <text x="104" y="348" font-size="13" fill="#222222">Breaks dead things</text>
+  <text x="104" y="366" font-size="13" fill="#222222">into soil.</text>
+  <text x="104" y="400" font-size="12.5" fill="#222222">Example: a mushroom,</text>
+  <text x="104" y="418" font-size="12.5" fill="#222222">an earthworm.</text>
 
-  <!-- Box: Decomposer -->
-  <rect x="560" y="120" width="220" height="216" rx="14" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-  <text x="670" y="160" text-anchor="middle" font-size="18" fill="#222222" font-weight="bold">DECOMPOSER</text>
-  <g>
-    <rect x="655" y="196" width="10" height="20" rx="3" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-    <path d="M650 196 q10 -16 20 0 z" fill="#4f6d7a" stroke="#2b3a42" stroke-width="3"/>
+  <!-- Consumer card (bottom right) -->
+  <rect x="268" y="286" width="228" height="162" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="394" y="312" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">CONSUMER</text>
+  <!-- rabbit icon -->
+  <ellipse cx="322" cy="340" rx="6" ry="16" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
+  <ellipse cx="338" cy="338" rx="6" ry="16" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
+  <ellipse cx="306" cy="390" rx="23" ry="19" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="326" cy="372" r="14" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="331" cy="369" r="2.4" fill="#222222"/>
+  <circle cx="320" cy="377" r="2" fill="#ffffff" stroke="#2b3a42" stroke-width="1.5"/>
+  <circle cx="282" cy="398" r="7" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2"/>
+  <text x="356" y="348" font-size="13" fill="#222222">Eats other living</text>
+  <text x="356" y="366" font-size="13" fill="#222222">things.</text>
+  <text x="356" y="400" font-size="12.5" fill="#222222">Example: a rabbit,</text>
+  <text x="356" y="418" font-size="12.5" fill="#222222">a bird.</text>
+
+  <!-- Cycle arrows -->
+  <g fill="#4f6d7a" stroke="#4f6d7a" stroke-width="3" stroke-linecap="round">
+    <!-- Producer down to Consumer -->
+    <line x1="330" y1="198" x2="330" y2="274"/>
+    <polygon points="322,274 330,286 338,274" stroke="none"/>
+    <!-- Consumer left to Decomposer -->
+    <line x1="266" y1="368" x2="250" y2="368"/>
+    <polygon points="256,360 244,368 256,376" stroke="none"/>
+    <!-- Decomposer up to Producer -->
+    <path d="M110 284 L110 220 Q110 198 128 190" fill="none"/>
+    <polygon points="120,184 135,187 126,198" stroke="none"/>
   </g>
-  <path d="M700 214 q8 -8 16 0 q8 8 16 0" fill="none" stroke="#2b3a42" stroke-width="4" stroke-linecap="round"/>
-  <text x="670" y="278" text-anchor="middle" font-size="14" fill="#222222">Job: breaks dead</text>
-  <text x="670" y="294" text-anchor="middle" font-size="14" fill="#222222">things into soil.</text>
-  <text x="670" y="310" text-anchor="middle" font-size="14" fill="#222222">Example: a mushroom,</text>
-  <text x="670" y="326" text-anchor="middle" font-size="14" fill="#222222">an earthworm.</text>
+  <text x="24" y="244" font-size="12.5" fill="#4f6d7a">soil</text>
+  <text x="24" y="262" font-size="12.5" fill="#4f6d7a">nutrients</text>
 
-  <!-- Arrows: producer -> consumer -> decomposer -> soil -> producer -->
-  <g stroke="#4f6d7a" stroke-width="4" fill="#4f6d7a">
-    <line x1="260" y1="220" x2="296" y2="220"/>
-    <polygon points="296,214 310,220 296,226"/>
-    <line x1="520" y1="220" x2="556" y2="220"/>
-    <polygon points="556,214 570,220 556,226"/>
-  </g>
-  <path d="M650 340 q-90 60 -300 60 q-170 0 -200 -30" fill="none" stroke="#4f6d7a" stroke-width="4"/>
-  <polygon points="146,362 142,372 152,370" fill="#4f6d7a"/>
-  <text x="360" y="424" text-anchor="middle" font-size="14" fill="#4f6d7a">decomposers return nutrients to the soil, which feeds the producer again</text>
+  <text x="256" y="478" text-anchor="middle" font-size="13" fill="#4f6d7a">Decomposers return nutrients to the soil,</text>
+  <text x="256" y="498" text-anchor="middle" font-size="13" fill="#4f6d7a">which feeds the producer again.</text>
 </svg>

@@ -1,52 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" role="img" font-family="sans-serif">
-  <title>Our Earth Home: four corners of the unit</title>
-  <desc>A circle divided into four labeled quarters around a center that reads Our Earth Home. The four quarters are: Design (tools that meet a need), Media (author, purpose, audience, and checking with a second source), Living systems (ecosystems and producers, consumers, decomposers), and Care (reduce, reuse, recycle, and helping actions). Each quarter has a small simple picture.</desc>
-  <rect width="780" height="430" fill="#fdfbf7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title-L-04-011-10-earth-home-review desc-L-04-011-10-earth-home-review" font-family="sans-serif">
+  <title id="title-L-04-011-10-earth-home-review">Our Earth Home: four corners of the unit</title>
+  <desc id="desc-L-04-011-10-earth-home-review">A large circle divided into four gently tinted quarters around a center circle reading Our Earth Home. Top left DESIGN, with a grain-scoop icon: tools meet a need, compare two tools. Top right MEDIA, with a message-card icon: author, purpose, audience, and a second source. Bottom left LIVING SYSTEMS, with a tree and mushroom: ecosystems, producers, consumers, decomposers. Bottom right CARE, with a heart: reduce, reuse, recycle, and helping actions. Labels, icons, and shapes, not color alone, carry the meaning.</desc>
 
-  <!-- Four quarters -->
-  <circle cx="390" cy="210" r="170" fill="none" stroke="#2b3a42" stroke-width="3"/>
-  <line x1="390" y1="40" x2="390" y2="380" stroke="#2b3a42" stroke-width="3"/>
-  <line x1="220" y1="210" x2="560" y2="210" stroke="#2b3a42" stroke-width="3"/>
+  <rect width="512" height="512" fill="#fdfbf7"/>
+  <text x="256" y="34" text-anchor="middle" font-size="24" font-weight="bold" fill="#2b3a42">Our Earth Home — Four Corners</text>
+  <text x="256" y="56" text-anchor="middle" font-size="13" fill="#4f6d7a">Design · Media · Living systems · Care</text>
 
-  <!-- Center -->
-  <circle cx="390" cy="210" r="60" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <text x="390" y="203" text-anchor="middle" font-size="16" fill="#222222" font-weight="bold">Our</text>
-  <text x="390" y="223" text-anchor="middle" font-size="16" fill="#222222" font-weight="bold">Earth</text>
-  <text x="390" y="243" text-anchor="middle" font-size="16" fill="#222222" font-weight="bold">Home</text>
+  <!-- four quarter fills -->
+  <path d="M256 274 L256 76 A198 198 0 0 0 58 274 Z" fill="#eef4ee"/>
+  <path d="M256 274 L256 76 A198 198 0 0 1 454 274 Z" fill="#f4efe4"/>
+  <path d="M256 274 L58 274 A198 198 0 0 0 256 472 Z" fill="#eef3f8"/>
+  <path d="M256 274 L454 274 A198 198 0 0 1 256 472 Z" fill="#f6ede2"/>
 
-  <!-- Quarter 1: Design (top-left) -->
-  <text x="305" y="76" text-anchor="middle" font-size="19" fill="#222222" font-weight="bold">DESIGN</text>
-  <g>
-    <rect x="286" y="92" width="14" height="26" rx="3" fill="#4f6d7a"/>
-    <path d="M276 92 q7 -12 14 -12 q7 0 14 12 z" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
-  </g>
-  <text x="305" y="152" text-anchor="middle" font-size="13" fill="#222222">Tools that meet a need,</text>
-  <text x="305" y="170" text-anchor="middle" font-size="13" fill="#222222">and comparing two tools.</text>
+  <!-- circle outline and dividers -->
+  <circle cx="256" cy="274" r="198" fill="none" stroke="#2b3a42" stroke-width="3"/>
+  <line x1="256" y1="76" x2="256" y2="472" stroke="#2b3a42" stroke-width="3"/>
+  <line x1="58" y1="274" x2="454" y2="274" stroke="#2b3a42" stroke-width="3"/>
 
-  <!-- Quarter 2: Media (top-right) -->
-  <text x="475" y="76" text-anchor="middle" font-size="19" fill="#222222" font-weight="bold">MEDIA</text>
-  <rect x="448" y="92" width="54" height="36" rx="6" fill="#6b93b6" stroke="#2b3a42" stroke-width="3"/>
-  <line x1="458" y1="104" x2="492" y2="104" stroke="#222222" stroke-width="3"/>
-  <line x1="458" y1="116" x2="484" y2="116" stroke="#222222" stroke-width="3"/>
-  <text x="475" y="152" text-anchor="middle" font-size="13" fill="#222222">Author, purpose, audience,</text>
-  <text x="475" y="170" text-anchor="middle" font-size="13" fill="#222222">and checking with a second source.</text>
+  <!-- center -->
+  <circle cx="256" cy="274" r="50" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
+  <text x="256" y="258" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">OUR</text>
+  <text x="256" y="278" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">EARTH</text>
+  <text x="256" y="298" text-anchor="middle" font-size="15" font-weight="bold" fill="#222222">HOME</text>
 
-  <!-- Quarter 3: Living systems (bottom-left) -->
-  <text x="305" y="270" text-anchor="middle" font-size="19" fill="#222222" font-weight="bold">LIVING SYSTEMS</text>
-  <circle cx="288" cy="292" r="16" fill="#7a9e7e" stroke="#2b3a42" stroke-width="3"/>
-  <ellipse cx="330" cy="300" rx="14" ry="9" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <text x="305" y="344" text-anchor="middle" font-size="13" fill="#222222">Ecosystems, and producers,</text>
-  <text x="305" y="362" text-anchor="middle" font-size="13" fill="#222222">consumers, decomposers.</text>
+  <!-- top-left: Design -->
+  <path d="M152 112 Q154 134 172 132 Q177 120 174 112 Z" fill="#e0a458" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="173" y1="114" x2="190" y2="104" stroke="#4f6d7a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="158" cy="114" r="2.5" fill="#8a5a1a"/>
+  <text x="166" y="152" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">DESIGN</text>
+  <text x="166" y="176" text-anchor="middle" font-size="12.5" fill="#222222">Tools meet a need.</text>
+  <text x="166" y="196" text-anchor="middle" font-size="12.5" fill="#222222">Compare two tools.</text>
 
-  <!-- Quarter 4: Care (bottom-right) -->
-  <text x="475" y="270" text-anchor="middle" font-size="19" fill="#222222" font-weight="bold">CARE</text>
-  <g stroke="#2b3a42" stroke-width="3" fill="none">
-    <path d="M448 330 a10 10 0 0 1 20 0" stroke-linecap="round"/>
-    <path d="M458 330 a10 10 0 0 1 20 0" stroke-linecap="round"/>
-    <path d="M468 330 a10 10 0 0 1 20 0" stroke-linecap="round"/>
-  </g>
-  <text x="475" y="344" text-anchor="middle" font-size="13" fill="#222222">Reduce, reuse, recycle,</text>
-  <text x="475" y="362" text-anchor="middle" font-size="13" fill="#222222">and helping actions.</text>
+  <!-- top-right: Media -->
+  <rect x="322" y="104" width="44" height="36" rx="5" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
+  <line x1="330" y1="116" x2="358" y2="116" stroke="#4f6d7a" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="330" y1="125" x2="352" y2="125" stroke="#4f6d7a" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="330" y1="134" x2="346" y2="134" stroke="#4f6d7a" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="346" y="156" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">MEDIA</text>
+  <text x="346" y="178" text-anchor="middle" font-size="12.5" fill="#222222">Author, purpose,</text>
+  <text x="346" y="198" text-anchor="middle" font-size="12.5" fill="#222222">audience, and a</text>
+  <text x="346" y="218" text-anchor="middle" font-size="12.5" fill="#222222">second source.</text>
 
-  <text x="390" y="414" text-anchor="middle" font-size="15" fill="#4f6d7a">Clear eyes and a caring hand.</text>
+  <!-- bottom-left: Living systems -->
+  <rect x="169" y="314" width="9" height="28" fill="#8a5a1a" stroke="#2b3a42" stroke-width="1.5"/>
+  <circle cx="174" cy="306" r="19" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
+  <path d="M202 332 Q216 312 230 332 Z" fill="#e0a458" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
+  <rect x="212" y="332" width="9" height="12" fill="#fdfbf7" stroke="#2b3a42" stroke-width="1.5"/>
+  <text x="176" y="360" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">LIVING SYSTEMS</text>
+  <text x="176" y="382" text-anchor="middle" font-size="12.5" fill="#222222">Ecosystems:</text>
+  <text x="176" y="401" text-anchor="middle" font-size="12.5" fill="#222222">producers, consumers,</text>
+  <text x="176" y="420" text-anchor="middle" font-size="12.5" fill="#222222">decomposers.</text>
+
+  <!-- bottom-right: Care -->
+  <path d="M336 308 C 324 297 308 303 308 315 C 308 326 336 340 336 340 C 336 340 364 326 364 315 C 364 303 348 297 336 308 Z" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="330" y="360" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">CARE</text>
+  <text x="330" y="382" text-anchor="middle" font-size="12.5" fill="#222222">Reduce, reuse,</text>
+  <text x="330" y="399" text-anchor="middle" font-size="12.5" fill="#222222">recycle, and</text>
+  <text x="330" y="416" text-anchor="middle" font-size="12.5" fill="#222222">helping actions.</text>
+
+  <text x="256" y="498" text-anchor="middle" font-size="13" fill="#4f6d7a">Clear eyes and a caring hand.</text>
 </svg>

@@ -1,42 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" role="img" font-family="sans-serif">
-  <title>One action: help or harm</title>
-  <desc>Two pictures of the same stream bank, side by side, labeled before and after. On the left, the stream is littered with bottles and wrappers and the bank is bare — labeled harm. On the right, the same stream is clean and a young tree is planted on the bank — labeled help. Captions name who and what is affected.</desc>
-  <rect width="820" height="400" fill="#fdfbf7"/>
-  <text x="410" y="36" text-anchor="middle" font-size="22" fill="#222222" font-weight="bold">One action can help or harm the same place</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title-L-04-011-08-one-action-help-or-harm desc-L-04-011-08-one-action-help-or-harm" font-family="sans-serif">
+  <title id="title-L-04-011-08-one-action-help-or-harm">One action can help or harm the same stream bank</title>
+  <desc id="desc-L-04-011-08-one-action-help-or-harm">Two stacked panels compare the same stream bank. The top panel, labelled LITTERED — HARM, shows bottles and wrappers on a bare bank and in the stream, with a worried fish below. Text says litter can wash into the water, hurt fish and birds, and leave the bank bare. The bottom panel, labelled PLANTED — HELP, shows the same clean stream beside a young tree with roots holding the soil and a fish swimming; text says the tree shades and cools the water, its roots hold the soil, and fish and birds have a clean home. A caption says every action is a choice to help or harm. Labels and shapes, not color alone, carry the meaning.</desc>
 
-  <!-- Left: harm -->
-  <rect x="30" y="60" width="360" height="300" rx="12" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-  <text x="210" y="90" text-anchor="middle" font-size="19" fill="#222222" font-weight="bold">Littered — HARM</text>
-  <!-- stream -->
-  <path d="M30 240 q90 -20 180 0 q90 20 180 0" fill="none" stroke="#6b93b6" stroke-width="26" stroke-linecap="round"/>
-  <!-- litter -->
-  <rect x="80" y="214" width="30" height="20" rx="4" fill="#e0a458" stroke="#2b3a42" stroke-width="3" transform="rotate(-12 95 224)"/>
-  <rect x="250" y="222" width="34" height="20" rx="4" fill="#7a9e7e" stroke="#2b3a42" stroke-width="3" transform="rotate(8 267 232)"/>
-  <rect x="170" y="210" width="26" height="18" rx="4" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <!-- bare bank -->
-  <path d="M30 300 L390 300" stroke="#2b3a42" stroke-width="3"/>
-  <text x="210" y="330" text-anchor="middle" font-size="14" fill="#222222">Litter can wash into the water,</text>
-  <text x="210" y="350" text-anchor="middle" font-size="14" fill="#222222">harming fish and birds.</text>
+  <rect width="512" height="512" fill="#fdfbf7"/>
+  <text x="256" y="34" text-anchor="middle" font-size="24" font-weight="bold" fill="#2b3a42">One Action: Help or Harm?</text>
+  <text x="256" y="56" text-anchor="middle" font-size="13" fill="#4f6d7a">The same stream bank, two choices.</text>
 
-  <!-- Right: help -->
-  <rect x="430" y="60" width="360" height="300" rx="12" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-  <text x="610" y="90" text-anchor="middle" font-size="19" fill="#222222" font-weight="bold">Planted — HELP</text>
-  <!-- clean stream -->
-  <path d="M430 240 q90 -20 180 0 q90 20 180 0" fill="none" stroke="#6b93b6" stroke-width="26" stroke-linecap="round"/>
-  <!-- fish -->
-  <path d="M520 236 q16 -8 28 0 q-9 6 -19 4 l-4 3 q-2 2 -5 0 z" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <!-- tree -->
-  <rect x="700" y="200" width="12" height="70" fill="#4f6d7a"/>
-  <circle cx="706" cy="182" r="34" fill="#7a9e7e" stroke="#2b3a42" stroke-width="3"/>
-  <!-- grass -->
-  <g stroke="#2b3a42" stroke-width="3">
-    <line x1="470" y1="300" x2="470" y2="282"/>
-    <line x1="482" y1="300" x2="482" y2="278"/>
-    <line x1="494" y1="300" x2="494" y2="284"/>
+  <!-- Top panel: harm -->
+  <rect x="16" y="72" width="480" height="190" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <rect x="30" y="84" width="190" height="166" rx="10" fill="#f4efe4" stroke="#2b3a42" stroke-width="1.5"/>
+  <!-- bare bank and stream -->
+  <path d="M30 224 L220 224 L212 240 Q120 252 38 240 Z" fill="#d8cdb8"/>
+  <path d="M30 182 Q58 166 86 182 T142 182 T198 182 L220 182" fill="none" stroke="#6b93b6" stroke-width="24" stroke-linecap="round"/>
+  <path d="M44 232 l8 6 l-4 6 M104 236 l7 5 l-4 5 M168 232 l8 6" fill="none" stroke="#8f7f6a" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- worried fish in the water -->
+  <ellipse cx="122" cy="184" rx="16" ry="9" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
+  <polygon points="108,184 97,176 97,192" fill="#e0a458" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="131" cy="182" r="1.8" fill="#222222"/>
+  <path d="M125 190 Q129 186 133 190" fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- litter on the bank and at the water's edge -->
+  <rect x="52" y="154" width="24" height="14" rx="3" fill="#e0a458" stroke="#2b3a42" stroke-width="2" transform="rotate(-14 64 161)"/>
+  <rect x="72" y="188" width="16" height="24" rx="5" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2" transform="rotate(12 80 200)"/>
+  <rect x="76" y="186" width="8" height="6" rx="2" fill="#4f6d7a"/>
+  <rect x="166" y="192" width="22" height="14" rx="3" fill="#6b93b6" stroke="#2b3a42" stroke-width="2" transform="rotate(8 177 199)"/>
+  <!-- text -->
+  <text x="238" y="116" font-size="15" font-weight="bold" fill="#2b3a42">LITTERED — HARM</text>
+  <text x="238" y="148" font-size="13" fill="#222222">Litter can wash into the</text>
+  <text x="238" y="168" font-size="13" fill="#222222">water and hurt fish and</text>
+  <text x="238" y="188" font-size="13" fill="#222222">birds.</text>
+  <text x="238" y="208" font-size="13" fill="#222222">The bank is left bare.</text>
+
+  <!-- Bottom panel: help -->
+  <rect x="16" y="276" width="480" height="190" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <rect x="30" y="288" width="190" height="166" rx="10" fill="#eef4ee" stroke="#2b3a42" stroke-width="1.5"/>
+  <!-- clean bank and stream -->
+  <path d="M30 428 L220 428 L212 444 Q120 456 38 444 Z" fill="#cfe3d2"/>
+  <path d="M30 386 Q58 370 86 386 T142 386 T198 386 L220 386" fill="none" stroke="#6b93b6" stroke-width="24" stroke-linecap="round"/>
+  <!-- planted tree with roots -->
+  <rect x="174" y="360" width="12" height="68" fill="#8a5a1a" stroke="#2b3a42" stroke-width="2"/>
+  <circle cx="180" cy="346" r="30" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="158" cy="360" r="17" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="200" cy="362" r="16" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2.5"/>
+  <g fill="none" stroke="#8a5a1a" stroke-width="2.5" stroke-linecap="round">
+    <path d="M178 426 q-10 8 -16 14"/>
+    <path d="M182 426 q10 8 16 14"/>
+    <path d="M180 426 q0 10 -2 16"/>
   </g>
-  <path d="M430 300 L790 300" stroke="#2b3a42" stroke-width="3"/>
-  <text x="610" y="330" text-anchor="middle" font-size="14" fill="#222222">The tree shades and cools the water,</text>
-  <text x="610" y="350" text-anchor="middle" font-size="14" fill="#222222">and its roots hold the soil.</text>
+  <!-- grass on the bank -->
+  <g stroke="#436b47" stroke-width="2.2" stroke-linecap="round">
+    <line x1="54" y1="430" x2="54" y2="416"/>
+    <line x1="64" y1="432" x2="66" y2="418"/>
+    <line x1="116" y1="432" x2="116" y2="418"/>
+    <line x1="128" y1="432" x2="130" y2="420"/>
+    <line x1="208" y1="430" x2="208" y2="416"/>
+  </g>
+  <!-- happy fish -->
+  <ellipse cx="118" cy="388" rx="16" ry="9" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
+  <polygon points="104,388 93,380 93,396" fill="#e0a458" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="127" cy="386" r="1.8" fill="#222222"/>
+  <path d="M121 392 Q125 396 130 392" fill="none" stroke="#222222" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- text -->
+  <text x="238" y="320" font-size="15" font-weight="bold" fill="#2b3a42">PLANTED — HELP</text>
+  <text x="238" y="352" font-size="13" fill="#222222">The tree shades and cools</text>
+  <text x="238" y="372" font-size="13" fill="#222222">the water, and its roots</text>
+  <text x="238" y="392" font-size="13" fill="#222222">hold the soil. Fish and</text>
+  <text x="238" y="412" font-size="13" fill="#222222">birds have a clean home.</text>
 
-  <text x="410" y="388" text-anchor="middle" font-size="15" fill="#4f6d7a">Every action is a choice to help or to harm.</text>
+  <text x="256" y="494" text-anchor="middle" font-size="13" fill="#4f6d7a">Every action is a choice to help or harm.</text>
 </svg>

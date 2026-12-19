@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early explain how changing the audience would change the message; others name author, purpose, and audience for one message
 assets:
   - path: assets/images/L.04.011.03-author-purpose-audience.svg
-    alt: "Three message cards, each labeled with its author, purpose, and audience. A health poster by a health worker informs families; a toy ad by a toy company persuades children; a road-safety sign by a town or city warns walkers and drivers. Under each, one line explains how the author and audience shape the message — for example, the toy ad uses bright pictures and happy words because it wants children to want the toy. Labels carry the meaning so it prints in grayscale."
+    alt: "Three stacked message cards. A health poster by a health worker informs families with plain words and clear pictures. A toy ad by a toy company persuades children with bright colours and exciting words. A road-safety sign by a town or city warns walkers and drivers with big, bold words seen while moving."
     kind: image
     source: original
 duration_minutes: 45

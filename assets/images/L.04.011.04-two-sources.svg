@@ -1,34 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" role="img" font-family="sans-serif">
-  <title>Checking a claim with two sources</title>
-  <desc>A worksheet-style chart for checking a claim with two sources. At the top a claim reads: an octopus has three hearts. Below, two boxes labeled Source 1 and Source 2 each say what that source states. A middle box asks whether the two sources agree, and a bottom box is for the conclusion.</desc>
-  <rect width="700" height="420" fill="#fdfbf7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title-L-04-011-04-two-sources desc-L-04-011-04-two-sources" font-family="sans-serif">
+  <title id="title-L-04-011-04-two-sources">Checking a claim with two sources</title>
+  <desc id="desc-L-04-011-04-two-sources">A chart for checking a claim. The claim box says: An octopus has three hearts, with a small octopus drawing beside it. Two source cards sit side by side: Source 1, a nature book, says an octopus has three hearts; Source 2, an aquarium site, says the same. A wide box asks whether the two sources agree and answers yes — both say the same thing. A conclusion box says the claim is likely true because two sources agree. Words and shapes, not color alone, carry the meaning.</desc>
+
+  <rect width="512" height="512" fill="#fdfbf7"/>
+  <text x="256" y="34" text-anchor="middle" font-size="24" font-weight="bold" fill="#2b3a42">Check It With a Second Source</text>
+  <text x="256" y="56" text-anchor="middle" font-size="13" fill="#4f6d7a">Compare two sources before you conclude.</text>
 
   <!-- Claim -->
-  <rect x="40" y="20" width="620" height="70" rx="12" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <text x="350" y="48" text-anchor="middle" font-size="16" fill="#222222" font-weight="bold">CLAIM</text>
-  <text x="350" y="72" text-anchor="middle" font-size="18" fill="#222222">"An octopus has three hearts."</text>
+  <rect x="16" y="74" width="480" height="84" rx="12" fill="#f4efe4" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="32" y="99" font-size="13" font-weight="bold" fill="#2b3a42">CLAIM</text>
+  <text x="32" y="128" font-size="15" font-weight="bold" fill="#222222">An octopus has three hearts.</text>
+  <!-- small octopus -->
+  <g stroke="#2b3a42" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <path d="M456 134 Q446 142 438 138"/>
+    <path d="M456 136 Q450 148 442 150"/>
+    <path d="M460 136 Q466 148 474 150"/>
+    <path d="M461 134 Q472 140 480 136"/>
+  </g>
+  <ellipse cx="456" cy="115" rx="18" ry="17" fill="#6b93b6" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="449" cy="113" r="2.5" fill="#222222"/>
+  <circle cx="463" cy="113" r="2.5" fill="#222222"/>
+  <path d="M451 122 Q456 126 461 122" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
 
   <!-- Source 1 -->
-  <rect x="40" y="110" width="300" height="120" rx="12" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-  <text x="190" y="138" text-anchor="middle" font-size="16" fill="#4f6d7a" font-weight="bold">SOURCE 1 — a nature book</text>
-  <text x="190" y="166" text-anchor="middle" font-size="15" fill="#222222">Says: an octopus has</text>
-  <text x="190" y="188" text-anchor="middle" font-size="15" fill="#222222">three hearts. Yes,</text>
-  <text x="190" y="210" text-anchor="middle" font-size="15" fill="#222222">three hearts.</text>
+  <rect x="16" y="170" width="234" height="140" rx="12" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="32" y="196" font-size="13" font-weight="bold" fill="#2b3a42">SOURCE 1</text>
+  <text x="32" y="216" font-size="13" fill="#222222">a nature book</text>
+  <text x="32" y="248" font-size="13" fill="#222222">Says: an octopus has</text>
+  <text x="32" y="268" font-size="13" fill="#222222">three hearts — yes,</text>
+  <text x="32" y="288" font-size="13" fill="#222222">three hearts.</text>
+  <path d="M196 192 Q208 184 218 192 Q228 184 240 192 L240 214 Q228 206 218 214 Q208 206 196 214 Z" fill="#eef4ee" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="218" y1="192" x2="218" y2="214" stroke="#2b3a42" stroke-width="2"/>
 
   <!-- Source 2 -->
-  <rect x="360" y="110" width="300" height="120" rx="12" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-  <text x="510" y="138" text-anchor="middle" font-size="16" fill="#4f6d7a" font-weight="bold">SOURCE 2 — an aquarium site</text>
-  <text x="510" y="166" text-anchor="middle" font-size="15" fill="#222222">Says: an octopus has</text>
-  <text x="510" y="188" text-anchor="middle" font-size="15" fill="#222222">three hearts. Yes,</text>
-  <text x="510" y="210" text-anchor="middle" font-size="15" fill="#222222">three hearts.</text>
+  <rect x="262" y="170" width="234" height="140" rx="12" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="278" y="196" font-size="13" font-weight="bold" fill="#2b3a42">SOURCE 2</text>
+  <text x="278" y="216" font-size="13" fill="#222222">an aquarium site</text>
+  <text x="278" y="248" font-size="13" fill="#222222">Says: an octopus has</text>
+  <text x="278" y="268" font-size="13" fill="#222222">three hearts — yes,</text>
+  <text x="278" y="288" font-size="13" fill="#222222">three hearts.</text>
+  <rect x="440" y="186" width="40" height="28" rx="4" fill="#eef3f8" stroke="#2b3a42" stroke-width="2"/>
+  <line x1="460" y1="214" x2="460" y2="222" stroke="#2b3a42" stroke-width="2"/>
+  <line x1="450" y1="222" x2="470" y2="222" stroke="#2b3a42" stroke-width="2"/>
 
-  <!-- Agree? -->
-  <rect x="40" y="250" width="620" height="70" rx="12" fill="#6b93b6" stroke="#2b3a42" stroke-width="3"/>
-  <text x="350" y="278" text-anchor="middle" font-size="16" fill="#222222" font-weight="bold">DO THE TWO SOURCES AGREE?</text>
-  <text x="350" y="302" text-anchor="middle" font-size="18" fill="#222222">Yes — both say the same thing.</text>
+  <!-- Do they agree? -->
+  <rect x="16" y="322" width="480" height="66" rx="12" fill="#eef4ee" stroke="#2b3a42" stroke-width="2.5"/>
+  <circle cx="48" cy="355" r="16" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
+  <path d="M40 355 l6 6 l11 -13" fill="none" stroke="#222222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="270" y="348" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">Do the two sources agree?</text>
+  <text x="270" y="372" text-anchor="middle" font-size="15" fill="#222222">Yes — both say the same thing.</text>
 
   <!-- Conclusion -->
-  <rect x="40" y="340" width="620" height="66" rx="12" fill="#7a9e7e" stroke="#2b3a42" stroke-width="3"/>
-  <text x="350" y="366" text-anchor="middle" font-size="16" fill="#222222" font-weight="bold">CONCLUSION</text>
-  <text x="350" y="390" text-anchor="middle" font-size="15" fill="#222222">The claim is likely true, because two sources agree.</text>
+  <rect x="16" y="400" width="480" height="72" rx="12" fill="#f6ede2" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="32" y="425" font-size="13" font-weight="bold" fill="#2b3a42">CONCLUSION</text>
+  <text x="32" y="451" font-size="15" fill="#222222">The claim is likely true — two sources agree.</text>
+  <circle cx="458" cy="438" r="14" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
+  <path d="M451 438 l5 5 l9 -11" fill="none" stroke="#222222" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="256" y="496" text-anchor="middle" font-size="13" fill="#4f6d7a">One source is a start. A second source makes it checkable.</text>
 </svg>

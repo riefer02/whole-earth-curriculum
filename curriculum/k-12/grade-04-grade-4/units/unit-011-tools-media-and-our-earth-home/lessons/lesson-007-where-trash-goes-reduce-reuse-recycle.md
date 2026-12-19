@@ -58,7 +58,7 @@ context_variants:
     note: Learners who finish early add one more example of each R; others rank the three given actions
 assets:
   - path: assets/images/L.04.011.07-reduce-reuse-recycle.svg
-    alt: "A two-part drawing. The top shows where trash goes: a wrapper thrown in a bin goes to a landfill, or littered it washes down a drain to a river and the sea. The bottom shows three steps in order with arrows: first Reduce (don't take what you don't need), second Reuse (use it again or pass it on), third Recycle (turn it into something new). A label says reduce is best to do first because making less waste beats managing waste. Labels carry the meaning so it prints in grayscale."
+    alt: "Two paths for a wrapper: thrown in a bin it goes to a landfill; littered, it washes down a drain to a river and the sea. Below, three numbered cards give the order: 1 Reduce — take less; 2 Reuse — use it again or pass it on; 3 Recycle — turn it into something new. Reduce comes first."
     kind: image
     source: original
 duration_minutes: 45

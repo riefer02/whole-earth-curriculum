@@ -61,7 +61,7 @@ context_variants:
     note: Learners who finish early check a second fact and add it; others complete the message with one checked fact
 assets:
   - path: assets/images/L.04.011.09-care-message.svg
-    alt: "A model care poster labeled with its parts. The message says: Keep our stream clean — litter can wash into the water and harm fish. Labels point to the author (a learner), the purpose (to persuade people to care), the audience (people who visit the stream), and the checked fact (litter can wash into water and harm fish), with a note that the fact was checked in two sources that agreed. Labels carry the meaning so it prints in grayscale."
+    alt: "A model care poster reading 'Keep our stream clean' and 'Litter can wash into the water and harm the fish,' above a stream and fish drawing. Leaders label the author (a learner or group), purpose (to persuade us to care), audience (people who visit the stream), and the checked fact (two sources agreed)."
     kind: image
     source: original
 duration_minutes: 45

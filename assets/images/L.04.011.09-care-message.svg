@@ -1,47 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 430" role="img" font-family="sans-serif">
-  <title>A care message with its parts labeled</title>
-  <desc>A model care poster labeled with its parts. The message says: Keep our stream clean — litter can wash into the water and harm fish. Labels point to the author (a learner), the purpose (to persuade people to care), the audience (people who visit the stream), and the checked fact, with a note that the fact was checked in two sources that agreed.</desc>
-  <rect width="780" height="430" fill="#fdfbf7"/>
-  <text x="390" y="36" text-anchor="middle" font-size="22" fill="#222222" font-weight="bold">An honest care message — clear and true</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title-L-04-011-09-care-message desc-L-04-011-09-care-message" font-family="sans-serif">
+  <title id="title-L-04-011-09-care-message">A care message with its parts labelled</title>
+  <desc id="desc-L-04-011-09-care-message">A model care poster with four labelled parts. The poster says "Keep our stream clean" and "Litter can wash into the water and harm the fish," above a drawing of a stream with a fish. A small learner avatar sits at the top right of the poster. Leader lines connect the poster to four cards: AUTHOR — a learner or a group; PURPOSE — to persuade us to care; AUDIENCE — people who visit the stream; CHECKED FACT — checked in two sources that agreed. A banner names the four parts and says a checked fact is stronger than a loud one. Labels and shapes, not color alone, carry the meaning.</desc>
 
-  <!-- Poster -->
-  <rect x="40" y="60" width="460" height="340" rx="12" fill="#7a9e7e" stroke="#2b3a42" stroke-width="3"/>
-  <text x="270" y="110" text-anchor="middle" font-size="26" fill="#222222" font-weight="bold">Keep our stream clean</text>
-  <!-- stream -->
-  <path d="M60 200 q90 -26 180 0 q90 26 180 0" fill="none" stroke="#6b93b6" stroke-width="30" stroke-linecap="round"/>
-  <!-- fish -->
-  <path d="M200 192 q18 -10 32 0 q-10 8 -22 5 l-5 4 q-2 2 -5 0 z" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-  <text x="270" y="280" text-anchor="middle" font-size="18" fill="#222222">Litter can wash into the water</text>
-  <text x="270" y="306" text-anchor="middle" font-size="18" fill="#222222">and harm the fish.</text>
-  <text x="270" y="360" text-anchor="middle" font-size="15" fill="#222222">— a checked fact: two sources agreed —</text>
+  <rect width="512" height="512" fill="#fdfbf7"/>
+  <text x="256" y="34" text-anchor="middle" font-size="24" font-weight="bold" fill="#2b3a42">An Honest Care Message</text>
+  <text x="256" y="56" text-anchor="middle" font-size="13" fill="#4f6d7a">Clear and true — every part has a job.</text>
 
-  <!-- Labels -->
-  <g font-size="15" fill="#222222">
-    <!-- Author -->
-    <line x1="500" y1="96" x2="544" y2="84" stroke="#4f6d7a" stroke-width="2"/>
-    <rect x="546" y="62" width="224" height="44" rx="8" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2"/>
-    <text x="658" y="80" text-anchor="middle" font-size="13" fill="#4f6d7a" font-weight="bold">AUTHOR</text>
-    <text x="658" y="98" text-anchor="middle" font-size="13" fill="#222222">a learner (or a group)</text>
+  <!-- poster -->
+  <rect x="16" y="72" width="300" height="308" rx="14" fill="#eef4ee" stroke="#2b3a42" stroke-width="3"/>
+  <text x="32" y="112" font-size="24" font-weight="bold" fill="#2b3a42">Keep our</text>
+  <text x="32" y="142" font-size="24" font-weight="bold" fill="#2b3a42">stream clean</text>
+  <!-- learner author avatar, top right -->
+  <circle cx="282" cy="100" r="12" fill="#ab7a4e" stroke="#2b3a42" stroke-width="2"/>
+  <path d="M262 130 Q262 116 282 116 Q302 116 302 130 Z" fill="#6b93b6" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
+  <!-- clean stream and fish -->
+  <path d="M40 212 Q75 188 110 212 T180 212 T250 212 T292 212" fill="none" stroke="#6b93b6" stroke-width="34" stroke-linecap="round"/>
+  <path d="M46 212 Q76 194 106 212 T166 212 T226 212 T286 212" fill="none" stroke="#a9c7df" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="168" cy="214" rx="28" ry="15" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5"/>
+  <polygon points="142,214 122,202 122,226" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="186" cy="210" r="2.6" fill="#222222"/>
+  <path d="M176 220 Q181 224 186 220" fill="none" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+  <path d="M170 206 Q166 214 170 222" fill="none" stroke="#2b3a42" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="210" cy="194" r="3" fill="none" stroke="#6b93b6" stroke-width="1.5"/>
+  <circle cx="222" cy="184" r="2" fill="none" stroke="#6b93b6" stroke-width="1.5"/>
+  <!-- poster message -->
+  <text x="166" y="282" text-anchor="middle" font-size="15" fill="#222222">Litter can wash into the water</text>
+  <text x="166" y="304" text-anchor="middle" font-size="15" fill="#222222">and harm the fish.</text>
+  <text x="166" y="342" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#2b3a42">checked fact — two sources agreed</text>
 
-    <!-- Purpose -->
-    <line x1="500" y1="150" x2="544" y2="140" stroke="#4f6d7a" stroke-width="2"/>
-    <rect x="546" y="118" width="224" height="44" rx="8" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2"/>
-    <text x="658" y="136" text-anchor="middle" font-size="13" fill="#4f6d7a" font-weight="bold">PURPOSE</text>
-    <text x="658" y="154" text-anchor="middle" font-size="13" fill="#222222">to persuade people to care</text>
-
-    <!-- Audience -->
-    <line x1="500" y1="204" x2="544" y2="194" stroke="#4f6d7a" stroke-width="2"/>
-    <rect x="546" y="172" width="224" height="44" rx="8" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2"/>
-    <text x="658" y="190" text-anchor="middle" font-size="13" fill="#4f6d7a" font-weight="bold">AUDIENCE</text>
-    <text x="658" y="208" text-anchor="middle" font-size="13" fill="#222222">people who visit the stream</text>
-
-    <!-- Checked fact -->
-    <line x1="500" y1="258" x2="544" y2="248" stroke="#4f6d7a" stroke-width="2"/>
-    <rect x="546" y="226" width="224" height="58" rx="8" fill="#fdfbf7" stroke="#2b3a42" stroke-width="2"/>
-    <text x="658" y="244" text-anchor="middle" font-size="13" fill="#4f6d7a" font-weight="bold">CHECKED FACT</text>
-    <text x="658" y="262" text-anchor="middle" font-size="13" fill="#222222">checked in two sources</text>
-    <text x="658" y="278" text-anchor="middle" font-size="13" fill="#222222">that agreed</text>
+  <!-- leader lines -->
+  <g stroke="#4f6d7a" stroke-width="2" fill="#4f6d7a">
+    <line x1="294" y1="104" x2="334" y2="104"/>
+    <line x1="312" y1="178" x2="334" y2="178"/>
+    <line x1="312" y1="258" x2="334" y2="258"/>
+    <line x1="288" y1="342" x2="334" y2="342"/>
+    <circle cx="294" cy="104" r="3" stroke="none"/>
+    <circle cx="312" cy="178" r="3" stroke="none"/>
+    <circle cx="312" cy="258" r="3" stroke="none"/>
+    <circle cx="288" cy="342" r="3" stroke="none"/>
   </g>
 
-  <text x="390" y="418" text-anchor="middle" font-size="15" fill="#4f6d7a">Checked facts are stronger than loud ones.</text>
+  <!-- author card -->
+  <rect x="334" y="72" width="162" height="64" rx="10" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="348" y="94" font-size="12.5" font-weight="bold" fill="#2b3a42">AUTHOR</text>
+  <text x="348" y="116" font-size="12.5" fill="#222222">a learner or a group</text>
+
+  <!-- purpose card -->
+  <rect x="334" y="146" width="162" height="64" rx="10" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="348" y="168" font-size="12.5" font-weight="bold" fill="#2b3a42">PURPOSE</text>
+  <text x="348" y="190" font-size="12.5" fill="#222222">to persuade us to care</text>
+
+  <!-- audience card -->
+  <rect x="334" y="220" width="162" height="76" rx="10" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="348" y="242" font-size="12.5" font-weight="bold" fill="#2b3a42">AUDIENCE</text>
+  <text x="348" y="264" font-size="12.5" fill="#222222">people who visit</text>
+  <text x="348" y="282" font-size="12.5" fill="#222222">the stream</text>
+
+  <!-- checked fact card -->
+  <rect x="334" y="306" width="162" height="74" rx="10" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="348" y="328" font-size="12.5" font-weight="bold" fill="#2b3a42">CHECKED FACT</text>
+  <text x="348" y="350" font-size="12.5" fill="#222222">checked in two sources</text>
+  <text x="348" y="368" font-size="12.5" fill="#222222">that agreed</text>
+
+  <!-- summary banner -->
+  <rect x="16" y="394" width="480" height="72" rx="12" fill="#f4efe4" stroke="#2b3a42" stroke-width="2.5"/>
+  <text x="256" y="422" text-anchor="middle" font-size="15" font-weight="bold" fill="#2b3a42">Four parts, one honest message.</text>
+  <text x="256" y="446" text-anchor="middle" font-size="13" fill="#222222">Author · Purpose · Audience · Checked fact</text>
+
+  <text x="256" y="492" text-anchor="middle" font-size="13" fill="#4f6d7a">Checked facts are stronger than loud ones.</text>
 </svg>

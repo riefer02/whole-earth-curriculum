@@ -57,7 +57,7 @@ context_variants:
     note: Learners who finish early check a second claim in a real book or website; others check one given claim with given sources
 assets:
   - path: assets/images/L.04.011.04-two-sources.svg
-    alt: "A worksheet-style chart for checking a claim with two sources. At the top a claim reads: an octopus has three hearts. Below, two boxes labeled Source 1 and Source 2 each say what that source states. A middle box asks: do the two sources agree? and a bottom box is for the conclusion: I think the claim is likely true because both sources say the same thing. Labels carry the meaning so it prints in grayscale."
+    alt: "A claim-checking chart. The claim says an octopus has three hearts, beside a small octopus drawing. Source 1, a nature book, says yes — three hearts. Source 2, an aquarium site, says the same. The sources agree, so the conclusion says the claim is likely true because two sources agree."
     kind: image
     source: original
 duration_minutes: 45

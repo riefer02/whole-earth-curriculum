@@ -1,48 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" font-family="sans-serif">
-  <title>Three messages: author, purpose, and audience</title>
-  <desc>Three message cards, each labeled with its author, purpose, and audience. A health poster by a health worker informs families; a toy ad by a toy company persuades children; a road-safety sign by a town or city warns walkers and drivers. Under each, one line explains how the author and audience shape the message.</desc>
-  <rect width="900" height="360" fill="#fdfbf7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title-L-04-011-03-author-purpose-audience desc-L-04-011-03-author-purpose-audience" font-family="sans-serif">
+  <title id="title-L-04-011-03-author-purpose-audience">Three messages: author, purpose, and audience</title>
+  <desc id="desc-L-04-011-03-author-purpose-audience">Three message cards stacked vertically, each with an icon and labels for author, purpose, and audience. A health poster by a health worker informs families using plain words and clear pictures. A toy advertisement by a toy company persuades children using bright colours and exciting words. A road-safety sign by a town or city warns walkers and drivers using big, bold words that are easy to see while moving. Words and shapes, not color alone, carry the meaning.</desc>
 
-  <!-- Card 1: health poster -->
-  <g>
-    <rect x="20" y="30" width="270" height="300" rx="14" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-    <rect x="40" y="52" width="230" height="80" rx="8" fill="#7a9e7e"/>
-    <text x="155" y="82" text-anchor="middle" font-size="17" fill="#222222" font-weight="bold">Wash your hands</text>
-    <text x="155" y="106" text-anchor="middle" font-size="14" fill="#222222">to stay well</text>
-    <text x="155" y="152" text-anchor="middle" font-size="14" fill="#4f6d7a" font-weight="bold">Author: a health worker</text>
-    <text x="155" y="172" text-anchor="middle" font-size="14" fill="#4f6d7a" font-weight="bold">Purpose: to inform</text>
-    <text x="155" y="192" text-anchor="middle" font-size="14" fill="#4f6d7a" font-weight="bold">Audience: families</text>
-    <text x="155" y="222" text-anchor="middle" font-size="13" fill="#222222">Shaped by audience:</text>
-    <text x="155" y="240" text-anchor="middle" font-size="13" fill="#222222">plain words and</text>
-    <text x="155" y="258" text-anchor="middle" font-size="13" fill="#222222">pictures everyone</text>
-    <text x="155" y="276" text-anchor="middle" font-size="13" fill="#222222">can understand.</text>
-  </g>
+  <rect width="512" height="512" fill="#fdfbf7"/>
+  <text x="256" y="34" text-anchor="middle" font-size="24" font-weight="bold" fill="#2b3a42">Author, Purpose, and Audience</text>
+  <text x="256" y="56" text-anchor="middle" font-size="13" fill="#4f6d7a">Every message has all three — and they shape it.</text>
 
-  <!-- Card 2: toy ad -->
-  <g>
-    <rect x="315" y="30" width="270" height="300" rx="14" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-    <circle cx="450" cy="86" r="26" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-    <text x="450" y="92" text-anchor="middle" font-size="18" fill="#222222" font-weight="bold">TOY!</text>
-    <text x="450" y="146" text-anchor="middle" font-size="14" fill="#4f6d7a" font-weight="bold">Author: a toy company</text>
-    <text x="450" y="166" text-anchor="middle" font-size="14" fill="#4f6d7a" font-weight="bold">Purpose: to persuade</text>
-    <text x="450" y="186" text-anchor="middle" font-size="14" fill="#4f6d7a" font-weight="bold">Audience: children</text>
-    <text x="450" y="216" text-anchor="middle" font-size="13" fill="#222222">Shaped by audience:</text>
-    <text x="450" y="234" text-anchor="middle" font-size="13" fill="#222222">bright colors and</text>
-    <text x="450" y="252" text-anchor="middle" font-size="13" fill="#222222">exciting words to</text>
-    <text x="450" y="270" text-anchor="middle" font-size="13" fill="#222222">make children want it.</text>
-  </g>
+  <!-- 1. Health poster -->
+  <rect x="16" y="72" width="480" height="126" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <rect x="30" y="86" width="96" height="98" rx="10" fill="#eef4ee" stroke="#2b3a42" stroke-width="2"/>
+  <rect x="49" y="96" width="58" height="78" rx="4" fill="#ffffff" stroke="#2b3a42" stroke-width="2"/>
+  <path d="M78 108 Q90 124 78 138 Q66 124 78 108 Z" fill="#6b93b6" stroke="#2b3a42" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="62" cy="116" r="6" fill="#ffffff" stroke="#6b93b6" stroke-width="2"/>
+  <circle cx="95" cy="126" r="5" fill="#ffffff" stroke="#6b93b6" stroke-width="2"/>
+  <rect x="58" y="148" width="40" height="16" rx="5" fill="#e0a458" stroke="#2b3a42" stroke-width="2"/>
+  <text x="146" y="100" font-size="15" font-weight="bold" fill="#2b3a42">Health poster</text>
+  <text x="146" y="124" font-size="13" fill="#222222">Author: a health worker</text>
+  <text x="146" y="144" font-size="13" fill="#222222">Purpose: to inform · Audience: families</text>
+  <text x="146" y="168" font-size="12.5" fill="#222222">Shaped by audience: plain words, clear pictures.</text>
 
-  <!-- Card 3: road sign -->
-  <g>
-    <rect x="610" y="30" width="270" height="300" rx="14" fill="#fdfbf7" stroke="#2b3a42" stroke-width="3"/>
-    <polygon points="745,52 785,72 785,112 745,132 705,112 705,72" fill="#e0a458" stroke="#2b3a42" stroke-width="3"/>
-    <text x="745" y="100" text-anchor="middle" font-size="15" fill="#222222" font-weight="bold">STOP</text>
-    <text x="745" y="162" text-anchor="middle" font-size="14" fill="#4f6d7a" font-weight="bold">Author: a town or city</text>
-    <text x="745" y="182" text-anchor="middle" font-size="14" fill="#4f6d7a" font-weight="bold">Purpose: to warn</text>
-    <text x="745" y="202" text-anchor="middle" font-size="14" fill="#4f6d7a" font-weight="bold">Audience: walkers, drivers</text>
-    <text x="745" y="232" text-anchor="middle" font-size="13" fill="#222222">Shaped by audience:</text>
-    <text x="745" y="250" text-anchor="middle" font-size="13" fill="#222222">big, bold, and easy</text>
-    <text x="745" y="268" text-anchor="middle" font-size="13" fill="#222222">to see from far away</text>
-    <text x="745" y="286" text-anchor="middle" font-size="13" fill="#222222">while moving.</text>
+  <!-- 2. Toy advertisement -->
+  <rect x="16" y="208" width="480" height="126" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <rect x="30" y="222" width="96" height="98" rx="10" fill="#f6ede2" stroke="#2b3a42" stroke-width="2"/>
+  <circle cx="74" cy="270" r="24" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5"/>
+  <path d="M50 270 Q74 250 98 270" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <path d="M74 246 Q94 270 74 294" fill="none" stroke="#ffffff" stroke-width="4"/>
+  <rect x="96" y="298" width="26" height="16" rx="4" fill="#7a9e7e" stroke="#2b3a42" stroke-width="2"/>
+  <circle cx="103" cy="306" r="2" fill="#ffffff"/>
+  <g stroke="#e0a458" stroke-width="2.5" stroke-linecap="round">
+    <line x1="98" y1="244" x2="104" y2="238"/>
+    <line x1="104" y1="250" x2="112" y2="248"/>
+    <line x1="52" y1="238" x2="46" y2="232"/>
   </g>
+  <text x="146" y="236" font-size="15" font-weight="bold" fill="#2b3a42">Toy advertisement</text>
+  <text x="146" y="260" font-size="13" fill="#222222">Author: a toy company</text>
+  <text x="146" y="280" font-size="13" fill="#222222">Purpose: to persuade · Audience: children</text>
+  <text x="146" y="304" font-size="12.5" fill="#222222">Shaped by audience: bright colours, exciting words.</text>
+
+  <!-- 3. Road-safety sign -->
+  <rect x="16" y="344" width="480" height="126" rx="14" fill="#ffffff" stroke="#2b3a42" stroke-width="2.5"/>
+  <rect x="30" y="358" width="96" height="98" rx="10" fill="#eef3f8" stroke="#2b3a42" stroke-width="2"/>
+  <polygon points="78,370 104,398 78,426 52,398" fill="#e0a458" stroke="#2b3a42" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="78" y="406" text-anchor="middle" font-size="24" font-weight="bold" fill="#222222">!</text>
+  <line x1="42" y1="442" x2="114" y2="442" stroke="#4f6d7a" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="48" y1="450" x2="70" y2="450" stroke="#4f6d7a" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="86" y1="450" x2="108" y2="450" stroke="#4f6d7a" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="146" y="372" font-size="15" font-weight="bold" fill="#2b3a42">Road-safety sign</text>
+  <text x="146" y="396" font-size="13" fill="#222222">Author: a town or city</text>
+  <text x="146" y="416" font-size="13" fill="#222222">Purpose: to warn · Audience: walkers and drivers</text>
+  <text x="146" y="440" font-size="12.5" fill="#222222">Shaped by audience: big and bold, read while moving.</text>
+
+  <text x="256" y="496" text-anchor="middle" font-size="13" fill="#4f6d7a">Every message has an author, a purpose, and an audience.</text>
 </svg>

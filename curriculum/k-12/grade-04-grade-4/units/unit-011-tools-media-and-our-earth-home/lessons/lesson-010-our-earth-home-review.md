@@ -72,7 +72,7 @@ context_variants:
     note: Learners who finish early add a second idea per corner or teach a younger learner one concept; others complete one idea per corner
 assets:
   - path: assets/images/L.04.011.10-earth-home-review.svg
-    alt: "A circle divided into four labeled quarters around a center that reads Our Earth Home. The four quarters are: Design (tools that meet a need), Media (author, purpose, audience, and checking with a second source), Living systems (ecosystems and producers, consumers, decomposers), and Care (reduce, reuse, recycle, and helping actions). Each quarter has a small simple picture. Labels carry the meaning so it prints in grayscale."
+    alt: "A circle in four quarters around a center reading Our Earth Home. DESIGN: tools meet a need; compare two tools. MEDIA: author, purpose, audience, and a second source. LIVING SYSTEMS: ecosystems, producers, consumers, decomposers. CARE: reduce, reuse, recycle, and helping actions. Each quarter has a small icon."
     kind: image
     source: original
 duration_minutes: 45

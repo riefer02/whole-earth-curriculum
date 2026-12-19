@@ -58,7 +58,7 @@ context_variants:
     note: Learners who finish early add a second consumer and a second decomposer; others sort the given roles
 assets:
   - path: assets/images/L.04.011.06-producers-consumers-decomposers.svg
-    alt: "A cycle diagram with three labeled boxes and arrows. Producers — a grass plant — make food from sunlight. Consumers — a rabbit — eat plants. Decomposers — a mushroom and an earthworm — break dead things down back into the soil, which feeds the plant again. Each box names the job and shows an example, and arrows show the cycle going around and around, so it prints in grayscale and meaning does not depend on color."
+    alt: "A cycle with three cards and arrows. PRODUCER — grass and the sun — makes food from sunlight. CONSUMER — a rabbit — eats other living things. DECOMPOSER — a mushroom and earthworm — breaks dead things into soil. An arrow labelled soil nutrients loops back; a caption says decomposers feed the producer again."
     kind: image
     source: original
 duration_minutes: 45
