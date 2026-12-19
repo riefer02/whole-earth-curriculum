@@ -85,6 +85,12 @@ The grayscale pass is the print test: if the diagram still reads, it ships. `npm
 audit` catches the mechanical half of this (text leaving the canvas, hand-shrunk type,
 markers with no leaders, stick-figure bodies) — but it cannot see, so look.
 
+The longer quality pass is `npm run audit:assets -- --render`: it scores every SVG for
+effective type size at 512px, contrast on paper, sparse or faint layouts, text-heavy
+cards, label collisions, overlong alt text, and whether an asset has never been
+revised since authoring. It prints the priority queue and can write a Markdown report
+with `--report assets-audit.md`; add `--grade 04` or `--all` to narrow or expand it.
+
 Two audit rules are advisory by design and will fire on good graphics:
 
 - **`labels-float-free`** — small circles with no leader line. Eyes, seeds, produce,

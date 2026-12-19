@@ -10,6 +10,7 @@
   "scripts": {
     "validate": "node tools/validate/validate.mjs",
     "audit": "node tools/audit/hygiene.mjs",
+    "audit:assets": "node tools/audit/asset-quality.mjs",
     "audit:all": "node tools/audit/hygiene.mjs --all",
     "audit:ci": "node tools/audit/hygiene.mjs --strict",
     "audit:reflow": "node tools/audit/reflow-notes.mjs",
