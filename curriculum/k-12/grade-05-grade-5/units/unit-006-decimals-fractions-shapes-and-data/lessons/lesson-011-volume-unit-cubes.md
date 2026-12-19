@@ -56,7 +56,7 @@ context_variants:
     note: Build prisms from equal stones or clay cubes outdoors and count the layers to find the volume
 assets:
   - path: assets/images/L.05.006.11-volume-unit-cubes.svg
-    alt: 'A rectangular prism built from unit cubes, drawn as a stack with a base layer of 4 by 2 cubes and 3 layers tall. The base layer of 8 cubes is highlighted, and the labels read "layer 1 = 8 cubes" and "3 layers × 8 = 24 cubic units." Labels and cube counts, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A rectangular prism built from unit cubes, drawn as a stack with a base layer of 4 by 2 cubes and 3 layers tall. The base layer of 8 cubes is highlighted, and the labels read \"layer 1 = 8 cubes\" and \"3 layers × 8 = 24 cubic units.\""
     kind: image
     source: original
 duration_minutes: 50

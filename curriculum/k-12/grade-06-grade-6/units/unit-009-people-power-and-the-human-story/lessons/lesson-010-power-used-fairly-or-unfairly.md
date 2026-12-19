@@ -57,7 +57,7 @@ context_variants:
     note: Stand in a circle (fair) and then have one person direct everyone else (unfair), then name the difference with the fairness test
 assets:
   - path: assets/images/L.06.009.10-fair-and-unfair.svg
-    alt: "A two-panel diagram about how power is used. The left panel, labeled 'FAIR USE,' shows four equal figures in a circle, labeled 'decisions made with everyone — all voices heard, serving all.' The right panel, labeled 'UNFAIR USE,' shows one figure above three smaller figures, labeled 'one decides for others — some voices silenced, serving the few.' A bottom box lists a fairness test: does it serve everyone or only the powerful, who gets to speak, and can a decision be questioned. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-panel diagram about how power is used. The left panel, labeled 'FAIR USE,' shows four equal figures in a circle, labeled 'decisions made with everyone — all voices heard, serving all.' The right panel, labeled 'UNFAIR USE,' shows one figure above three smaller figures…"
     kind: image
     source: original
 duration_minutes: 50

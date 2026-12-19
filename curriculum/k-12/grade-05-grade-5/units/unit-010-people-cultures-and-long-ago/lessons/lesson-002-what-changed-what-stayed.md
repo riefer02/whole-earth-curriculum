@@ -56,7 +56,7 @@ context_variants:
     note: Use the two ground circles and call out features; after each, one learner says the reason for their choice; no paper needed
 assets:
   - path: assets/images/L.05.010.02-change-and-continuity.svg
-    alt: "A two-column chart titled 'Changed and stayed the same.' The left column, 'changed,' shows a picture of a growing pyramid with the note 'buildings grew grander over centuries,' and a picture of a busy grid of streets with the note 'cities rose and later declined.' The right column, 'stayed the same,' shows a river with yearly flood marks and the note 'the river's flood returned every year,' and a hand holding a stylus with the note 'writing kept records across the centuries.' A caption reads 'Change happens over time; continuity is what lasts.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-column chart titled 'Changed and stayed the same.' The left column, 'changed,' shows a picture of a growing pyramid with the note 'buildings grew grander over centuries,' and a picture of a busy grid of streets with the note 'cities rose and later declined.'"
     kind: image
     source: original
 duration_minutes: 50

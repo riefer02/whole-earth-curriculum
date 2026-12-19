@@ -60,7 +60,7 @@ context_variants:
     note: Learners who finish early tell why we must be careful with a resource that runs out; others sort one of each
 assets:
   - path: assets/images/L.03.011.07-runs-out-or-comes-back.svg
-    alt: "Two columns sort natural resources. The left column, labeled runs out, shows coal, oil, and metal — resources made over millions of years that can be used up. The right column, labeled comes back, shows the sun, wind, rain, and a tree that regrows — resources that keep returning. A note says a resource that runs out can be used up; one that comes back keeps returning. Word labels carry the meaning so it prints in grayscale."
+    alt: "Two columns sort natural resources. The left column, labeled runs out, shows coal, oil, and metal — resources made over millions of years that can be used up. The right column, labeled comes back, shows the sun, wind, rain, and a tree that regrows — resources that keep returning."
     kind: image
     source: original
 duration_minutes: 45

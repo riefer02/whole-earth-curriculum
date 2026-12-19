@@ -69,7 +69,7 @@ context_variants:
     note: Lay the artifacts on a cloth on the ground as a "story path," and walk it together, each learner saying one connection aloud; no poster needed
 assets:
   - path: assets/images/L.06.009.12-human-story-capstone.svg
-    alt: "A web diagram titled 'One human story.' At the center, a circle reads 'people, power, and the human story.' Eight threads connect outward to labeled circles: 'sources,' 'change and continuity,' 'knowledge,' 'technology and ideas,' 'place and environment,' 'plants, animals, people on the move,' 'power — fair and unfair,' and 'movements for freedom.' At the bottom, a figure stands with an open hand beside the note 'and our part in it.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A web diagram titled 'One human story.' At the center, a circle reads 'people, power, and the human story.' Eight threads connect outward to labeled circles: 'sources,' 'change and continuity,' 'knowledge,' 'technology and ideas,' 'place and environment,' 'plants, animals, people on the move,'…"
     kind: image
     source: original
 duration_minutes: 60

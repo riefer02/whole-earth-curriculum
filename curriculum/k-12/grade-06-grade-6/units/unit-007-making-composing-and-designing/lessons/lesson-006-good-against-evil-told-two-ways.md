@@ -55,7 +55,7 @@ context_variants:
     note: Compare two ways movement tells a struggle locally — a game's ritual, a ceremony, a festival dance — and connect each to its place and meaning
 assets:
   - path: assets/images/L.06.007.06-good-vs-evil-two-ways.svg
-    alt: "A two-panel comparison titled 'Good against evil, two ways.' The left panel, labeled 'Kathakali (Kerala, India),' shows a crowned dancer figure with one hand held in a gesture, with labels 'mudras — codified hand gestures,' 'navarasas — nine facial expressions,' and 'elaborate makeup and costume.' The right panel, labeled 'Barong dance (Bali),' shows a masked lion figure facing a masked witch figure with a circle of singers, with labels 'masked dance,' 'gamelan and a chanting chorus,' and 'good and evil held in balance.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-panel comparison titled 'Good against evil, two ways.' The left panel, labeled 'Kathakali (Kerala, India),' shows a crowned dancer figure with one hand held in a gesture, with labels 'mudras — codified hand gestures,' 'navarasas — nine facial expressions,' and 'elaborate makeup and costume.'"
     kind: image
     source: original
 duration_minutes: 50

@@ -50,7 +50,7 @@ context_variants:
     note: Share one natural item (a stick, a flower, a turn on a log) and practice a fair way to take turns around the group
 assets:
   - path: assets/images/L.00.011.04-sharing-and-taking-turns.svg
-    alt: Two panels. The left panel, "the same," shows two children sharing six crackers so each gets three, with a dashed line splitting the plate into two equal groups. The right panel, "what each needs," shows a tall child and a small child both looking out a high window, and the small child stands on a stool to reach it. The children have different skin tones. Labels and shapes carry the meaning, so it prints in grayscale and holds two real kinds of fair side by side as a question.
+    alt: "Two panels. The left panel, \"the same,\" shows two children sharing six crackers so each gets three, with a dashed line splitting the plate into two equal groups. The right panel, \"what each needs,\" shows a tall child and a small child both looking out a high window, and the small child stands on a stool to reach it."
     kind: image
     source: original
 duration_minutes: 45

@@ -57,7 +57,7 @@ context_variants:
     note: Format on paper-as-screen outdoors — title as a heading, paragraphs, one bolded word — and explain each choice to a partner; no device needed
 assets:
   - path: assets/images/L.06.004.12-formatting-my-argument-with-technology.svg
-    alt: A drawing of a document window. At the top, a title bar reads "Why We Should Plant Shade Trees" in large bold type, labeled "title — a heading." Below, two paragraphs are separated by a blank line, labeled "paragraphs — separated." One word inside is darker and thicker, labeled "bold — on purpose," and one word is slanted, labeled "italic — a key term." At the bottom, a small button reads "Save," labeled "save with a clear name." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A drawing of a document window. At the top, a title bar reads \"Why We Should Plant Shade Trees\" in large bold type, labeled \"title — a heading.\" Below, two paragraphs are separated by a blank line, labeled \"paragraphs — separated.\""
     kind: image
     source: original
 duration_minutes: 50

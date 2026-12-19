@@ -63,12 +63,7 @@ context_variants:
     note: Lay the unit's work — pictures, patterns, movements, and builds — out on the ground and walk the gallery under the open sky
 assets:
   - path: assets/images/L.02.007.10-making-music-and-movement.svg
-    alt: >-
-      Four panels laid out like a gallery show four ways to make: mix colors (two
-      paint blobs becoming a third), play a pattern (a clap symbol and a melody of
-      notes), move a sequence (four figures in a start-move-end row), and plan a
-      build (a plan chart with a finished boat), joined by the words "mix + play +
-      move + plan = making." Prints clearly in grayscale.
+    alt: "Four panels laid out like a gallery show four ways to make: mix colors (two paint blobs becoming a third), play a pattern (a clap symbol and a melody of notes), move a sequence (four figures in a start-move-end row), and plan a build (a plan chart with a finished boat)…"
     kind: image
     source: original
 duration_minutes: 45

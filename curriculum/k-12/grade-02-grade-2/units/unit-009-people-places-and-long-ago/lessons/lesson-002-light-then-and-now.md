@@ -58,7 +58,7 @@ context_variants:
     note: Learners who grasp the comparison quickly coach others by asking "what is the same? what is different?" rather than telling
 assets:
   - path: assets/images/L.02.009.02-light-then-and-now.svg
-    alt: "Two columns compare long ago and today for lighting a home. The left shows a candle with a small flame; the right shows an electric bulb in a lamp. Between them a matching label reads 'both give light' (the same), and two labels read 'flame' and 'bulb' (what changed). The labels and shapes, not color, carry the meaning, and neither way is called better."
+    alt: "Two columns compare long ago and today for lighting a home. The left shows a candle with a small flame; the right shows an electric bulb in a lamp. Between them a matching label reads 'both give light' (the same), and two labels read 'flame' and 'bulb' (what changed)."
     kind: image
     source: original
 duration_minutes: 45

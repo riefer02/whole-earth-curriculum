@@ -59,7 +59,7 @@ context_variants:
     note: Learners who grasp ordering quickly coach others by asking "which date is furthest back? which is closest to today?" rather than telling
 assets:
   - path: assets/images/L.04.009.01-one-timeline-many-places.svg
-    alt: "A horizontal timeline arrow runs from a 'long ago' end on the left to a 'today' end on the right, with a BCE-to-CE change near the middle. Six events from four world regions sit in date order along the line, each a dot with its date above and a short label below: Great Pyramid in Egypt, a grid city in the Indus Valley, a carved stone head in Mesoamerica, a stone pillar in India, a lake city in Mesoamerica, and mountain roads in the Andes. Labels and dates, not color, carry the meaning, so it prints in grayscale."
+    alt: "A horizontal timeline arrow runs from a 'long ago' end on the left to a 'today' end on the right, with a BCE-to-CE change near the middle. Six events from four world regions sit in date order along the line, each a dot with its date above and a short label below: Great Pyramid in Egypt, a grid city in the Indus Valley…"
     kind: image
     source: original
 duration_minutes: 50

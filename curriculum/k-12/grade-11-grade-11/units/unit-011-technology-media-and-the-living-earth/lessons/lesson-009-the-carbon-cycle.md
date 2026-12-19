@@ -51,7 +51,7 @@ context_variants:
     note: Use the ground as the diagram — learners stand as reservoirs and toss a token as the carbon atom along the fluxes, then add the "burning" shortcut
 assets:
   - path: assets/images/L.11.011.09-the-carbon-cycle.svg
-    alt: "Four labeled reservoirs — atmosphere, plants and animals, soil and ocean, and fossil fuels — joined by labeled arrows for photosynthesis, respiration, and decomposition, with a thick dashed arrow labeled 'burning fossil fuels' moving carbon from underground into the atmosphere. Labels carry the meaning, so it prints in grayscale."
+    alt: "Four labeled reservoirs — atmosphere, plants and animals, soil and ocean, and fossil fuels — joined by labeled arrows for photosynthesis, respiration, and decomposition, with a thick dashed arrow labeled 'burning fossil fuels' moving carbon from underground into the atmosphere."
     kind: image
     source: original
 duration_minutes: 55

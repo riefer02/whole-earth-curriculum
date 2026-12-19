@@ -57,7 +57,7 @@ context_variants:
     note: Hunt outdoors for moving things (kinetic), high things (potential), warm earth (thermal), food (chemical), and any spark or lightning (electrical)
 assets:
   - path: assets/images/L.06.006.07-forms-of-energy.svg
-    alt: "A five-panel diagram of the forms of energy. The first panel shows a rolling ball labeled 'kinetic — energy of motion.' The second shows a stretched bow labeled 'potential — stored energy.' The third shows a steaming bowl labeled 'thermal — heat energy.' The fourth shows a plate of food and a fuel can labeled 'chemical — energy stored in matter.' The fifth shows a battery and a lit bulb labeled 'electrical — energy of moving charges.' A title reads: forms of energy. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A five-panel diagram of the forms of energy. The first panel shows a rolling ball labeled 'kinetic — energy of motion.' The second shows a stretched bow labeled 'potential — stored energy.' The third shows a steaming bowl labeled 'thermal — heat energy.'"
     kind: image
     source: original
 duration_minutes: 50

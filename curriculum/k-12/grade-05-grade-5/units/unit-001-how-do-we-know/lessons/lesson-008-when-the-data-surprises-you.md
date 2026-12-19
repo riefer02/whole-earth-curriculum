@@ -60,12 +60,7 @@ context_variants:
     note: Re-run one trial on the spot when two results disagree, then talk through the three checks without paper
 assets:
   - path: assets/images/L.05.001.08-outlier-check.svg
-    alt: >-
-      A number line of results from 10 to 40 millilitres with five dots clustered
-      between 18 and 22 and one dot far out at 40, circled and joined by a leader line
-      to the label "one result does not fit." Below, three numbered steps read "1
-      measure again," "2 check the method," and "3 check the idea." A caption says the
-      odd number stays in the record until you know why.
+    alt: "A number line of results from 10 to 40 millilitres with five dots clustered between 18 and 22 and one dot far out at 40, circled and joined by a leader line to the label \"one result does not fit.\" Below, three numbered steps read \"1 measure again,\" \"2 check the method,\" and \"3 check the idea.\""
     kind: image
     source: original
 duration_minutes: 50

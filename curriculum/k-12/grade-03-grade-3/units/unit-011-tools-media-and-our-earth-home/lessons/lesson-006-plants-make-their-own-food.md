@@ -56,7 +56,7 @@ context_variants:
     note: Learners who finish early explain that an animal-eater also depends on plants (it eats an animal that ate plants); others draw the plant and one animal that eats it
 assets:
   - path: assets/images/L.03.011.06-plants-make-their-own-food.svg
-    alt: "A green plant makes its own food. The sun shines on a leaf, and water from the soil and air come to the leaf; a label reads plants make their own food using sunlight. To the right, a rabbit eats the plant and a fox eats the rabbit; a note says all living things depend on plants, or on animals that eat them. Word labels carry the meaning so it prints in grayscale."
+    alt: "A green plant makes its own food. The sun shines on a leaf, and water from the soil and air come to the leaf; a label reads plants make their own food using sunlight. To the right, a rabbit eats the plant and a fox eats the rabbit; a note says all living things depend on plants, or on animals that eat them."
     kind: image
     source: original
 duration_minutes: 45

@@ -59,7 +59,7 @@ context_variants:
     note: Draw a four-section frame on the ground and mark or tell one example in each, then share in a circle
 assets:
   - path: assets/images/L.05.003.10-my-body-at-work.svg
-    alt: A four-section poster titled "my body at work." Section one shows a thought bubble and a body with a shaded stomach, labeled "mind and body are connected." Section two shows two children of different heights, labeled "growth at my pace." Section three shows a ball at a target, labeled "practice and feedback." Section four shows a heart and a smiling face, labeled "movement benefits." Labels, not color alone, carry the meaning.
+    alt: "A four-section poster titled \"my body at work.\" Section one shows a thought bubble and a body with a shaded stomach, labeled \"mind and body are connected.\" Section two shows two children of different heights, labeled \"growth at my pace.\" Section three shows a ball at a target, labeled \"practice and feedback.\""
     kind: image
     source: original
 duration_minutes: 45

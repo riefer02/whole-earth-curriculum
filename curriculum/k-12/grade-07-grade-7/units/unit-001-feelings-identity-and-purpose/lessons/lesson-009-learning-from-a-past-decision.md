@@ -54,7 +54,7 @@ context_variants:
     note: Recall a small decision about a place or a path (taking a shortcut, choosing a route) and walk its loop aloud; no paper needed
 assets:
   - path: assets/images/L.07.001.09-decision-loop.svg
-    alt: "A four-step circular loop with arrows. The steps, clockwise, are: DECISION ('what I chose'), CONSEQUENCE ('what happened'), REFLECTION ('what I learned'), and BETTER NEXT CHOICE ('what I'll do next time'). An arrow from the last step curves back into the first, showing the loop repeats. A caption reads 'Reflection turns experience into a better next choice.'"
+    alt: "A four-step circular loop with arrows. The steps, clockwise, are: DECISION ('what I chose'), CONSEQUENCE ('what happened'), REFLECTION ('what I learned'), and BETTER NEXT CHOICE ('what I'll do next time'). An arrow from the last step curves back into the first, showing the loop repeats."
     kind: image
     source: original
 duration_minutes: 50

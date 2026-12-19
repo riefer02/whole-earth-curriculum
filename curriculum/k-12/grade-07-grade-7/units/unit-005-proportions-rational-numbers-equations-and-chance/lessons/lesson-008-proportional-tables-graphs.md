@@ -55,7 +55,7 @@ context_variants:
     note: Use a ground grid and stones to plot pairs; check whether the points line up through the origin
 assets:
   - path: assets/images/L.07.005.08-proportional-tables-graphs.svg
-    alt: 'A proportional relationship diagram. A table lists pairs (1, 2), (2, 4), (3, 6), (4, 8), with the ratio y/x = 2 in each row. A coordinate grid plots these four points, which lie on a straight line through the origin (0,0), labeled "straight line through the origin = proportional." A second small table (1, 3), (2, 5), (3, 7) is labeled "not proportional: the ratio changes." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A proportional relationship diagram. A table lists pairs (1, 2), (2, 4), (3, 6), (4, 8), with the ratio y/x = 2 in each row. A coordinate grid plots these four points, which lie on a straight line through the origin (0,0), labeled \"straight line through the origin = proportional.\""
     kind: image
     source: original
 duration_minutes: 50

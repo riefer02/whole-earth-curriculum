@@ -60,7 +60,7 @@ context_variants:
     note: Tell a story and speak a poem aloud outside, noticing how setting and rhythm feel different in the open air; map them in the air or the dirt
 assets:
   - path: assets/images/L.06.004.07-reading-fiction-and-poetry.svg
-    alt: Two pages side by side. The left page is labeled "fiction — a story" and shows three labeled parts — "characters — who," "setting — where and when," and "plot — what happens." The right page is labeled "poetry" and shows short lines grouped in a stanza with an image ("the moon, a silver coin / dropped in the well of night") and a label "image — a picture in words." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "Two pages side by side. The left page is labeled \"fiction — a story\" and shows three labeled parts — \"characters — who,\" \"setting — where and when,\" and \"plot — what happens.\" The right page is labeled \"poetry\" and shows short lines grouped in a stanza with an image…"
     kind: image
     source: original
 duration_minutes: 50

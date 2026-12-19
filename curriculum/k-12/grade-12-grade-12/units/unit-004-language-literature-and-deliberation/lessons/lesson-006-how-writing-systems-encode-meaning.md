@@ -52,7 +52,7 @@ context_variants:
     note: Trace the four types in sand or soil with a stick, and mark how each shows sound (letters) or meaning (characters)
 assets:
   - path: assets/images/L.12.004.06-how-writing-systems-encode-meaning.svg
-    alt: "Four panels, each a writing-system type with a live example: alphabet (Greek mu-eta-tau-eta-rho-alpha), abjad (Arabic kitab), abugida (Devanagari ka, kaa, ki), and character (Chinese water, tree, person). Under each, a note says how it encodes sound and meaning. Labels and transliterations carry the meaning, so it prints in grayscale."
+    alt: "Four panels, each a writing-system type with a live example: alphabet (Greek mu-eta-tau-eta-rho-alpha), abjad (Arabic kitab), abugida (Devanagari ka, kaa, ki), and character (Chinese water, tree, person). Under each, a note says how it encodes sound and meaning."
     kind: image
     source: original
 duration_minutes: 55

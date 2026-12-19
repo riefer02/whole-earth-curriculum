@@ -57,7 +57,7 @@ context_variants:
     note: Draw a 10-by-10 grid outdoors and shade a percent with found objects; then find that percent of a real quantity
 assets:
   - path: assets/images/L.07.005.02-percentages.svg
-    alt: 'A percentage diagram. A 10-by-10 grid of 100 small squares has 25 squares shaded, labeled "25 out of 100 = 25% = 1/4 = 0.25." Below it, a worked example shows a $40 item with a 20% discount: a bar of 100 parts with 20 shaded, and the computation 20% of 40 = 0.20 × 40 = 8, so the sale price is 40 − 8 = $32. Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A percentage diagram. A 10-by-10 grid of 100 small squares has 25 squares shaded, labeled \"25 out of 100 = 25% = 1/4 = 0.25.\" Below it, a worked example shows a $40 item with a 20% discount: a bar of 100 parts with 20 shaded, and the computation 20% of 40 = 0.20 × 40 = 8, so the sale price is 40 − 8 = $32."
     kind: image
     source: original
 duration_minutes: 50

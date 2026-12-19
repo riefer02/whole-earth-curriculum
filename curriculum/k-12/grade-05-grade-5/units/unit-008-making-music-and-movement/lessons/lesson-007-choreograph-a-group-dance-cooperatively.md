@@ -57,7 +57,7 @@ context_variants:
     note: Choreograph in an open space using the ground's natural paths, a slope, or a tree's shadow as part of the movement idea
 assets:
   - path: assets/images/L.05.008.07-choreography-map.svg
-    alt: A movement map titled "A dance has a start, a middle, and an end." Three panels read left to right. The left panel, labeled "start shape (all together, low)," shows stick figures crouched close together. The middle panel, labeled "middle (travel — pathways and levels)," shows stick figures moving along curved arrows, some high and some low. The right panel, labeled "end shape (a final group shape)," shows stick figures standing close in a tall shared shape. Arrows connect the panels. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A movement map titled \"A dance has a start, a middle, and an end.\" Three panels read left to right. The left panel, labeled \"start shape (all together, low),\" shows stick figures crouched close together."
     kind: image
     source: original
 duration_minutes: 50

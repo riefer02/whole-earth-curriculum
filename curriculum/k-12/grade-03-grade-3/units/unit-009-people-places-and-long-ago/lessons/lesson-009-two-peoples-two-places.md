@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what is this place like? how did it shape the food?" rather than telling
 assets:
   - path: assets/images/L.03.009.09-two-peoples-two-places.svg
-    alt: "A comparison chart with two columns and four rows. The columns are 'Arctic people' and 'desert people,' and the rows are place, food, shelter, and clothing, each with a simple icon — snow and sun, fish and dates, a snow house and a tent, a parka and a robe. Labels and shapes, not color, carry the meaning so it prints in grayscale, and neither column is marked better."
+    alt: "A comparison chart with two columns and four rows. The columns are 'Arctic people' and 'desert people,' and the rows are place, food, shelter, and clothing, each with a simple icon — snow and sun, fish and dates, a snow house and a tent, a parka and a robe."
     kind: image
     source: original
 duration_minutes: 55

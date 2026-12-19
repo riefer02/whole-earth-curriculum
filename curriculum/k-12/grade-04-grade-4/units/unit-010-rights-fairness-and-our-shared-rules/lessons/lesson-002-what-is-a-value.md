@@ -54,7 +54,7 @@ context_variants:
     note: Learners who need more support match values cards to a "because I care about..." frame; learners ready for more name a value and give a time they acted on it
 assets:
   - path: assets/images/L.04.010.02-what-is-a-value.svg
-    alt: "A circle of six cards names things people care about: fairness, honesty, kindness, family, learning, and caring for nature, each with a small picture. A child with a hearing aid stands beside the circle and points to one card, with a speech bubble reading 'one of my values is kindness — I care about how others feel.' Labels and the pictures, not color, carry the meaning."
+    alt: "A circle of six cards names things people care about: fairness, honesty, kindness, family, learning, and caring for nature, each with a small picture. A child with a hearing aid stands beside the circle and points to one card, with a speech bubble reading 'one of my values is kindness — I care about how others feel.'"
     kind: image
     source: original
 duration_minutes: 45

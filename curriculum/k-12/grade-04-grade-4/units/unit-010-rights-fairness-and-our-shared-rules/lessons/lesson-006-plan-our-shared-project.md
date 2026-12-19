@@ -55,7 +55,7 @@ context_variants:
     note: Learners who need more support plan with a grown-up and a two-task list; learners ready for more balance the load so tasks are shared fairly, not just split
 assets:
   - path: assets/images/L.04.010.06-plan-our-shared-project.svg
-    alt: "A project-plan sheet for a small shared project. At the top, a title line reads 'project: our classroom kindness wall.' Below, a list of tasks runs down the left — 'draw the banner,' 'write kind words,' 'hang the cards,' 'check with the group' — and beside each, a small figure marks who chose that task. A checklist at the bottom reads 'did every person get a voice? is the load shared fairly? does each person want their task?' Labels, the task list, and the checklist, not color, carry the meaning."
+    alt: "A project-plan sheet for a small shared project. At the top, a title line reads 'project: our classroom kindness wall.' Below, a list of tasks runs down the left — 'draw the banner,' 'write kind words,' 'hang the cards,' 'check with the group' — and beside each, a small figure marks who chose that task."
     kind: image
     source: original
 duration_minutes: 45

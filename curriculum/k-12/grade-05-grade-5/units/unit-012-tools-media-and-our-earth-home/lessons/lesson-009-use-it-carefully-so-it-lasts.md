@@ -56,7 +56,7 @@ context_variants:
     note: Find one resource in use nearby (water, wood, soil, plants) and name a careless and a careful way to use it; no paper needed
 assets:
   - path: assets/images/L.05.012.09-use-carefully-so-it-lasts.svg
-    alt: "A two-panel comparison about using a resource carefully. The left panel, labeled 'careless use,' shows a tap running with water spilling away and the caption 'water wasted, less for later.' The right panel, labeled 'careful use,' shows a tap turned off, a bucket, and a fixed pipe, with the caption 'the same water serves today and tomorrow.' A closing band reads 'Use less than comes back, and it lasts.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-panel comparison about using a resource carefully. The left panel, labeled 'careless use,' shows a tap running with water spilling away and the caption 'water wasted, less for later.' The right panel, labeled 'careful use,' shows a tap turned off, a bucket, and a fixed pipe…"
     kind: image
     source: original
 duration_minutes: 50

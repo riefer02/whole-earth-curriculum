@@ -58,7 +58,7 @@ context_variants:
     note: Use a real patch of ground, find a producer and its eaters, then imagine (and discuss) what would change if the producer were gone
 assets:
   - path: assets/images/L.05.007.02-food-web-change.svg
-    alt: "Two side-by-side food-web panels. The left panel shows a healthy chain: grass at the bottom, then grasshopper above it, frog above that, and snake at the top, all joined by upward arrows. The right panel shows the same chain with the frog crossed out and labeled 'frog removed.' A big up-arrow next to the grasshopper is labeled 'more grasshoppers' and a big down-arrow next to the snake is labeled 'fewer snakes.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "Two side-by-side food-web panels. The left panel shows a healthy chain: grass at the bottom, then grasshopper above it, frog above that, and snake at the top, all joined by upward arrows. The right panel shows the same chain with the frog crossed out and labeled 'frog removed.'"
     kind: image
     source: original
 duration_minutes: 55

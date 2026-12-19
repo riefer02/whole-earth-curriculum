@@ -51,7 +51,7 @@ context_variants:
     note: Learners ready to extend write *when* they would use each tool (before a test, after a fall-out with a friend)
 assets:
   - path: assets/images/L.02.012.04-my-two-calm-tools.svg
-    alt: "Two calm tools drawn as two cards. The first shows 'balloon breath': a child breathing in as a balloon grows big, then breathing out as it grows small. The second shows 'count to five': a hand with five fingers, each labeled 1 through 5, with a small pause hand. A banner above both reads 'pause first.' The closing line teaches that a strong feeling is okay and I can choose a calm tool on my own."
+    alt: "Two calm tools drawn as two cards. The first shows 'balloon breath': a child breathing in as a balloon grows big, then breathing out as it grows small. The second shows 'count to five': a hand with five fingers, each labeled 1 through 5, with a small pause hand. A banner above both reads 'pause first.'"
     kind: image
     source: original
 duration_minutes: 45

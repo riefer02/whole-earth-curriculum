@@ -53,7 +53,7 @@ context_variants:
     note: Older learners read the tender moments gently and help younger learners find the words without pressing them to share
 assets:
   - path: assets/images/L.02.001.03-sad-or-disappointed.svg
-    alt: 'A comparison card with two faces side by side. Left, "sad": a downturned mouth and a tear, labeled "I lost something I love." Right, "disappointed": a downturned mouth and a drooping balloon, labeled "I hoped for it, and it did not happen." Between them a large question mark and the clue question "Did I lose something, or did something I hoped for not happen?"'
+    alt: "A comparison card with two faces side by side. Left, \"sad\": a downturned mouth and a tear, labeled \"I lost something I love.\" Right, \"disappointed\": a downturned mouth and a drooping balloon, labeled \"I hoped for it, and it did not happen.\""
     kind: image
     source: original
 duration_minutes: 45

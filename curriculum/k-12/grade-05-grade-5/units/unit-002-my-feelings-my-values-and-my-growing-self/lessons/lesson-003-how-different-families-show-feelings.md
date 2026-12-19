@@ -55,7 +55,7 @@ context_variants:
     note: Form a circle and pass a spoken 'family way' around — each learner names or acts one way their family shows a feeling; no paper needed
 assets:
   - path: assets/images/L.05.002.03-families-express-feelings.svg
-    alt: Three panels, each showing a different family expressing the same feeling of joy in its own way. Panel one shows a family in a loud group hug. Panel two shows a family with quiet smiles and a gentle nod. Panel three shows a family singing and dancing. A caption reads "Same feeling, many ways to show it — none better than another."
+    alt: "Three panels, each showing a different family expressing the same feeling of joy in its own way. Panel one shows a family in a loud group hug. Panel two shows a family with quiet smiles and a gentle nod. Panel three shows a family singing and dancing."
     kind: image
     source: original
 duration_minutes: 45

@@ -59,7 +59,7 @@ context_variants:
     note: Practice ask–listen–respect in pairs and run the recall as a spoken round, with the review page drawn or written on any available surface
 assets:
   - path: assets/images/L.05.009.08-respecting-boundaries.svg
-    alt: A three-step diagram titled "respect others' boundaries." Step 1, "ask first," shows one child speaking to another with a question mark. Step 2, "listen to words and body cues," shows an ear and an eye. Step 3, "respect the answer," shows the second child saying "no, thank you" and the first replying "okay!" with a smile. A bottom caption reads "A 'no' is a full answer." Labels and pictures, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A three-step diagram titled \"respect others' boundaries.\" Step 1, \"ask first,\" shows one child speaking to another with a question mark. Step 2, \"listen to words and body cues,\" shows an ear and an eye. Step 3, \"respect the answer,\" shows the second child saying \"no, thank you\" and the first replying \"okay!\""
     kind: image
     source: original
 duration_minutes: 50

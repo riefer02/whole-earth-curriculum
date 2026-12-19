@@ -56,7 +56,7 @@ context_variants:
     note: Choose a real task outside — explaining a game, inviting someone to help — and speak or write it to fit the audience right there
 assets:
   - path: assets/images/L.05.005.09-write-for-purpose-and-audience.svg
-    alt: A two-row chart. The top shows one idea — "a community clean-up day" — and two arrows leading down. The left arrow leads to a poster labeled "poster to the whole village" with bold short words and a picture. The right arrow leads to a note labeled "note to a younger cousin" with simpler words and a friendly greeting. Below, labels read "purpose" and "audience" and "same idea, different style." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A two-row chart. The top shows one idea — \"a community clean-up day\" — and two arrows leading down. The left arrow leads to a poster labeled \"poster to the whole village\" with bold short words and a picture. The right arrow leads to a note labeled \"note to a younger cousin\" with simpler words and a friendly greeting."
     kind: image
     source: original
 duration_minutes: 50

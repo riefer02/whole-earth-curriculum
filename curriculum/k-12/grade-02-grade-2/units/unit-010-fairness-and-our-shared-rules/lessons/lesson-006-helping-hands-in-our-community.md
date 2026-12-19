@@ -49,7 +49,7 @@ context_variants:
     note: Older learners explain the help and read the steps; younger learners act out joining in
 assets:
   - path: assets/images/L.02.010.06-helping-hands-in-our-community.svg
-    alt: "Four panels show ways people in a community help one another: a food drive with a child putting a can into a box, a cleanup with a child picking up litter with gloved hands, a child reading to a younger child, and a child watering a shared garden. A caption says 'you can join in,' and each panel is labeled. Labels and the actions, not color, carry the meaning."
+    alt: "Four panels show ways people in a community help one another: a food drive with a child putting a can into a box, a cleanup with a child picking up litter with gloved hands, a child reading to a younger child, and a child watering a shared garden. A caption says 'you can join in,' and each panel is labeled."
     kind: image
     source: original
 duration_minutes: 45

@@ -57,7 +57,7 @@ context_variants:
     note: Learners who need more support order the three steps with pictures; learners ready for more explain *why* accountability plus repair heals better than penalty alone
 assets:
   - path: assets/images/L.04.010.09-restorative-practice-repair-not-only-punish.svg
-    alt: "A circle shows the three steps of restorative practice around a small harm — a child's knocked-over block tower. The three steps, in a ring, are labeled: 'listen — hear the person who was hurt,' 'take responsibility — own what happened,' and 'repair the harm — fix it and make it right.' In the center, the same child who knocked the tower is shown helping rebuild it, while the other child's face turns from sad to glad. A note reads 'accountability plus repair — not punishment alone.' Labels, the three steps, and the rebuilt tower, not color, carry the meaning."
+    alt: "A circle shows the three steps of restorative practice around a small harm — a child's knocked-over block tower. The three steps, in a ring, are labeled: 'listen — hear the person who was hurt,' 'take responsibility — own what happened,' and 'repair the harm — fix it and make it right.'"
     kind: image
     source: original
 duration_minutes: 45

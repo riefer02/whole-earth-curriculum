@@ -60,7 +60,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what does this place give people, and why settle here?" rather than telling
 assets:
   - path: assets/images/L.04.009.07-land-water-and-settlement.svg
-    alt: "A schematic map shows four landforms and a body of water: mountains at one edge, a desert, a river flowing through a valley, and a coast along an ocean. Dots mark where people settled, each with a reason label — by the river for fresh water and farm soil, by the coast for fish and trade, on the mountain slopes for terraces, and at a desert oasis for water. Labels and shapes, not color, carry the meaning, so it prints in grayscale."
+    alt: "A schematic map shows four landforms and a body of water: mountains at one edge, a desert, a river flowing through a valley, and a coast along an ocean. Dots mark where people settled, each with a reason label — by the river for fresh water and farm soil, by the coast for fish and trade…"
     kind: image
     source: original
 duration_minutes: 50

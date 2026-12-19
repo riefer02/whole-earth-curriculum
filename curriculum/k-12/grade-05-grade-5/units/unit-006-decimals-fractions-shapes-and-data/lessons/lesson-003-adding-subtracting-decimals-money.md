@@ -56,7 +56,7 @@ context_variants:
     note: Set up a pretend market outdoors with found items and hand-written prices; buyers total purchases and sellers make change
 assets:
   - path: assets/images/L.05.006.03-adding-subtracting-decimals.svg
-    alt: 'A market-themed decimal addition diagram. Two price tags read 2.50 and 1.75. A bar model shows 2.50 plus 1.75 combining into a total bar of 4.25. Below, a change problem shows 5.00 minus 3.40 equals 1.60, with the decimal points lined up in a vertical equation. Labels, digits, and bar lengths, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A market-themed decimal addition diagram. Two price tags read 2.50 and 1.75. A bar model shows 2.50 plus 1.75 combining into a total bar of 4.25. Below, a change problem shows 5.00 minus 3.40 equals 1.60, with the decimal points lined up in a vertical equation."
     kind: image
     source: original
 duration_minutes: 50

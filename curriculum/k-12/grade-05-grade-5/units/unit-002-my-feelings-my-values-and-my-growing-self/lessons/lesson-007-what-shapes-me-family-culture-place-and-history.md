@@ -56,7 +56,7 @@ context_variants:
     note: Draw the four-petal shape in the ground and step into each petal to name one thing that shapes you; no paper needed
 assets:
   - path: assets/images/L.05.002.07-family-culture-place-history.svg
-    alt: A flower diagram with a center circle labeled "me" and four petals labeled "family," "culture," "place," and "history." Each petal has a small icon — two figures holding hands, a bowl of shared food and music notes, a house with a mountain and a river, and an open book with an arrow pointing forward. The diagram prints clearly in grayscale.
+    alt: "A flower diagram with a center circle labeled \"me\" and four petals labeled \"family,\" \"culture,\" \"place,\" and \"history.\" Each petal has a small icon — two figures holding hands, a bowl of shared food and music notes, a house with a mountain and a river, and an open book with an arrow pointing forward. , ."
     kind: image
     source: original
 duration_minutes: 45

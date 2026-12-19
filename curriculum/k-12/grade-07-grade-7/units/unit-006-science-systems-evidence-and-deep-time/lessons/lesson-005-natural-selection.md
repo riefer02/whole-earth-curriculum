@@ -55,7 +55,7 @@ context_variants:
     note: Run the seed hunt outdoors on real ground; discuss which colors are "hidden" and which "stand out" to a searching eye
 assets:
   - path: assets/images/L.07.006.05-natural-selection.svg
-    alt: 'A four-step cycle titled "Natural Selection, Step by Step." Step 1 "Variation exists" shows beetles in many shades. Step 2 "Environment selects" shows light beetles standing out on dark bark (a bird eats them) while dark beetles blend in. Step 3 "Survivors reproduce" shows dark beetles leaving offspring. Step 4 "Population shifts" shows a row of mostly dark beetles. A dashed arrow loops back labeled "over many generations."'
+    alt: "A four-step cycle titled \"Natural Selection, Step by Step.\" Step 1 \"Variation exists\" shows beetles in many shades. Step 2 \"Environment selects\" shows light beetles standing out on dark bark (a bird eats them) while dark beetles blend in. Step 3 \"Survivors reproduce\" shows dark beetles leaving offspring."
     kind: image
     source: original
 duration_minutes: 50

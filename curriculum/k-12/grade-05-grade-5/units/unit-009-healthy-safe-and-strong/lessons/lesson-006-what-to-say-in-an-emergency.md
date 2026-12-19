@@ -56,7 +56,7 @@ context_variants:
     note: Practice the call in pairs with a hand-phone, and name a real nearby landmark to describe a location; fill the card on any scrap of paper
 assets:
   - path: assets/images/L.05.009.06-what-to-say.svg
-    alt: A diagram titled "when you call for help, tell three things." Three labeled boxes sit beside a calm child holding a phone. Box 1, "your name," shows a name tag. Box 2, "your location," shows a map pin and a house. Box 3, "what happened," shows a simple first-aid cross and a fire symbol. A bottom line reads "Then stay on the line and answer the helper's questions." Labels and pictures, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A diagram titled \"when you call for help, tell three things.\" Three labeled boxes sit beside a calm child holding a phone. Box 1, \"your name,\" shows a name tag. Box 2, \"your location,\" shows a map pin and a house. Box 3, \"what happened,\" shows a simple first-aid cross and a fire symbol."
     kind: image
     source: original
 duration_minutes: 45

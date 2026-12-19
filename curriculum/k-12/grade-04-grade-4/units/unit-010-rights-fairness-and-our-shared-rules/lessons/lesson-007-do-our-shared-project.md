@@ -56,7 +56,7 @@ context_variants:
     note: Learners who need more support do their task beside a partner; learners ready for more act as checkers who ask "is anyone stuck? can I help?"
 assets:
   - path: assets/images/L.04.010.07-do-our-shared-project.svg
-    alt: "A group carries out a shared project together. Four figures work on a kindness wall: one draws a banner, one writes kind words, one hangs cards, and one checks in with another figure, asking 'are you stuck? can I help?' The finished wall shows cards with hearts and words. A banner above reads 'we did it — together.' Labels, the four tasks, and the check-in, not color, carry the meaning."
+    alt: "A group carries out a shared project together. Four figures work on a kindness wall: one draws a banner, one writes kind words, one hangs cards, and one checks in with another figure, asking 'are you stuck? can I help?' The finished wall shows cards with hearts and words. A banner above reads 'we did it — together.'"
     kind: image
     source: original
 duration_minutes: 45

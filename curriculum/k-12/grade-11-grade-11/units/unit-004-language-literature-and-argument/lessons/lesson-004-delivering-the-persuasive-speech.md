@@ -52,7 +52,7 @@ context_variants:
     note: Deliver to a gathered circle, with the wind and distance as real constraints on volume and pacing — practice projecting
 assets:
   - path: assets/images/L.11.004.04-fair-delivery.svg
-    alt: Two figures facing each other — one speaking from an open palm, the other listening — between them a scale balanced with "my argument" on one side and "the counterargument, stated fairly" on the other. Below, a checklist of delivery marks (claim clear, evidence real, counterargument at full strength, response honest, voice paced)
+    alt: "Two figures facing each other — one speaking from an open palm, the other listening — between them a scale balanced with \"my argument\" on one side and \"the counterargument, stated fairly\" on the other."
     kind: image
     source: original
 duration_minutes: 55

@@ -56,7 +56,7 @@ context_variants:
     note: Find one thing people use (a well, a path, a boat, a phone point) and ask who can and cannot reach it; no paper needed
 assets:
   - path: assets/images/L.06.011.02-technology-access-fairness.svg
-    alt: "A two-panel diagram about access and fairness. The left panel, labeled 'Only steps,' shows a staircase with a person in a wheelchair stopped at the bottom, captioned 'Only steps: some people cannot get in.' The right panel, labeled 'Steps and a ramp,' shows the same entrance with a ramp added, where a wheelchair user goes up the ramp and another person walks the steps, captioned 'With a ramp, more people get in.' A bottom band reads 'Cost, ability, and availability are doors too. Fair access asks: who is left out, and how do we open the door?' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-panel diagram about access and fairness. The left panel, labeled 'Only steps,' shows a staircase with a person in a wheelchair stopped at the bottom, captioned 'Only steps: some people cannot get in.'"
     kind: image
     source: original
 duration_minutes: 50

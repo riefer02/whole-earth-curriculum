@@ -55,7 +55,7 @@ context_variants:
     note: Discuss aloud in a circle; the signs can be spoken and remembered, with no materials needed
 assets:
   - path: assets/images/L.09.010.07-signs-of-struggle.svg
-    alt: A simple chart of common signs that a person may be struggling — low mood that does not lift, losing interest, big changes in sleep or eating, withdrawing from people, irritability, trouble concentrating, and feeling hopeless — with the key test written underneath, noting it is time to seek help when signs last two weeks or more and get in the way of daily life
+    alt: "A simple chart of common signs that a person may be struggling — low mood that does not lift, losing interest, big changes in sleep or eating, withdrawing from people, irritability, trouble concentrating, and feeling hopeless — with the key test written underneath…"
     kind: image
     source: original
 duration_minutes: 50

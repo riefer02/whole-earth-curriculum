@@ -56,7 +56,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what does this pattern or story say? what do the people care about?" rather than telling
 assets:
   - path: assets/images/L.03.009.04-stories-that-show-what-we-value.svg
-    alt: "Three panels show three cultural treasures. The first shows a woven kente cloth with a repeated pattern, labeled 'patterns carry meaning: wisdom, unity, honor.' The second shows a painted dot pattern, labeled 'dots tell a Dreaming story: caring for Country and family.' The third shows musical notes rising from a drum, labeled 'song and rhythm: passing on joy and memory.' Labels and shapes, not color, carry the meaning so it prints in grayscale."
+    alt: "Three panels show three cultural treasures. The first shows a woven kente cloth with a repeated pattern, labeled 'patterns carry meaning: wisdom, unity, honor.' The second shows a painted dot pattern, labeled 'dots tell a Dreaming story: caring for Country and family.'"
     kind: image
     source: original
 duration_minutes: 50

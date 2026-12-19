@@ -56,7 +56,7 @@ context_variants:
     note: Slide a stone on gravel and on smooth stone outdoors; push a heavy and light object and name the balanced and unbalanced cases
 assets:
   - path: assets/images/L.07.006.08-forces-everyday-motion.svg
-    alt: 'A two-panel diagram titled "Balanced and Unbalanced Forces." Left: a box at rest with equal opposite arrows (push and friction), labeled "equal and opposite — no change in motion." Right: the same box with a longer push arrow and shorter friction arrow, labeled "one bigger — the box speeds up." A note lists gravity and friction, and a rule states "motion changes only when forces are unbalanced."'
+    alt: "A two-panel diagram titled \"Balanced and Unbalanced Forces.\" Left: a box at rest with equal opposite arrows (push and friction), labeled \"equal and opposite — no change in motion.\" Right: the same box with a longer push arrow and shorter friction arrow, labeled \"one bigger — the box speeds up.\""
     kind: image
     source: original
 duration_minutes: 50

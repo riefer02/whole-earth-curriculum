@@ -53,7 +53,7 @@ context_variants:
     note: Say the steps aloud and mime them; name one adult nearby you would get in an emergency — no paper needed
 assets:
   - path: assets/images/L.07.008.05-first-aid-bleeding-burns.svg
-    alt: "Two first-aid panels. Bleeding: 1 cover with a clean cloth, 2 press firmly and keep pressing, 3 get adult or medical help if heavy or won't stop. Burns: 1 cool under cool running water not ice, 2 remove tight items, 3 get adult or medical help if large, deep, or on face, hands, or feet. The get-help steps are emphasized in green boxes."
+    alt: "Two first-aid panels. Bleeding: 1 cover with a clean cloth, 2 press firmly and keep pressing, 3 get adult or medical help if heavy or won't stop. Burns: 1 cool under cool running water not ice, 2 remove tight items, 3 get adult or medical help if large, deep, or on face, hands, or feet."
     kind: image
     source: original
 duration_minutes: 50

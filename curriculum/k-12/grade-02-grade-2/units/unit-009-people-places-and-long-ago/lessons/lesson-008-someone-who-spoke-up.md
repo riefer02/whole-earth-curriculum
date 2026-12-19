@@ -54,7 +54,7 @@ context_variants:
     note: Learners who grasp the story quickly coach peers by asking "what did she do first? what did it help?" rather than telling
 assets:
   - path: assets/images/L.02.009.08-someone-who-spoke-up.svg
-    alt: "Three small panels tell a gentle, hopeful story. First, a hillside with a few stumps and cut-down trees. Second, a person kneels and plants a small seedling while two others help, under a warm sun. Third, the same hillside is covered in tall green trees with birds. The labels and shapes, not color, carry the meaning so it prints in grayscale, and the story ends in growth and hope, not blame."
+    alt: "Three small panels tell a gentle, hopeful story. First, a hillside with a few stumps and cut-down trees. Second, a person kneels and plants a small seedling while two others help, under a warm sun. Third, the same hillside is covered in tall green trees with birds."
     kind: image
     source: original
 duration_minutes: 45

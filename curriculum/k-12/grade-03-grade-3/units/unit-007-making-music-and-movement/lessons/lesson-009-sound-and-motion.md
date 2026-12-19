@@ -55,12 +55,7 @@ context_variants:
     note: Tap a rhythm on a hollow log while moving high and low like the world outside — tall as a tree, low as a stone
 assets:
   - path: assets/images/L.03.007.09-sound-and-motion.svg
-    alt: >-
-      A pairing diagram shows sound symbols on the top row aligned with movement
-      figures on the bottom row. A long rectangle sound matches a figure reaching high
-      and slow; a small dot sound matches a figure low and quick. A bracket joins each
-      sound to its movement, with the words "sound matches motion." Labels and symbols
-      carry all meaning, so the picture prints clearly in grayscale.
+    alt: "A pairing diagram shows sound symbols on the top row aligned with movement figures on the bottom row. A long rectangle sound matches a figure reaching high and slow; a small dot sound matches a figure low and quick. A bracket joins each sound to its movement, with the words \"sound matches motion.\""
     kind: image
     source: original
 duration_minutes: 50

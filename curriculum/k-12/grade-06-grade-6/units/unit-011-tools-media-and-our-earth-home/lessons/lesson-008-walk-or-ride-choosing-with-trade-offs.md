@@ -57,7 +57,7 @@ context_variants:
     note: Actually walk a short way and consider riding a long way, then say which fits which situation and why; no paper needed
 assets:
   - path: assets/images/L.06.011.08-walk-or-ride-trade-offs.svg
-    alt: "A two-column diagram comparing walking and riding. The left column, labeled 'WALK,' lists 'healthy exercise, no cost, no fuel' and 'but slow and tiring over distance or bad weather.' The right column, labeled 'RIDE,' lists 'fast, dry, carries heavy things' and 'but costs money and burns fuel, adding smoke and traffic.' A bottom band reads 'The best choice depends on the situation: distance, weather, safety, and what you need to carry. Both choices can be right on different days. There is no single right answer.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-column diagram comparing walking and riding. The left column, labeled 'WALK,' lists 'healthy exercise, no cost, no fuel' and 'but slow and tiring over distance or bad weather.' The right column, labeled 'RIDE,' lists 'fast, dry, carries heavy things' and 'but costs money and burns fuel, adding smoke and traffic.'"
     kind: image
     source: original
 duration_minutes: 55

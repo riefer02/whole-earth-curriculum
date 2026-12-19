@@ -59,7 +59,7 @@ context_variants:
     note: Draw two parallel lines on the ground and have learners stand at their event's place, then walk across to find a partner from the other river at the same time
 assets:
   - path: assets/images/L.05.010.01-two-rivers-timeline.svg
-    alt: "A two-row comparing timeline. The top row, labeled 'Egypt — Nile River (Africa),' shows four labeled points from about 3100 BCE to 30 BCE: unification, the Great Pyramid at Giza, the New Kingdom, and rule under the Roman Empire. The bottom row, labeled 'Indus Valley — Indus River (South Asia),' shows two labeled points around 2600 BCE and 1900 BCE: great cities like Harappa and Mohenjo-daro, and the cities' decline. A shared time scale runs across the bottom, and a shaded band marks where the two rows overlap in time. Labels and position, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-row comparing timeline. The top row, labeled 'Egypt — Nile River (Africa),' shows four labeled points from about 3100 BCE to 30 BCE: unification, the Great Pyramid at Giza, the New Kingdom, and rule under the Roman Empire."
     kind: image
     source: original
 duration_minutes: 50

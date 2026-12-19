@@ -56,7 +56,7 @@ context_variants:
     note: In pairs, physically stand "above and apart" for sympathy, then "side by side" for empathy, saying a line each way; no paper needed
 assets:
   - path: assets/images/L.06.003.05-empathy-vs-sympathy.svg
-    alt: Two panels. The left panel, labeled "sympathy (for)," shows one figure standing above and apart from a smaller seated figure, patting its head, with a speech bubble "oh, you poor thing." The right panel, labeled "empathy (with)," shows two figures of different skin tones sitting side by side, shoulders level, with a speech bubble "that must be so hard — I'm right here." Labels and body positions, not color alone, carry the meaning.
+    alt: "Two panels. The left panel, labeled \"sympathy (for),\" shows one figure standing above and apart from a smaller seated figure, patting its head, with a speech bubble \"oh, you poor thing.\" The right panel, labeled \"empathy (with),\" shows two figures of different skin tones sitting side by side, shoulders level…"
     kind: image
     source: original
 duration_minutes: 45

@@ -54,7 +54,7 @@ context_variants:
     note: Learners who grasp the idea quickly coach peers by asking "does everyone get the same chance? is there a good reason?" rather than telling
 assets:
   - path: assets/images/L.02.009.07-fair-and-unfair-rules.svg
-    alt: "Two panels compare a fair rule and an unfair rule. The left panel shows four children in a circle passing a ball, labeled 'everyone gets a turn — fair.' The right panel shows three children playing while one child stands apart, labeled 'some are left out for no reason — unfair.' A small 'why' question mark sits between them. The labels and shapes, not color, carry the meaning so it prints in grayscale."
+    alt: "Two panels compare a fair rule and an unfair rule. The left panel shows four children in a circle passing a ball, labeled 'everyone gets a turn — fair.' The right panel shows three children playing while one child stands apart, labeled 'some are left out for no reason — unfair.'"
     kind: image
     source: original
 duration_minutes: 45

@@ -51,7 +51,7 @@ context_variants:
     note: Two marked areas — stewardship, industrial use; learners place each practice card where it belongs, then stand where they'd want a future practice to lean and explain
 assets:
   - path: assets/images/L.11.011.14-two-ways-of-caring-for-land.svg
-    alt: "Two labeled panels. Left: 'place-based stewardship' — a circle of give and take, care and reciprocity, knowledge of one place, thinking in generations. Right: 'industrial resource use' — a one-way line from extract to make to use to waste. Both are described, not ranked. Labels carry the meaning, so it prints in grayscale."
+    alt: "Two labeled panels. Left: 'place-based stewardship' — a circle of give and take, care and reciprocity, knowledge of one place, thinking in generations. Right: 'industrial resource use' — a one-way line from extract to make to use to waste. Both are described, not ranked."
     kind: image
     source: original
 duration_minutes: 55

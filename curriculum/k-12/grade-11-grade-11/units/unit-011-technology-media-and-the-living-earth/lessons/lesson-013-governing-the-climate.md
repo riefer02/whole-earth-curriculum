@@ -51,7 +51,7 @@ context_variants:
     note: "Stand in a wide space — one side is 'emit most,' the other 'feel it worst'; learners physically move to where they'd place responsibility and explain"
 assets:
   - path: assets/images/L.11.011.13-governing-the-climate.svg
-    alt: "Two panels. Left: many small country boxes linked to one agreement box, labeled 'coordination: everyone's actions affect everyone.' Right: two columns labeled 'emitted most over history' and 'feel the worst impacts,' showing they are often different places, labeled 'justice: who pays, who is protected.' Labels carry the meaning, so it prints in grayscale."
+    alt: "Two panels. Left: many small country boxes linked to one agreement box, labeled 'coordination: everyone's actions affect everyone.' Right: two columns labeled 'emitted most over history' and 'feel the worst impacts,' showing they are often different places, labeled 'justice: who pays, who is protected.'"
     kind: image
     source: original
 duration_minutes: 55

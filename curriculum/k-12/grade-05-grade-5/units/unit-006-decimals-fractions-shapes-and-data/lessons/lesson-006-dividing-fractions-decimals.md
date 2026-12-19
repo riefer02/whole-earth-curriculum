@@ -56,7 +56,7 @@ context_variants:
     note: Tear a leaf or paper strip into equal shares, or divide a real portion of food among a group, and name each share
 assets:
   - path: assets/images/L.05.006.06-dividing-fractions-decimals.svg
-    alt: 'Fraction and decimal division models. Top: a bar of length 2 divided into eight equal quarter pieces, labeled 2 divided by 1/4 equals 8, meaning how many 1/4 pieces fit in 2. Middle: a bar showing 3/4 shaded, then split in half, each person getting 3/8, labeled 3/4 divided by 2 equals 3/8. Bottom: a decimal problem 4.50 divided by 3 equals 1.50, shown as three equal coin groups of 1.50. Labels, shading, and counts, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "Fraction and decimal division models. Top: a bar of length 2 divided into eight equal quarter pieces, labeled 2 divided by 1/4 equals 8, meaning how many 1/4 pieces fit in 2. Middle: a bar showing 3/4 shaded, then split in half, each person getting 3/8, labeled 3/4 divided by 2 equals 3/8."
     kind: image
     source: original
 duration_minutes: 50

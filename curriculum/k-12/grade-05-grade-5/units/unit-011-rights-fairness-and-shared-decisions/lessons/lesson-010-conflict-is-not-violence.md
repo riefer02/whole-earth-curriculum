@@ -59,7 +59,7 @@ context_variants:
     note: Use the standing spectrum outdoors; name examples and step to where each belongs, then say what the path leads to
 assets:
   - path: assets/images/L.05.011.10-conflict-not-violence.svg
-    alt: 'A fork diagram titled "conflict is not violence." At the top, a box reads "a disagreement." It splits into two paths. The left path, labeled "handled with respect — listen and find a fair solution," leads to a box reading "healthy: both are heard, the bond can grow." The right path, labeled "handled with force — hurt or threaten to win," leads to a box reading "violence: someone is harmed, trust breaks." Labels, arrows, and shapes carry the meaning, not color alone.'
+    alt: "A fork diagram titled \"conflict is not violence.\" At the top, a box reads \"a disagreement.\" It splits into two paths. The left path, labeled \"handled with respect — listen and find a fair solution,\" leads to a box reading \"healthy: both are heard, the bond can grow.\""
     kind: image
     source: original
 duration_minutes: 45

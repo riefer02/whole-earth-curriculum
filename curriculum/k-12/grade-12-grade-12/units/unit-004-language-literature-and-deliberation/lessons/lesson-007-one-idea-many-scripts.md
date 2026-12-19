@@ -52,7 +52,7 @@ context_variants:
     note: Stand at two "ports" and two "caravan" spots, and pass a word (written on a card) along the sea route and the land route, watching it change
 assets:
   - path: assets/images/L.12.004.07-one-idea-many-scripts.svg
-    alt: "Two panels. Top: the word for mother in several scripts — English mother, Hindi maataa, Arabic umm, Chinese muqin, Swahili mama, Māori whaea — each in its own script. Bottom: the word for tea, showing the overland route giving chai (Devanagari chaay, Chinese cha) and the sea route giving tea (tea, thé). Arrows trace the two routes. Labels carry the meaning, so it prints in grayscale."
+    alt: "Two panels. Top: the word for mother in several scripts — English mother, Hindi maataa, Arabic umm, Chinese muqin, Swahili mama, Māori whaea — each in its own script. Bottom: the word for tea, showing the overland route giving chai (Devanagari chaay, Chinese cha) and the sea route giving tea (tea, thé)."
     kind: image
     source: original
 duration_minutes: 55

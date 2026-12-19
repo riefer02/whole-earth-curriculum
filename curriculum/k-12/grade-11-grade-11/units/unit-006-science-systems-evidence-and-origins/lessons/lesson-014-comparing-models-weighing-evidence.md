@@ -52,7 +52,7 @@ context_variants:
     note: Look at the sky and compare two accounts of its beginning — one scientific, one cultural — asking what each is *for*
 assets:
   - path: assets/images/L.11.006.14-comparing-models.svg
-    alt: A table with two scientific models side by side. The Big Bang column lists expansion, redshift, and cosmic microwave background as evidence. The steady-state column lists a universe with no beginning, and a note that the microwave background did not fit it. A third column shows a cultural origin account, labeled a story of meaning, not a scientific model — held respectfully beside the others.
+    alt: "A table with two scientific models side by side. The Big Bang column lists expansion, redshift, and cosmic microwave background as evidence. The steady-state column lists a universe with no beginning, and a note that the microwave background did not fit it."
     kind: image
     source: original
 duration_minutes: 55

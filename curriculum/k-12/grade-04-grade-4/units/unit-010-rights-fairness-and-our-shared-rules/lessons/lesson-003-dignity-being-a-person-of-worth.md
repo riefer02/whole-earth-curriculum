@@ -55,7 +55,7 @@ context_variants:
     note: Learners who need more support sort picture cards into "honored" and "denied"; learners ready for more explain *why* being ignored denies worth, using "because every person matters"
 assets:
   - path: assets/images/L.04.010.03-dignity-being-a-person-of-worth.svg
-    alt: "Two panels show the same scene treated two ways. In the left panel, labeled 'dignity honored,' a new child is greeted by name, given a seat, and listened to — the group's faces and open bodies turn toward them. In the right panel, labeled 'dignity denied,' the same child stands to the side, ignored and talked over, while the group turns away. A banner reads 'dignity: being treated as a person of worth.' Labels, the turned-toward vs. turned-away bodies, and the seated vs. standing figure, not color, carry the meaning."
+    alt: "Two panels show the same scene treated two ways. In the left panel, labeled 'dignity honored,' a new child is greeted by name, given a seat, and listened to — the group's faces and open bodies turn toward them."
     kind: image
     source: original
 duration_minutes: 45

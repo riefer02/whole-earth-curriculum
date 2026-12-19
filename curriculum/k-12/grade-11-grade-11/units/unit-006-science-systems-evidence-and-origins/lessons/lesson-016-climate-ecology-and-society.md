@@ -52,7 +52,7 @@ context_variants:
     note: Observe one local sign of the human–climate–ecology coupling, and design one small, real care action
 assets:
   - path: assets/images/L.11.006.16-climate-ecology-society.svg
-    alt: "A triangle diagram with three corners labeled climate, ecology, and society, each connected to the others by two-way arrows. Below, a row shows three responses: reduce emissions (mitigation), adapt (adaptation), and repair ecosystems (restoration), with a note that the people who did least to cause change often feel it most."
+    alt: "A triangle diagram with three corners labeled climate, ecology, and society, each connected to the others by two-way arrows. Below, a row shows three responses: reduce emissions (mitigation), adapt (adaptation), and repair ecosystems (restoration)…"
     kind: image
     source: original
 duration_minutes: 55

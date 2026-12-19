@@ -55,12 +55,7 @@ context_variants:
     note: Find a real trace outdoors — a path through grass, a spilled seed, a wet patch — and sort statements into saw and reasoned with chalk marks
 assets:
   - path: assets/images/L.05.001.04-observed-or-inferred.svg
-    alt: >-
-      A courtyard scene with an overturned water pot, a spreading wet patch, a line of
-      footprints crossing it, and an open gate. Two labels are joined to the scene by
-      leader lines: "I saw: water on the ground" points to the wet patch, and "I
-      reasoned: the pot tipped over" points to the pot. A caption reads "same scene,
-      two kinds of statement."
+    alt: "A courtyard scene with an overturned water pot, a spreading wet patch, a line of footprints crossing it, and an open gate. Two labels are joined to the scene by leader lines: \"I saw: water on the ground\" points to the wet patch, and \"I reasoned: the pot tipped over\" points to the pot."
     kind: image
     source: original
 duration_minutes: 50

@@ -59,7 +59,7 @@ context_variants:
     note: Learners who grasp ordering quickly coach others by asking "what is your clue? how do you know this came first?" rather than telling
 assets:
   - path: assets/images/L.03.009.01-timeline-of-local-landmarks.svg
-    alt: "A timeline arrow points from a 'long ago' end on the left to a 'now' end on the right. Three landmarks sit in order along the line — a young tree, a bridge, and a school — and above each is a clue card showing how we know the order: an old photo, an elder's memory, and a dated plaque. Labels and shapes, not color, carry the meaning, and the picture shows that a timeline orders landmarks with evidence for every step."
+    alt: "A timeline arrow points from a 'long ago' end on the left to a 'now' end on the right. Three landmarks sit in order along the line — a young tree, a bridge, and a school — and above each is a clue card showing how we know the order: an old photo, an elder's memory, and a dated plaque."
     kind: image
     source: original
 duration_minutes: 50

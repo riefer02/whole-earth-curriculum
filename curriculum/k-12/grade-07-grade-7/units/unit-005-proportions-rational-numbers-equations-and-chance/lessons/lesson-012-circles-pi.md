@@ -55,7 +55,7 @@ context_variants:
     note: Measure a tree's girth with string and estimate its diameter using C ÷ π
 assets:
   - path: assets/images/L.07.005.12-circles-pi.svg
-    alt: 'A diagram of circumference and π. A circle is labeled with its diameter d across the middle and its circumference C around the edge. A string drawn as the diameter is shown wrapped around the circle about three and a bit times, labeled "C ≈ 3.14 × d." The formulas C = πd and C = 2πr are shown. A table lists π approximations across cultures: Egypt 256/81 ≈ 3.16, Archimedes 22/7 ≈ 3.14, China (Zu Chongzhi) 355/113 ≈ 3.14159. Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A diagram of circumference and π. A circle is labeled with its diameter d across the middle and its circumference C around the edge. A string drawn as the diameter is shown wrapped around the circle about three and a bit times, labeled \"C ≈ 3.14 × d.\" The formulas C = πd and C = 2πr are shown."
     kind: image
     source: original
 duration_minutes: 50

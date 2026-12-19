@@ -55,7 +55,7 @@ context_variants:
     note: Walk a real path with three stops and act out the feeling at each stop; find a natural object that matches each feeling
 assets:
   - path: assets/images/L.03.001.01-feelings-change.svg
-    alt: 'A winding path drawn left to right with three stops. Stop 1 shows a nervous face with wavy eyebrows labeled "nervous." Stop 2 shows an excited face with a big smile labeled "excited." Stop 3 shows a proud face with a soft smile and a sparkle labeled "proud." An arrow along the path shows the feeling changing over time. A note says "First I felt one way, then it changed."'
+    alt: "A winding path drawn left to right with three stops. Stop 1 shows a nervous face with wavy eyebrows labeled \"nervous.\" Stop 2 shows an excited face with a big smile labeled \"excited.\" Stop 3 shows a proud face with a soft smile and a sparkle labeled \"proud.\" An arrow along the path shows the feeling changing over time."
     kind: image
     source: original
 duration_minutes: 45

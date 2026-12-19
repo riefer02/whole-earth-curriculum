@@ -59,7 +59,7 @@ context_variants:
     note: Use the outdoor space itself — a slope, a tree, wind, and natural props — as the stage and the extra element
 assets:
   - path: assets/images/L.06.007.05-story-movement-voice-prop.svg
-    alt: "A poster titled 'Story = movement + voice + one more element.' At the top, three labeled parts are shown: 'movement — what my body does,' 'voice — what I say or sound,' and 'one more element — music, a prop, or shadow.' Below, a three-box storyboard of a worked example 'a seed becomes a tree' shows the beginning (a curled figure on the ground, a whispered 'seed'), the middle (reaching arms, a rising 'whoosh'), and the end (spread arms as branches, a calm 'shade for everyone'). Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A poster titled 'Story = movement + voice + one more element.' At the top, three labeled parts are shown: 'movement — what my body does,' 'voice — what I say or sound,' and 'one more element — music, a prop, or shadow.'"
     kind: image
     source: original
 duration_minutes: 55

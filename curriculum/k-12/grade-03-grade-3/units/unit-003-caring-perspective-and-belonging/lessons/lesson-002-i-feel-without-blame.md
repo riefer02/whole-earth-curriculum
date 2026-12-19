@@ -55,7 +55,7 @@ context_variants:
     note: Pair learners so each pair has one who can model the full frame and one who repeats the "I feel" part
 assets:
   - path: assets/images/L.03.003.02-i-feel-without-blame.svg
-    alt: Two children face each other over one shared ball. One speech bubble, marked with a check, reads "I feel upset when the ball is taken before my turn, and I need a turn next." A second bubble, crossed out with an X, reads "You always grab it!" The four-step frame is printed below — I feel… when… because… I need… — and the words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "Two children face each other over one shared ball. One speech bubble, marked with a check, reads \"I feel upset when the ball is taken before my turn, and I need a turn next.\" A second bubble, crossed out with an X, reads \"You always grab it!\" The four-step frame is printed below — I feel… when… because… I need…"
     kind: image
     source: original
 duration_minutes: 45

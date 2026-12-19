@@ -55,7 +55,7 @@ context_variants:
     note: Read a short passage aloud outside, then take turns saying one thing it *says* and one thing it *means*, pointing to the clue words that bridge them
 assets:
   - path: assets/images/L.06.004.06-what-the-text-says-and-means.svg
-    alt: A two-column diagram joined by an arrow labeled "because of the clues." The left column is headed "the text says" and reads "the wind died and the birds stopped singing, and everyone began rolling up the mats." The right column is headed "this means" and reads "a storm is coming." Below, a clue line reads "clues — wind died, birds stopped, rolling up mats." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A two-column diagram joined by an arrow labeled \"because of the clues.\" The left column is headed \"the text says\" and reads \"the wind died and the birds stopped singing, and everyone began rolling up the mats.\" The right column is headed \"this means\" and reads \"a storm is coming.\""
     kind: image
     source: original
 duration_minutes: 50

@@ -53,7 +53,7 @@ context_variants:
     note: In the open air, notice what you know about the place around you that a visitor would not — and how you came to know it
 assets:
   - path: assets/images/L.11.006.04-three-ways-of-knowing.svg
-    alt: Three columns side by side. The first shows the scientific loop with observation and testing. The second shows indigenous knowing as observation over generations, oral tradition, and reciprocity with the land. The third shows artistic knowing as attention, craft, and embodied expression. A shared bottom row notes that each asks, tests, and offers something the others do not.
+    alt: "Three columns side by side. The first shows the scientific loop with observation and testing. The second shows indigenous knowing as observation over generations, oral tradition, and reciprocity with the land. The third shows artistic knowing as attention, craft, and embodied expression."
     kind: image
     source: original
 duration_minutes: 55

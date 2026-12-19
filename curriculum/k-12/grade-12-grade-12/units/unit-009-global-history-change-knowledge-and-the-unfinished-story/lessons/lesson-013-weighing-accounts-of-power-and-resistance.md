@@ -49,7 +49,7 @@ context_variants:
     note: Name a contested local event (a road, a fence, a gathering) and have two sides tell it — then weigh the two tellings
 assets:
   - path: assets/images/L.12.009.13-weighing-accounts-of-power-and-resistance.svg
-    alt: "A balance scale. One pan holds a box labeled 'the account of those holding power'; the other holds a box labeled 'the account of those resisting.' Below, two lines: 'weigh both — who benefits, who is harmed, who is heard' and 'form a reasoned judgment, and name what stays unsettled.' Labels carry the meaning, so it prints in grayscale."
+    alt: "A balance scale. One pan holds a box labeled 'the account of those holding power'; the other holds a box labeled 'the account of those resisting.' Below, two lines: 'weigh both — who benefits, who is harmed, who is heard' and 'form a reasoned judgment, and name what stays unsettled.'"
     kind: image
     source: original
 duration_minutes: 55

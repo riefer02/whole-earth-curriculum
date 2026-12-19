@@ -54,7 +54,7 @@ context_variants:
     note: Older learners read the author and illustrator names aloud and coach younger ones in saying who the book was made for
 assets:
   - path: assets/images/L.01.011.04-maker-and-audience.svg
-    alt: "Two cards teach maker and audience. A wash-your-hands sign has a maker (a nurse who cares about health) and an audience (everyone who uses the sink). A picture book has a maker (the author who wrote the words and the illustrator who drew the pictures) and an audience (children who love stories). Word labels carry the meaning so it prints in grayscale, teaching that every message comes from a maker and goes to an audience."
+    alt: "Two cards teach maker and audience. A wash-your-hands sign has a maker (a nurse who cares about health) and an audience (everyone who uses the sink). A picture book has a maker (the author who wrote the words and the illustrator who drew the pictures) and an audience (children who love stories)."
     kind: image
     source: original
 duration_minutes: 45

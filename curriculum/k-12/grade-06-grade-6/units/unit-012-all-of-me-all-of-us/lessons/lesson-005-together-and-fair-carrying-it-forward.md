@@ -60,7 +60,7 @@ context_variants:
     note: Do a real shared task, a real fair race, and a real sharing of found objects, then name which mode each called for; no paper needed
 assets:
   - path: assets/images/L.06.012.05-together-and-fair.svg
-    alt: Three panels. "Cooperation" shows figures of varied skin tones rowing one boat together, "competition" shows two figures racing to one finish flag, and "fairness" shows three piles of different sizes with an arrow evening them out. A banner reads "Cooperate when the goal is shared; compete only in fair play; act so everyone has enough."
+    alt: "Three panels. \"Cooperation\" shows figures of varied skin tones rowing one boat together, \"competition\" shows two figures racing to one finish flag, and \"fairness\" shows three piles of different sizes with an arrow evening them out."
     kind: image
     source: original
 duration_minutes: 55

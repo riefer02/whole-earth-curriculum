@@ -49,7 +49,7 @@ context_variants:
     note: Touch real things outside (a leaf, a stone, a tree) and then invent one make-believe creature that "lives" in the space, naming why it is pretend
 assets:
   - path: assets/images/L.00.012.03-real-or-make-believe.svg
-    alt: "Two boxes side by side. On the left, labeled \"Real\", a hand holds a real leaf and below it sits a real dog. On the right, labeled \"Make-believe\", a friendly smiling dragon breathes a tiny heart and a smiling moon peeks out. Under each box a line tells how we know: real is something we can see and touch; make-believe is something we imagine. Both are shown as good, not better or worse, and the labels carry the meaning, so the picture prints clearly in grayscale."
+    alt: "Two boxes side by side. On the left, labeled \"Real\", a hand holds a real leaf and below it sits a real dog. On the right, labeled \"Make-believe\", a friendly smiling dragon breathes a tiny heart and a smiling moon peeks out."
     kind: image
     source: original
 duration_minutes: 45

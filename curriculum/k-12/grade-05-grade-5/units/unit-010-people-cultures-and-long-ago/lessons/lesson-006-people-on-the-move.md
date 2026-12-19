@@ -59,7 +59,7 @@ context_variants:
     note: Use the stepping route between stone "islands," and at each stop say a push or pull reason; no paper needed
 assets:
   - path: assets/images/L.05.010.06-people-on-the-move.svg
-    alt: "A map-style diagram titled 'Tracing a migration: the settlement of the Pacific.' A chain of islands is connected by curved arrows that move from left to right, showing a gradual eastward voyage. Near the starting islands, a label reads 'push — islands grow full, families need more.' Near the farthest islands, a label reads 'pull — new islands, fresh water, and food.' Small double-hulled canoes with sails sit between the islands, and a star and wave marks suggest navigation. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A map-style diagram titled 'Tracing a migration: the settlement of the Pacific.' A chain of islands is connected by curved arrows that move from left to right, showing a gradual eastward voyage. Near the starting islands, a label reads 'push — islands grow full, families need more.'"
     kind: image
     source: original
 duration_minutes: 50

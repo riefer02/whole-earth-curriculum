@@ -56,7 +56,7 @@ context_variants:
     note: Practice the steps as a walk — move to safety, find the trusted adult, and say the emergency number aloud — with no paper needed
 assets:
   - path: assets/images/L.05.009.05-call-for-help.svg
-    alt: A four-step flow diagram titled "in an emergency." Step 1, "recognize," shows a calm child noticing a situation. Step 2, "get safe," shows the child stepping away. Step 3, "tell a trusted adult," shows the child with an adult. Step 4, "call the local emergency number," shows a phone with a number box labeled "your local emergency number." An arrow connects the steps. A caption reads "Stay calm. Get help fast." Labels and pictures, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A four-step flow diagram titled \"in an emergency.\" Step 1, \"recognize,\" shows a calm child noticing a situation. Step 2, \"get safe,\" shows the child stepping away. Step 3, \"tell a trusted adult,\" shows the child with an adult."
     kind: image
     source: original
 duration_minutes: 45

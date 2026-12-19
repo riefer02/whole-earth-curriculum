@@ -57,7 +57,7 @@ context_variants:
     note: Use two stones or branches as the two choices; stand at one and say why it feels right, then the other, before deciding which you would pick
 assets:
   - path: assets/images/L.06.010.02-moral-dilemma.svg
-    alt: "A dilemma diagram. A box at the top reads 'your friend's secret could hurt someone.' Two branches split downward. The left branch reads 'Choice A: keep the secret' with a note 'right-seeming: loyalty to a friend.' The right branch reads 'Choice B: tell a trusted adult' with a note 'right-seeming: protect someone from harm.' A caption reads 'a moral dilemma is two right-seeming choices in conflict.' Labels, arrows, and shapes carry the meaning, not color alone."
+    alt: "A dilemma diagram. A box at the top reads 'your friend's secret could hurt someone.' Two branches split downward. The left branch reads 'Choice A: keep the secret' with a note 'right-seeming: loyalty to a friend.'"
     kind: image
     source: original
 duration_minutes: 45

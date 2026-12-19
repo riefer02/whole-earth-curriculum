@@ -68,7 +68,7 @@ context_variants:
     note: Learners who need more support complete the six boxes with a partner and a sentence frame; learners ready for more add a seventh "tomorrow" box with a next fair action
 assets:
   - path: assets/images/L.03.010.10-fairness-and-our-shared-rules-all-together.svg
-    alt: "A six-part page gathers the whole unit. The boxes are: reasons for and against (a balance scale with 'for' and 'against'), the same act in different situations (a shout-to-warn and a shout-to-scare), needs and wants (a water drop and a toy), left out made more fair (a circle adding a fourth child), my rule and its reason (a rule card with 'so that'), and calm down, talk it through, repair (a breath, an ear, and a mended heart). Each box has a dashed draw-or-write area, and labels carry the meaning."
+    alt: "A six-part page gathers the whole unit. The boxes are: reasons for and against (a balance scale with 'for' and 'against'), the same act in different situations (a shout-to-warn and a shout-to-scare), needs and wants (a water drop and a toy), left out made more fair (a circle adding a fourth child)…"
     kind: image
     source: original
 duration_minutes: 50

@@ -56,7 +56,7 @@ context_variants:
     note: In pairs, rehearse an assertion standing tall and calm, using the two-hand gesture for both needs; no paper needed
 assets:
   - path: assets/images/L.06.003.04-choose-assertion.svg
-    alt: A three-part assertion diagram. Three connected boxes read "I feel/need ___" (one figure with a raised hand labeled "my need"), "you matter too" (a second figure labeled "your need"), and "so let's ___" (both figures joined by a handshake labeled "a fair next step"). Arrows and labels, not color alone, carry the meaning.
+    alt: "A three-part assertion diagram. Three connected boxes read \"I feel/need ___\" (one figure with a raised hand labeled \"my need\"), \"you matter too\" (a second figure labeled \"your need\"), and \"so let's ___\" (both figures joined by a handshake labeled \"a fair next step\")."
     kind: image
     source: original
 duration_minutes: 45

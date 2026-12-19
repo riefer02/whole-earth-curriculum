@@ -54,7 +54,7 @@ context_variants:
     note: Look at art made from natural materials (basketry, stone, earth pigments) and discuss how the local environment shapes what can be made
 assets:
   - path: assets/images/L.05.008.03-art-reflects-culture.svg
-    alt: A two-panel comparison titled "Art reflects place, materials, and beliefs." The left panel, labeled "Māori whakairo (Aotearoa New Zealand)," shows a carved wooden panel with a spiral fern-frond pattern and a carved figure; labels read "carved wood — forest material," "koru spiral — the unfurling fern of Aotearoa," and "carved ancestor — belonging (whakapapa)." The right panel, labeled "Adinkra cloth (Ghana)," shows a cloth covered in stamped symbols; labels read "cotton cloth — plant dye," "stamped symbols — each is a proverb," and "worn at ceremonies and in daily life." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A two-panel comparison titled \"Art reflects place, materials, and beliefs.\" The left panel, labeled \"Māori whakairo (Aotearoa New Zealand),\" shows a carved wooden panel with a spiral fern-frond pattern and a carved figure…"
     kind: image
     source: original
 duration_minutes: 50

@@ -58,7 +58,7 @@ context_variants:
     note: Compose with natural sounds — stones, leaves, water, voices — finding a beginning, a contrasting middle, and a return
 assets:
   - path: assets/images/L.05.008.04-beginning-middle-end-song.svg
-    alt: A three-box diagram titled "A piece has a beginning, a middle, and an end." The left box, labeled "beginning (idea introduced)," shows three note shapes in a short repeated pattern. The middle box, labeled "middle (contrast — something new)," shows a different rhythm of note shapes, marked "new rhythm, higher or faster." The right box, labeled "end (return home)," shows the first pattern again, marked "back to the beginning." An arc above the boxes is labeled "A — B — A." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A three-box diagram titled \"A piece has a beginning, a middle, and an end.\" The left box, labeled \"beginning (idea introduced),\" shows three note shapes in a short repeated pattern. The middle box, labeled \"middle (contrast — something new),\" shows a different rhythm of note shapes…"
     kind: image
     source: original
 duration_minutes: 50

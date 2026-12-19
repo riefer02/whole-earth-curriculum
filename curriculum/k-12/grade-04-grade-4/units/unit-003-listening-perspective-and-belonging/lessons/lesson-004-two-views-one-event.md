@@ -53,7 +53,7 @@ context_variants:
     note: Group by comfort with comparing; every pair fills the same two-views chart, and confident speakers model the "compare" sentence
 assets:
   - path: assets/images/L.04.003.04-two-views-one-event.svg
-    alt: A chart with one event in the center — a sudden rain shower — splitting into two thought bubbles, one reading "my view — my picnic is spoiled" and the other "your view — my garden is watered". A row beneath reads "alike — both noticed the rain" and "different — one hoped it would stop, one hoped it would fall". The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "A chart with one event in the center — a sudden rain shower — splitting into two thought bubbles, one reading \"my view — my picnic is spoiled\" and the other \"your view — my garden is watered\". A row beneath reads \"alike — both noticed the rain\" and \"different — one hoped it would stop, one hoped it would fall\"."
     kind: image
     source: original
 duration_minutes: 45

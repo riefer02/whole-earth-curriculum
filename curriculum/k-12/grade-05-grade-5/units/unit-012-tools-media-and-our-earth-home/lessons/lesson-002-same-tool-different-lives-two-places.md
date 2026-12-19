@@ -56,7 +56,7 @@ context_variants:
     note: If a bicycle, pump, or cart is available, show it two ways and talk about why different places would use it differently; no paper needed
 assets:
   - path: assets/images/L.05.012.02-same-tool-two-places.svg
-    alt: "A two-panel comparison of how one tool, the mobile phone, is used differently in two places. The left panel, labeled 'Place A — far from banks,' shows two phones with an arrow and coins between them, above the caption 'the phone is a wallet: send and save money.' The right panel, labeled 'Place B — a busy city,' shows a phone with a speech bubble, above the caption 'the phone is for talking, photos, and messages.' A bottom band reads 'Same phone. Why the difference? People shape a tool around the life they have.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-panel comparison of how one tool, the mobile phone, is used differently in two places. The left panel, labeled 'Place A — far from banks,' shows two phones with an arrow and coins between them, above the caption 'the phone is a wallet: send and save money.'"
     kind: image
     source: original
 duration_minutes: 50

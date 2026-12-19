@@ -56,7 +56,7 @@ context_variants:
     note: Find or recall a local fruit, leaf, or seed and a water source, and name the vitamin, mineral, or water job each supplies
 assets:
   - path: assets/images/L.05.009.02-protect-and-regulate.svg
-    alt: A three-part diagram. A shield labeled "vitamins — protect and heal" with small drawings of citrus, mango, and leafy greens. A strong bone and a red blood cell labeled "minerals — build bones and carry oxygen" with sesame, beans, and fish. A water drop labeled "water — carries everything and keeps you cool" with a river flowing through a body. Labels and pictures, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A three-part diagram. A shield labeled \"vitamins — protect and heal\" with small drawings of citrus, mango, and leafy greens. A strong bone and a red blood cell labeled \"minerals — build bones and carry oxygen\" with sesame, beans, and fish."
     kind: image
     source: original
 duration_minutes: 45

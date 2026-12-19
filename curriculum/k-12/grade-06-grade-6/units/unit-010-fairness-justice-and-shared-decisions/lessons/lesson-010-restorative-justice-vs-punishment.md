@@ -59,7 +59,7 @@ context_variants:
     note: Use two marked circles as 'repair' and 'consequence'; for each spoken response, learners stand in the matching circle and name an aim or a limit
 assets:
   - path: assets/images/L.06.010.10-restorative-vs-punishment.svg
-    alt: "A two-column comparison. The left column, labeled 'restorative justice,' shows a circle of figures talking while one figure hands back a repaired item, with 'aim: repair the harm and meet needs' and 'limit: takes time and everyone's willingness.' The right column, labeled 'punishment,' shows a figure receiving a consequence, with 'aim: a clear consequence for the wrong' and 'limit: the harm and the harmed person's needs may not be repaired.' A caption reads 'both aim to respond to harm — differently.' Labels, shapes, and the scenes carry the meaning, not color alone."
+    alt: "A two-column comparison. The left column, labeled 'restorative justice,' shows a circle of figures talking while one figure hands back a repaired item, with 'aim: repair the harm and meet needs' and 'limit: takes time and everyone's willingness.'"
     kind: image
     source: original
 duration_minutes: 45

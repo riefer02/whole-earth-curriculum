@@ -59,7 +59,7 @@ context_variants:
     note: Learners who grasp the idea quickly coach peers by asking "who is not being heard? how can we include them?" rather than telling
 assets:
   - path: assets/images/L.03.009.08-power-and-a-say.svg
-    alt: "Two circles of people compare a fair group and an unfair group. The left circle shows people all with speech bubbles, labeled 'everyone has a say — fair.' The right circle shows some people speaking while one person sits outside the circle with no bubble, labeled 'someone is left out — unfair.' A question mark sits between them. Labels and shapes, not color, carry the meaning so it prints in grayscale."
+    alt: "Two circles of people compare a fair group and an unfair group. The left circle shows people all with speech bubbles, labeled 'everyone has a say — fair.' The right circle shows some people speaking while one person sits outside the circle with no bubble, labeled 'someone is left out — unfair.'"
     kind: image
     source: original
 duration_minutes: 50

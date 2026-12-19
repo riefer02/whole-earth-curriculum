@@ -56,7 +56,7 @@ context_variants:
     note: Use a rope balance outdoors with a bag for the unknown and stones for the known amounts; remove equal stones from both sides
 assets:
   - path: assets/images/L.06.005.06-one-step-equations.svg
-    alt: 'A balance scale showing the equation x plus 3 equals 8. The left pan holds a box labeled x and three dots; the right pan holds eight dots. A caption reads "subtract 3 from both sides so the scale stays balanced: x = 5." Below, a small second balance shows the result with the box labeled x = 5 and five dots on each side. Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A balance scale showing the equation x plus 3 equals 8. The left pan holds a box labeled x and three dots; the right pan holds eight dots. A caption reads \"subtract 3 from both sides so the scale stays balanced: x = 5.\""
     kind: image
     source: original
 duration_minutes: 50

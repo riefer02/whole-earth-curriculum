@@ -53,7 +53,7 @@ context_variants:
     note: Learners ready to extend write the full plan, lead the act, and reflect on what made it work
 assets:
   - path: assets/images/L.04.012.06-a-small-act-of-care.svg
-    alt: "A small act of care in action. One child sweeps a shared classroom floor while another wipes a table. A third waters a shared plant, and a fourth helps an older neighbor carry a basket. A planning card at the corner shows 'what, where, who, when.' The scene is labeled 'care for our shared spaces.' People vary in skin tone, dress, and one child wears a hearing aid."
+    alt: "A small act of care in action. One child sweeps a shared classroom floor while another wipes a table. A third waters a shared plant, and a fourth helps an older neighbor carry a basket. A planning card at the corner shows 'what, where, who, when.' The scene is labeled 'care for our shared spaces.'"
     kind: image
     source: original
 duration_minutes: 50

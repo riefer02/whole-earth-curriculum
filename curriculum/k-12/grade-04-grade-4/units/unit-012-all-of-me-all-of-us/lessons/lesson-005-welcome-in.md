@@ -52,7 +52,7 @@ context_variants:
     note: Learners ready to extend compare welcome practices across two cultures and explain why belonging matters for health
 assets:
   - path: assets/images/L.04.012.05-welcome-in.svg
-    alt: "A circle of children opens to welcome a newcomer. The newcomer stands at the edge with a small bag, looking hopeful. Two children reach out a hand, one offers a seat, and a speech bubble says 'welcome.' The circle is labeled 'belonging,' and the open gap in the circle is labeled 'the door opens for everyone.' People vary in skin tone, dress, and one child uses a wheelchair."
+    alt: "A circle of children opens to welcome a newcomer. The newcomer stands at the edge with a small bag, looking hopeful. Two children reach out a hand, one offers a seat, and a speech bubble says 'welcome.' The circle is labeled 'belonging,' and the open gap in the circle is labeled 'the door opens for everyone.'"
     kind: image
     source: original
 duration_minutes: 50

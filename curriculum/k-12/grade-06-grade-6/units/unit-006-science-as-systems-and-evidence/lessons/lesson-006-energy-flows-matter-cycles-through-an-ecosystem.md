@@ -58,7 +58,7 @@ context_variants:
     note: Find a real plant, a consumer, and soil outdoors, and trace where energy flows and where water and carbon loop back
 assets:
   - path: assets/images/L.06.006.06-ecosystem-energy-matter.svg
-    alt: "A diagram contrasting energy flow and matter cycling in an ecosystem. At the top left, a labeled Sun sends a thick straight arrow into a plant labeled producer, then into a rabbit labeled consumer, then into mushrooms labeled decomposers, and finally an arrow labeled 'heat escapes' leaves to the side. This is labeled 'energy flows one way.' At the bottom, a circular loop of arrows passes through a plant, an animal, the soil, and the air, labeled 'carbon cycles' and 'water cycles,' with a caption 'matter is used again and again.' A summary line reads: energy flows through, matter cycles around. Labels and arrow shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram contrasting energy flow and matter cycling in an ecosystem. At the top left, a labeled Sun sends a thick straight arrow into a plant labeled producer, then into a rabbit labeled consumer, then into mushrooms labeled decomposers, and finally an arrow labeled 'heat escapes' leaves to the side."
     kind: image
     source: original
 duration_minutes: 50

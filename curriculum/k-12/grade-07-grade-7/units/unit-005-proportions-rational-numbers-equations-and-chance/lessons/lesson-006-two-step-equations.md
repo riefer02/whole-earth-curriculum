@@ -55,7 +55,7 @@ context_variants:
     note: Use a rope balance outdoors with a bag for the unknown and stones for known amounts; undo the two steps in reverse
 assets:
   - path: assets/images/L.07.005.06-two-step-equations.svg
-    alt: 'A balance-scale diagram for the two-step equation 2x + 3 = 11. The left pan holds two boxes labeled x and three dots; the right pan holds eleven dots. Below, two undoing steps are shown: "subtract 3 from both sides: 2x = 8" then "divide both sides by 2: x = 4." A final check reads "2 × 4 + 3 = 11." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A balance-scale diagram for the two-step equation 2x + 3 = 11. The left pan holds two boxes labeled x and three dots; the right pan holds eleven dots. Below, two undoing steps are shown: \"subtract 3 from both sides: 2x = 8\" then \"divide both sides by 2: x = 4.\" A final check reads \"2 × 4 + 3 = 11.\""
     kind: image
     source: original
 duration_minutes: 50

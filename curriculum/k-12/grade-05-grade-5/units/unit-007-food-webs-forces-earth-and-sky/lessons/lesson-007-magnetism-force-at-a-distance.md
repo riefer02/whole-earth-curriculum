@@ -57,7 +57,7 @@ context_variants:
     note: Test whether a magnet still pulls a paperclip through a leaf or a thin piece of wood, and discuss the compass as a tool used by travelers
 assets:
   - path: assets/images/L.05.007.07-magnetism-at-a-distance.svg
-    alt: "A magnetism diagram. At the top, a bar magnet labeled N on the left and S on the right has a paperclip hanging from its underside without touching, connected only by a dashed line labeled 'pull at a distance.' Below on the left, two bar magnets face each other with N near N, and arrows point apart, labeled 'like poles repel.' Below on the right, two bar magnets face each other with N near S, and arrows point together, labeled 'unlike poles attract.' At the bottom, a small compass with a labeled needle points north, with a caption: Earth acts like a giant magnet. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A magnetism diagram. At the top, a bar magnet labeled N on the left and S on the right has a paperclip hanging from its underside without touching, connected only by a dashed line labeled 'pull at a distance.'"
     kind: image
     source: original
 duration_minutes: 50

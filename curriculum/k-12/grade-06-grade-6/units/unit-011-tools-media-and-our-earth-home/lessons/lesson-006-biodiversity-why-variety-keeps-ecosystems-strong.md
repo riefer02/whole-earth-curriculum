@@ -56,7 +56,7 @@ context_variants:
     note: Count the different kinds of life in one small patch outdoors, then ask what would happen if one kind disappeared; no paper needed
 assets:
   - path: assets/images/L.06.011.06-biodiversity-variety-health.svg
-    alt: "A two-panel diagram comparing biodiversity. The left panel, labeled 'MANY KINDS,' shows different plants — a flower, grass, a bush, and a tree — with a bee, a bird, and a worm, captioned 'If one plant fails, others still grow — food and homes remain for many.' The right panel, labeled 'ONE KIND,' shows a single repeated crop, captioned 'If a disease hits it, everything fails at once — few creatures find food.' A bottom band reads 'Variety is a safety net: the more kinds of life, the more ways a system can stay healthy.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-panel diagram comparing biodiversity. The left panel, labeled 'MANY KINDS,' shows different plants — a flower, grass, a bush, and a tree — with a bee, a bird, and a worm, captioned 'If one plant fails, others still grow — food and homes remain for many.'"
     kind: image
     source: original
 duration_minutes: 50

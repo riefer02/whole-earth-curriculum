@@ -52,12 +52,7 @@ context_variants:
     note: Find or make a picture outside that shows a feeling — a stormy sky, a bright flower — and describe what it "says"
 assets:
   - path: assets/images/L.00.007.03-art-is-a-voice.svg
-    alt: >-
-      A child with medium brown skin draws a smiling sun on paper while a speech
-      bubble shows a heart and the word "happy"; a second child with deep brown
-      skin points at the sun and asks "What does it say?" Teaches that a picture
-      can say a feeling without words; the labels carry the meaning, so it prints
-      clearly in grayscale.
+    alt: "A child with medium brown skin draws a smiling sun on paper while a speech bubble shows a heart and the word \"happy\"; a second child with deep brown skin points at the sun and asks \"What does it say?\" Teaches that a."
     kind: image
     source: original
 duration_minutes: 45

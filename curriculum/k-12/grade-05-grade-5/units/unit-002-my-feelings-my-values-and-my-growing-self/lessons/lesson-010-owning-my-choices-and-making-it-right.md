@@ -57,7 +57,7 @@ context_variants:
     note: Step along a three-stone path — choice, effect, repair — speaking each aloud for a small real or imagined mistake; no paper needed
 assets:
   - path: assets/images/L.05.002.10-responsibility-repair.svg
-    alt: A three-step path drawn as stepping stones. Stone one is labeled "choice" and shows a child bumping a table so a bowl spills. Stone two is labeled "effect" and shows the spilled bowl and a sad friend. Stone three is labeled "repair" and shows the child handing back the bowl with a kind word and a speech bubble reading "I'm sorry, let me help." Arrows connect the stones, and a caption reads "Mistakes can be repaired."
+    alt: "A three-step path drawn as stepping stones. Stone one is labeled \"choice\" and shows a child bumping a table so a bowl spills. Stone two is labeled \"effect\" and shows the spilled bowl and a sad friend."
     kind: image
     source: original
 duration_minutes: 45

@@ -61,7 +61,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what does this place give, and what did people change to get more?" rather than telling
 assets:
   - path: assets/images/L.04.009.08-environment-gives-people-change.svg
-    alt: "Two rows show the lesson's idea. The top row shows how the environment gives what people need: a cold place gives fish and warm coverings, a desert gives dates and light cloth, a river valley gives grain and water. The bottom row shows how people change the environment: a terraced hillside for farming, an irrigation canal watering fields, and a dug well reaching water. Labels and shapes, not color, carry the meaning, so it prints in grayscale."
+    alt: "Two rows show the lesson's idea. The top row shows how the environment gives what people need: a cold place gives fish and warm coverings, a desert gives dates and light cloth, a river valley gives grain and water."
     kind: image
     source: original
 duration_minutes: 50

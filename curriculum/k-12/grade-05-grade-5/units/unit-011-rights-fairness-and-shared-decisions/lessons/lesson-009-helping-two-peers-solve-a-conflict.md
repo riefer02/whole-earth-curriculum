@@ -57,7 +57,7 @@ context_variants:
     note: Use the talking object outdoors; two learners sit as the sides, one stands as the helper, and they walk the steps aloud
 assets:
   - path: assets/images/L.05.011.09-conflict-mediation-steps.svg
-    alt: 'A three-step diagram for peer mediation. Two peers stand on either side of a helper figure in the middle. Three labeled steps flow left to right: "each side speaks, one at a time," "each side listens and repeats back," and "find a fair solution both accept." Labels, arrows, and shapes carry the meaning, not color alone.'
+    alt: "A three-step diagram for peer mediation. Two peers stand on either side of a helper figure in the middle. Three labeled steps flow left to right: \"each side speaks, one at a time,\" \"each side listens and repeats back,\" and \"find a fair solution both accept.\""
     kind: image
     source: original
 duration_minutes: 45

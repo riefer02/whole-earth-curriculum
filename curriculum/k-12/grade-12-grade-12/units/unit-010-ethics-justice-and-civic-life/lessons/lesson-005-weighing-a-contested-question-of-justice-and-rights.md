@@ -50,7 +50,7 @@ context_variants:
     note: Use a local contested question of land, water, or movement, and have each perspective spoken from a different place in a circle
 assets:
   - path: assets/images/L.12.010.05-weighing-a-contested-question-of-justice-and-rights.svg
-    alt: "A contested question at the center of four boxes: 'the person seeking safety,' 'the receiving community,' 'the sending country,' 'international law.' Each box lists the value it appeals to. Below: 'weigh all four — separate evidence from values, and name where they conflict.' Labels carry the meaning, so it prints in grayscale."
+    alt: "A contested question at the center of four boxes: 'the person seeking safety,' 'the receiving community,' 'the sending country,' 'international law.' Each box lists the value it appeals to. Below: 'weigh all four — separate evidence from values, and name where they conflict.'"
     kind: image
     source: original
 duration_minutes: 55

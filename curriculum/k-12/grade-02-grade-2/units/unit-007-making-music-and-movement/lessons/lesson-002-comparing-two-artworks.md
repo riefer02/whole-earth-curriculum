@@ -53,12 +53,7 @@ context_variants:
     note: Compare two made things in the open air — two woven fences, two painted walls, two patterns of stones — and name one alike and one different
 assets:
   - path: assets/images/L.02.007.02-comparing-two-artworks.svg
-    alt: >-
-      Two artworks sit side by side — a woven cloth with a repeating zig-zag pattern
-      and a carved pot with a row of zig-zag lines — with a line between them labeled
-      "alike" over matching details and a line labeled "different" over what differs,
-      and two small cards at the bottom reading "alike" and "different." Prints clearly
-      in grayscale.
+    alt: "Two artworks sit side by side — a woven cloth with a repeating zig-zag pattern and a carved pot with a row of zig-zag lines — with a line between them labeled \"alike\" over matching details and a line labeled \"different\" over what differs, and two small cards at the bottom reading \"alike\" and \"different.\""
     kind: image
     source: original
 duration_minutes: 45

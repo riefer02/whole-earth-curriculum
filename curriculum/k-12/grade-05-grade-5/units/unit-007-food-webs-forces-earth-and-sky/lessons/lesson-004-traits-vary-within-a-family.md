@@ -56,7 +56,7 @@ context_variants:
     note: Collect ten leaves from one tree or plant and sort them; find the small differences between "siblings" from the same parent
 assets:
   - path: assets/images/L.05.007.04-traits-vary-in-family.svg
-    alt: "A variation diagram. At the top, two parent dogs (a mother and a father) are labeled same parents. Four puppy offspring are shown below them in a row. The puppies all share the family's general shape but differ from one another: one has a solid coat, one a spotted coat, one a patchy coat, and one has slightly different ears. A caption reads: siblings share family traits, but each is its own unique mix. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A variation diagram. At the top, two parent dogs (a mother and a father) are labeled same parents. Four puppy offspring are shown below them in a row. The puppies all share the…"
     kind: image
     source: original
 duration_minutes: 50

@@ -55,7 +55,7 @@ context_variants:
     note: Walk and talk in pairs or a small circle, each person starting their turn by connecting to the last idea, using a found object as the talking stone
 assets:
   - path: assets/images/L.06.004.03-building-on-others-ideas.svg
-    alt: A tower of four stacked speech bubbles. The bottom bubble reads "We should start a class garden." The next reads "Building on that — a garden gives us food to share." The next reads "That connects to health — we would eat what we grow." The top reads "I want to add — we could give extra food to families." Each bubble is drawn resting on the one below, labeled "each idea builds on the last." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A tower of four stacked speech bubbles. The bottom bubble reads \"We should start a class garden.\" The next reads \"Building on that — a garden gives us food to share.\" The next reads \"That connects to health — we would eat what we grow.\" The top reads \"I want to add — we could give extra food to families.\""
     kind: image
     source: original
 duration_minutes: 50

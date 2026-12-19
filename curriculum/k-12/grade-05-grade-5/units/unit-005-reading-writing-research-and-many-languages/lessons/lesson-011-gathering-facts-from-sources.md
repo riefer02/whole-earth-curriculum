@@ -56,7 +56,7 @@ context_variants:
     note: Research a real plant, animal, or place outside using observation plus one person as sources, and record key facts
 assets:
   - path: assets/images/L.05.005.11-gathering-facts-from-sources.svg
-    alt: A researcher figure sits in the center holding a pencil. Around them, four labeled sources point inward with arrows — "a book," "a person," "a chart," and "a place I visited." From each source, a small arrow leads to a note card labeled "source" and "key facts." The figure is writing on a note card. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A researcher figure sits in the center holding a pencil. Around them, four labeled sources point inward with arrows — \"a book,\" \"a person,\" \"a chart,\" and \"a place I visited.\" From each source, a small arrow leads to a note card labeled \"source\" and \"key facts.\" The figure is writing on a note card."
     kind: image
     source: original
 duration_minutes: 50

@@ -56,7 +56,7 @@ context_variants:
     note: Use the sorting line outdoors; name real things around you (a path, a tap, a gate) and stand where each belongs
 assets:
   - path: assets/images/L.05.011.06-what-is-government.svg
-    alt: 'A diagram with "government" in a center circle and four branches radiating outward, each with a labeled icon: "make rules and laws" (a signpost), "provide services" (a water tap), "settle disputes" (two figures shaking hands), and "protect people and rights" (a shield). Labels, icons, and shapes carry the meaning, not color alone.'
+    alt: "A diagram with \"government\" in a center circle and four branches radiating outward, each with a labeled icon: \"make rules and laws\" (a signpost), \"provide services\" (a water tap), \"settle disputes\" (two figures shaking hands), and \"protect people and rights\" (a shield)."
     kind: image
     source: original
 duration_minutes: 45

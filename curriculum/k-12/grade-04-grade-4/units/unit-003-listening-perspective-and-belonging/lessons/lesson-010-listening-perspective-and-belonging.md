@@ -66,7 +66,7 @@ context_variants:
     note: Group by comfort with sharing; every learner fills the same eight frames, and each shares in their own way — voice, sign, or drawing
 assets:
   - path: assets/images/L.04.003.10-listening-perspective-and-belonging.svg
-    alt: A celebration collage of eight labeled frames — say it back, negotiate a fair fix, clues to feelings, two views one event, my role, welcoming newcomers, a small act of care, and sharing for the common good — gathered around three big words in the center — listening, perspective, belonging. The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "A celebration collage of eight labeled frames — say it back, negotiate a fair fix, clues to feelings, two views one event, my role, welcoming newcomers, a small act of care, and sharing for the common good — gathered around three big words in the center — listening, perspective, belonging."
     kind: image
     source: original
 duration_minutes: 55

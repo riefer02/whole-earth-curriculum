@@ -49,7 +49,7 @@ context_variants:
     note: Use the ground as the map; pace one route and stand where its endpoints would be, naming who moved and why
 assets:
   - path: assets/images/L.12.009.09-movements-of-peoples-and-power-across-deep-time.svg
-    alt: "A simplified world map with four labeled arrows of different line styles: 'out of Africa, roughly 300,000 years ago'; 'Silk Roads and Indian Ocean trade'; 'the transatlantic slave trade, forced'; and 'modern displacement, chosen and forced.' Each arrow is labeled by movement and by whether it was chosen or forced, so it prints in grayscale."
+    alt: "A simplified world map with four labeled arrows of different line styles: 'out of Africa, roughly 300,000 years ago'; 'Silk Roads and Indian Ocean trade'; 'the transatlantic slave trade, forced'; and 'modern displacement, chosen and forced.' Each arrow is labeled by movement and by whether it was chosen or forced, ."
     kind: image
     source: original
 duration_minutes: 55

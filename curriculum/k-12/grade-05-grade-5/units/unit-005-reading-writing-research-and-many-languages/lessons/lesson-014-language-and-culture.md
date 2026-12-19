@@ -55,7 +55,7 @@ context_variants:
     note: Walk and talk — find objects or places outside and share the word for each in two languages, noticing what the words reveal
 assets:
   - path: assets/images/L.05.005.14-language-and-culture.svg
-    alt: A three-row chart titled "words carry culture." Row one, "family," shows the Hindi words "चाचा" (father's younger brother) and "मामा" (mother's brother) beside the single English word "uncle." Row two, "food," shows the word "tea" and "chai" with a note that the same drink traveled by sea and by land. Row three, "respect," shows the Spanish "tú" (informal you) and "usted" (formal you). Each row is labeled. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A three-row chart titled \"words carry culture.\" Row one, \"family,\" shows the Hindi words \"चाचा\" (father's younger brother) and \"मामा\" (mother's brother) beside the single English word \"uncle.\" Row two, \"food,\" shows the word \"tea\" and \"chai\" with a note that the same drink traveled by sea and by land."
     kind: image
     source: original
 duration_minutes: 50

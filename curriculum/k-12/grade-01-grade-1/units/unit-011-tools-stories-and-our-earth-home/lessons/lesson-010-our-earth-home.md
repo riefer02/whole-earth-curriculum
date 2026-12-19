@@ -68,7 +68,7 @@ context_variants:
     note: Older learners help younger ones label their four parts and run the closing celebration
 assets:
   - path: assets/images/L.01.011.10-our-earth-home.svg
-    alt: "A big Earth circle divided into four labeled parts. Tools shows a spoon and a basket; Stories shows a camera and a crayon; Living shows a plant and a rock; Care shows a tap and a plant. The four words Tools, Stories, Living, and Care are printed inside each part, so the meaning does not depend on color and it prints in grayscale. The closing line teaches that tools, stories, living things, and care all belong to one shared home, cared for by many hands."
+    alt: "A big Earth circle divided into four labeled parts. Tools shows a spoon and a basket; Stories shows a camera and a crayon; Living shows a plant and a rock; Care shows a tap and a plant. The four words Tools, Stories, Living, and Care are printed inside each part, and, ."
     kind: image
     source: original
 duration_minutes: 45

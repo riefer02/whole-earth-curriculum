@@ -55,7 +55,7 @@ context_variants:
     note: Choose a real change outside — shade, a path, a bench — and say your claim and reasons aloud, a partner checking each reason supports the claim
 assets:
   - path: assets/images/L.06.004.09-writing-my-claim-and-reasons.svg
-    alt: A diagram of one argument. At the top, a banner reads "claim — our neighborhood should plant more shade and fruit trees." Below it, three boxes are labeled "reason" and read "because trees give cool shade in hot weather," "because fruit trees give free, healthy food," and "because trees give birds and bees a home." Arrows point from each reason up to the claim. A bottom line reads "a claim is what you believe; reasons are why." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A diagram of one argument. At the top, a banner reads \"claim — our neighborhood should plant more shade and fruit trees.\" Below it, three boxes are labeled \"reason\" and read \"because trees give cool shade in hot weather,\" \"because fruit trees give free, healthy food,\" and \"because trees give birds and bees a home.\""
     kind: image
     source: original
 duration_minutes: 50

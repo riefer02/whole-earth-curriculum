@@ -58,7 +58,7 @@ context_variants:
     note: Learners who need more support practice just the first two steps (stop and breathe, name the feeling); learners ready for more walk all five steps
 assets:
   - path: assets/images/L.03.010.08-calm-down-and-talk-it-through.svg
-    alt: "A five-step strip shows how to calm down and talk through a conflict. Step 1: stop and breathe (a child takes slow breaths). Step 2: name the feeling (a face with a label 'I feel mad'). Step 3: say what you need (a speech bubble 'I need a turn'). Step 4: listen to the other (an ear beside a face). Step 5: find a fair solve (two children shake hands over a shared ball). Numbered labels and the actions, not color, carry the meaning."
+    alt: "A five-step strip shows how to calm down and talk through a conflict. Step 1: stop and breathe (a child takes slow breaths). Step 2: name the feeling (a face with a label 'I feel mad'). Step 3: say what you need (a speech bubble 'I need a turn'). Step 4: listen to the other (an ear beside a face)."
     kind: image
     source: original
 duration_minutes: 45

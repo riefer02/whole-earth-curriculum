@@ -54,7 +54,7 @@ context_variants:
     note: Step along a two-stone path — guess, then check — speaking a behavior, two guesses, and a check question aloud; no paper needed
 assets:
   - path: assets/images/L.06.001.04-behind-behavior.svg
-    alt: A detective-style diagram. On the left, a figure has crossed arms and is turned away, labeled "slamming a book, turning away." Three question bubbles on the right offer possible feelings behind the behavior — hurt, embarrassed, and angry. A banner reads "We guess the feeling behind a behavior — then we CHECK. We never assume."
+    alt: "A detective-style diagram. On the left, a figure has crossed arms and is turned away, labeled \"slamming a book, turning away.\" Three question bubbles on the right offer possible feelings behind the behavior — hurt, embarrassed, and angry. A banner reads \"We guess the feeling behind a behavior — then we CHECK."
     kind: image
     source: original
 duration_minutes: 45

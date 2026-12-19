@@ -59,12 +59,7 @@ context_variants:
     note: Sit where something is happening — a drain, a tree, a wall in sun and shade — and sharpen a question about it on the spot
 assets:
   - path: assets/images/L.05.001.02-testable-question-ladder.svg
-    alt: >-
-      A three-rung ladder between a wonder and a testable question. The top card
-      reads "Why do the seedlings lean?" The rungs read "1 What could I change?",
-      "2 What could I measure?", and "3 What would I keep the same?" The bottom card
-      reads "Do seedlings lean towards light in five days?" Arrows join the parts, and
-      a caption says a testable question has more than one possible answer.
+    alt: "A three-rung ladder between a wonder and a testable question. The top card reads \"Why do the seedlings lean?\" The rungs read \"1 What could I change?\", \"2 What could I measure?\", and \"3 What would I keep the same?\" The bottom card reads \"Do seedlings lean towards light in five days?\""
     kind: image
     source: original
 duration_minutes: 50

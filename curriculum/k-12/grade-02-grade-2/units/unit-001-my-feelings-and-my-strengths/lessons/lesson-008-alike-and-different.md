@@ -52,7 +52,7 @@ context_variants:
     note: Pair learners of different ages to find one thing they share and one thing that is different, and talk about why both matter
 assets:
   - path: assets/images/L.02.001.08-alike-and-different.svg
-    alt: 'A Venn diagram with two overlapping circles labeled "just me" and "just my friend," with the overlap labeled "things we share." Around it, small example labels: a drum for "music I like," a book for "stories I love," a ball for "games I play," and a home for "where I live." A note at the bottom says what we share joins us, and what is different makes each of us special — both matter. Shapes and words, not color, carry the meaning.'
+    alt: "A Venn diagram with two overlapping circles labeled \"just me\" and \"just my friend,\" with the overlap labeled \"things we share.\" Around it, small example labels: a drum for \"music I like,\" a book for \"stories I love,\" a ball for \"games I play,\" and a home for \"where I live.\""
     kind: image
     source: original
 duration_minutes: 50

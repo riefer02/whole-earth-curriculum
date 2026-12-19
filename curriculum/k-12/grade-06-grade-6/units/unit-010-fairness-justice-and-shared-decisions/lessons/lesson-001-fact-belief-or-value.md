@@ -56,7 +56,7 @@ context_variants:
     note: Use three marked areas on the ground as the three columns; for each spoken statement, learners stand in the matching area and give their reason aloud
 assets:
   - path: assets/images/L.06.010.01-fact-belief-value.svg
-    alt: "A three-column sorting chart labeled 'fact,' 'belief,' and 'value.' Under fact, a magnifier icon and the statement 'a river floods every year' with the note 'can be checked with evidence.' Under belief, a thought-bubble icon and the statement 'there is life on other worlds' with the note 'held, but not provable now.' Under value, a heart icon and the statement 'people should be kind' with the note 'about what ought to be.' Icons, labels, and shapes carry the meaning, not color alone."
+    alt: "A three-column sorting chart labeled 'fact,' 'belief,' and 'value.' Under fact, a magnifier icon and the statement 'a river floods every year' with the note 'can be checked with evidence.' Under belief, a thought-bubble icon and the statement 'there is life on other worlds' with the note 'held, but not provable now.'"
     kind: image
     source: original
 duration_minutes: 45

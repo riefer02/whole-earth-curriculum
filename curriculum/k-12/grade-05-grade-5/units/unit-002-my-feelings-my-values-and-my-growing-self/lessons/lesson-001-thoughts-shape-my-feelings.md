@@ -54,7 +54,7 @@ context_variants:
     note: Draw three boxes on the ground and walk the chain, saying the event, thought, and feeling aloud at each stop
 assets:
   - path: assets/images/L.05.002.01-thoughts-shape-feelings.svg
-    alt: A two-row chart showing the same event leading to two different thoughts and two different feelings. Row one shows a rainy day, the thought "our game is ruined," and a worried face. Row two shows the same rainy day, the thought "the garden needs this," and a calm, smiling face. Labels read "event," "thought," and "feeling."
+    alt: "A two-row chart showing the same event leading to two different thoughts and two different feelings. Row one shows a rainy day, the thought \"our game is ruined,\" and a worried face. Row two shows the same rainy day, the thought \"the garden needs this,\" and a calm, smiling face."
     kind: image
     source: original
 duration_minutes: 45

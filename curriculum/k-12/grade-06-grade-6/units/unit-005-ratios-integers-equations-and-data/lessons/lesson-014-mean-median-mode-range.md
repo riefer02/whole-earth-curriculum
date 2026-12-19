@@ -57,7 +57,7 @@ context_variants:
     note: Use found objects (stones, leaves) to share evenly for the mean and line up for the median, then decide the best measure
 assets:
   - path: assets/images/L.06.005.14-mean-median-mode-range.svg
-    alt: 'A dot plot of the number of books read by a class in a month, with values 1, 2, 3, 4, 5, and 20. Most dots cluster at 2, 3, and 4, with one dot at 20 (an outlier). Vertical lines mark the mode (3), the median (3), and the mean (about 4.08), which the single large value pulls up. A bracket shows the range from 1 to 20. A caption reads "an outlier pulls the mean but not the median or mode." Labels, numbers, and position, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A dot plot of the number of books read by a class in a month, with values 1, 2, 3, 4, 5, and 20. Most dots cluster at 2, 3, and 4, with one dot at 20 (an outlier). Vertical lines mark the mode (3), the median (3), and the mean (about 4.08), which the single large value pulls up. A bracket shows the range from 1 to 20."
     kind: image
     source: original
 duration_minutes: 55

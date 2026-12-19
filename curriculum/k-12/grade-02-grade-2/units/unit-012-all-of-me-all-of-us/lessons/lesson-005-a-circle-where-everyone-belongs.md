@@ -52,7 +52,7 @@ context_variants:
     note: Learners ready to extend explain why belonging matters and what happens to a person left outside the circle
 assets:
   - path: assets/images/L.02.012.05-a-circle-where-everyone-belongs.svg
-    alt: "A circle of children holding hands around an open middle. The circle has a gap, and a child standing outside is being invited in — hands reach toward them with the word 'welcome.' Around the circle, labels name what makes a group welcoming: 'a smile,' 'a space,' and 'your name.' Children vary in skin tone, hair, and dress; one uses a wheelchair and one has a hearing aid. The closing line teaches that a welcoming group includes everyone, so everyone belongs."
+    alt: "A circle of children holding hands around an open middle. The circle has a gap, and a child standing outside is being invited in — hands reach toward them with the word 'welcome.' Around the circle, labels name what makes a group welcoming: 'a smile,' 'a space,' and 'your name.'"
     kind: image
     source: original
 duration_minutes: 45

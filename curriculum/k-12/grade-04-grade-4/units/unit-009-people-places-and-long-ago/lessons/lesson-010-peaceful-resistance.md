@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what did they do, and why did they choose peaceful ways?" rather than telling
 assets:
   - path: assets/images/L.04.009.10-peaceful-resistance.svg
-    alt: "Three panels show three peaceful movements. The first shows people welcoming soldiers with bread, labeled 'Parihaka, Aotearoa New Zealand.' The second shows people walking to the sea to make salt, labeled 'the Salt March, India.' The third shows people calmly refusing a pass, labeled 'the Defiance Campaign, South Africa.' Under all three a caption reads 'three peoples, three places, one choice — to resist without hurting.' Labels and shapes, not color, carry the meaning, so it prints in grayscale."
+    alt: "Three panels show three peaceful movements. The first shows people welcoming soldiers with bread, labeled 'Parihaka, Aotearoa New Zealand.' The second shows people walking to the sea to make salt, labeled 'the Salt March, India.'"
     kind: image
     source: original
 duration_minutes: 50

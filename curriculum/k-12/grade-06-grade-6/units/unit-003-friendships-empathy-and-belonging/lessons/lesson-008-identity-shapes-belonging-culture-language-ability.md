@@ -56,7 +56,7 @@ context_variants:
     note: Gather three found objects that stand for culture, language, and ability, place them in a circle, and talk through how each shapes belonging and is honored; no paper needed
 assets:
   - path: assets/images/L.06.003.08-identity-belonging.svg
-    alt: One circle contains four figures of varied skin tones. One holds a small drum, one holds a bowl of shared food, one has a speech bubble with two different scripts, and one is a wheelchair user with a hearing aid. A banner reads "culture, language, ability — all belong, and it is ordinary." Labels, not color alone, carry the meaning.
+    alt: "One circle contains four figures of varied skin tones. One holds a small drum, one holds a bowl of shared food, one has a speech bubble with two different scripts, and one is a wheelchair user with a hearing aid. A banner reads \"culture, language, ability — all belong, and it is ordinary.\""
     kind: image
     source: original
 duration_minutes: 45

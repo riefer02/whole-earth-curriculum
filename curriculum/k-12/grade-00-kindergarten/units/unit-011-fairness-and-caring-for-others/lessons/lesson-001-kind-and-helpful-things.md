@@ -46,7 +46,7 @@ context_variants:
     note: 'Find kind acts outdoors (watering a plant, moving a rock from a path, leaving a flower for a bee), then name each and say why it is good'
 assets:
   - path: assets/images/L.00.011.01-kind-and-helpful-things.svg
-    alt: A neighbor and a child lift one basket of fruit together. The child asks "Can I help?" and the neighbor answers "Thank you — that's kind!" The two people have different skin tones. The words and the act of two people carrying one basket carry the meaning, so the picture prints clearly in grayscale and shows that helping carry is one kind and helpful thing you can do.
+    alt: "A neighbor and a child lift one basket of fruit together. The child asks \"Can I help?\" and the neighbor answers \"Thank you — that's kind!\" The two people have different skin tones."
     kind: image
     source: original
 duration_minutes: 45

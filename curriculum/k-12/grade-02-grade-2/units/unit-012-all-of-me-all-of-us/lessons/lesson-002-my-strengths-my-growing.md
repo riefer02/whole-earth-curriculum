@@ -51,7 +51,7 @@ context_variants:
     note: Learners ready to extend add a "how I will grow it" line next to their growing edge
 assets:
   - path: assets/images/L.02.012.02-my-strengths-my-growing.svg
-    alt: "A two-sided page about one whole person. The left half, 'I am good at,' holds a shining star and three empty lines for a strength; the right half, 'I am still learning,' holds a small sprout in soil, three empty lines, and a badge that reads 'yet.' A dotted line runs down the middle, and the closing line teaches that 'not yet' is not a failure but the place where I am growing."
+    alt: "A two-sided page about one whole person. The left half, 'I am good at,' holds a shining star and three empty lines for a strength; the right half, 'I am still learning,' holds a small sprout in soil, three empty lines, and a badge that reads 'yet.'"
     kind: image
     source: original
 duration_minutes: 45

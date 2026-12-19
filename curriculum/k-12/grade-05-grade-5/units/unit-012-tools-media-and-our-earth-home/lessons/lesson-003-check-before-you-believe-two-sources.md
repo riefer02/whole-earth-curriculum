@@ -57,7 +57,7 @@ context_variants:
     note: Use a claim about the natural world you can partly observe (e.g., "ants follow trails"); check it against two remembered or spoken sources; no paper needed
 assets:
   - path: assets/images/L.05.012.03-check-before-you-believe.svg
-    alt: "A claim-check flow diagram. At the top, a box reads 'CLAIM: camels store water in their humps.' Two arrows lead down to two boxes: 'SOURCE 1 — a desert-animals book: the hump stores fat, not water' and 'SOURCE 2 — a wildlife website: the hump stores fat, used for energy.' Arrows from both lead to a band reading 'where they AGREE: the hump stores fat, not water,' and down to a verdict box reading 'VERDICT: the claim is likely FALSE — two sources agree it is fat.' A bottom note reads 'one source is a start; two sources that agree are stronger.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A claim-check flow diagram. At the top, a box reads 'CLAIM: camels store water in their humps.' Two arrows lead down to two boxes: 'SOURCE 1 — a desert-animals book: the hump stores fat, not water' and 'SOURCE 2 — a wildlife website: the hump stores fat, used for energy.'"
     kind: image
     source: original
 duration_minutes: 50

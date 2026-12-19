@@ -53,7 +53,7 @@ context_variants:
     note: Say the choking steps and the emergency-call script aloud; name the nearest adult and the local emergency number — no paper needed
 assets:
   - path: assets/images/L.07.008.06-first-aid-choking-getting-help.svg
-    alt: "Two panels. Left, Choking — act fast: a figure with hands at the throat (the universal sign), and steps 1 recognize the sign, 2 call for emergency help and get an adult, 3 if trained give back blows then abdominal thrusts. Right, When you call for help, say: your name, where you are, what happened, plus learn your country's emergency number."
+    alt: "Two panels. Left, Choking — act fast: a figure with hands at the throat (the universal sign), and steps 1 recognize the sign, 2 call for emergency help and get an adult, 3 if trained give back blows then abdominal thrusts."
     kind: image
     source: original
 duration_minutes: 50

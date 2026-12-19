@@ -56,7 +56,7 @@ context_variants:
     note: Learners who finish the chart early coach peers by asking "what does this child eat? where do they sleep?" rather than telling
 assets:
   - path: assets/images/L.02.009.03-another-childs-day.svg
-    alt: "Four simple cards show a day in another child's life. Card one shows a bowl of food (food). Card two shows a small home (home). Card three shows a child helping carry a basket (work). Card four shows a child playing with a ball (play). The labels food, home, work, and play, plus the shapes, carry the meaning so it prints in grayscale, and the picture shows that children everywhere eat, sleep, help, and play."
+    alt: "Four simple cards show a day in another child's life. Card one shows a bowl of food (food). Card two shows a small home (home). Card three shows a child helping carry a basket (work). Card four shows a child playing with a ball (play)."
     kind: image
     source: original
 duration_minutes: 50

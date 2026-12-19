@@ -59,7 +59,7 @@ context_variants:
     note: Use the two ground circles to sort spoken scenes, then name one way the group can honor everyone's dignity today; no paper needed
 assets:
   - path: assets/images/L.05.010.09-fairness-and-dignity.svg
-    alt: "A two-panel poster titled 'Fairness and dignity: honored or denied.' The left panel, 'dignity honored,' shows a table where several people sit together sharing food, with a figure in a wheelchair included, and the note 'everyone has a place, a name, and a share.' The right panel, 'dignity denied,' shows a figure shut out of a doorway while others sit inside, with the note 'some are kept out, paid less, or treated as less.' A caption reads 'Fairness means equal respect and a fair chance; dignity means being treated as a person of worth.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-panel poster titled 'Fairness and dignity: honored or denied.' The left panel, 'dignity honored,' shows a table where several people sit together sharing food, with a figure in a wheelchair included, and the note 'everyone has a place, a name, and a share.'"
     kind: image
     source: original
 duration_minutes: 50

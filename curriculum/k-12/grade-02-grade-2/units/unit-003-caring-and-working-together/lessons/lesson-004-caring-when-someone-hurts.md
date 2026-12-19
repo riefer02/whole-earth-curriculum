@@ -53,7 +53,7 @@ context_variants:
     note: Pair learners so one models the caring sentence and the other repeats it back
 assets:
   - path: assets/images/L.02.003.04-caring-when-someone-hurts.svg
-    alt: Three panels show caring in three moments. First, a child crying while a friend sits close and asks "Are you okay?" Second, two children playing while a third stands alone, and one player turns and says "Come join us." Third, a child with a scraped knee while a friend offers a bandage and a hand. A strip below reads "notice, ask, stay, include." The written words carry the meaning, not color, so the picture prints clearly in grayscale.
+    alt: "Three panels show caring in three moments. First, a child crying while a friend sits close and asks \"Are you okay?\" Second, two children playing while a third stands alone, and one player turns and says \"Come join us.\" Third, a child with a scraped knee while a friend offers a bandage and a hand."
     kind: image
     source: original
 duration_minutes: 45

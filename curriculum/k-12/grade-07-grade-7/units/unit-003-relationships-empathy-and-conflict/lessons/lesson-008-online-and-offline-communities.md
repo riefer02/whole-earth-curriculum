@@ -57,7 +57,7 @@ context_variants:
     note: Use string stretched between learners standing apart to feel an online network's reach, then discuss what is gained and lost; no paper needed
 assets:
   - path: assets/images/L.07.003.08-online-and-offline-communities.svg
-    alt: "Two panels. Offline: five figures sit in a circle around a small fire, labeled 'face to face — body, voice, and one shared place'. Online: five dots connected by lines to a central screen, labeled 'across distance — words and images, no body cues'. Below, a note bar lists what differs: offline is local and immediate, online is large, far, and can last."
+    alt: "Two panels. Offline: five figures sit in a circle around a small fire, labeled 'face to face — body, voice, and one shared place'. Online: five dots connected by lines to a central screen, labeled 'across distance — words and images, no body cues'."
     kind: image
     source: original
 duration_minutes: 50

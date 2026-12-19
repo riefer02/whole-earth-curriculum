@@ -52,7 +52,7 @@ context_variants:
     note: Learners ready to extend explain why their role matters to the whole community, not just themselves
 assets:
   - path: assets/images/L.04.012.04-a-role-i-can-play.svg
-    alt: "A class and neighborhood roles scene. A row of children each hold a labeled role badge: 'water helper,' 'reading buddy,' 'greeter,' 'recycler,' and 'neighbor helper.' One child waters a plant, one reads with a smaller child, one greets a newcomer with a wave, and one carries a bag for an older neighbor. A circle in the corner reads 'each role helps us all.' People vary in skin tone, dress, and one child wears a hearing aid."
+    alt: "A class and neighborhood roles scene. A row of children each hold a labeled role badge: 'water helper,' 'reading buddy,' 'greeter,' 'recycler,' and 'neighbor helper.' One child waters a plant, one reads with a smaller child, one greets a newcomer with a wave, and one carries a bag for an older neighbor."
     kind: image
     source: original
 duration_minutes: 50

@@ -55,7 +55,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what is this place like? how do people live there?" rather than telling
 assets:
   - path: assets/images/L.02.009.06-adapting-to-environment.svg
-    alt: "Three panels show how people adapt to very different environments. The desert panel shows a tent and a person in a light robe under a hot sun. The coast panel shows a house on stilts near the water with a canoe. The cold region panel shows a snow house and a person in warm clothing with a sun low in the sky. Labels name each environment, and the shapes and labels, not color, carry the meaning so it prints in grayscale."
+    alt: "Three panels show how people adapt to very different environments. The desert panel shows a tent and a person in a light robe under a hot sun. The coast panel shows a house on stilts near the water with a canoe. The cold region panel shows a snow house and a person in warm clothing with a sun low in the sky."
     kind: image
     source: original
 duration_minutes: 50

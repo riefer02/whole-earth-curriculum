@@ -55,7 +55,7 @@ context_variants:
     note: Observe two things that move together outdoors (shade and cooler ground; wind and moving leaves) and ask whether a third thing causes both; no paper needed
 assets:
   - path: assets/images/L.07.006.01-correlation-not-causation.svg
-    alt: 'A diagram titled "Correlation Is Not Causation." The top shows two rising lines — "ice cream sales" and "drownings" — labeled "they move together." The bottom shows a third-variable model: a box "Hot summer weather" with arrows down to "Ice cream sales rise" and "Drownings rise," and a dashed line between those two labeled "correlation, not causation."'
+    alt: "A diagram titled \"Correlation Is Not Causation.\" The top shows two rising lines — \"ice cream sales\" and \"drownings\" — labeled \"they move together.\" The bottom shows a third-variable model: a box \"Hot summer weather\" with arrows down to \"Ice cream sales rise\" and \"Drownings rise,\" and a dashed line between those two…"
     kind: image
     source: original
 duration_minutes: 50

@@ -49,7 +49,7 @@ context_variants:
     note: Name a plant, animal, or word in your place that came from elsewhere, and say how it got there
 assets:
   - path: assets/images/L.12.009.10-how-migration-shaped-the-human-story.svg
-    alt: "A central circle labeled 'migration shaped the human story,' with three arrows pointing in, each labeled one kind of effect: 'spread crops, animals, and technologies,' 'mixed languages, ideas, and beliefs,' and 'carried dignity and trauma.' Below, a line reads 'spread and loss, together.' Labels carry the meaning, so it prints in grayscale."
+    alt: "A central circle labeled 'migration shaped the human story,' with three arrows pointing in, each labeled one kind of effect: 'spread crops, animals, and technologies,' 'mixed languages, ideas, and beliefs,' and 'carried dignity and trauma.' Below, a line reads 'spread and loss, together.'"
     kind: image
     source: original
 duration_minutes: 55

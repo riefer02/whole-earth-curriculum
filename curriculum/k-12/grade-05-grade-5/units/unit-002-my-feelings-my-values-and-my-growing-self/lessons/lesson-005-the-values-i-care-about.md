@@ -55,7 +55,7 @@ context_variants:
     note: Use a line on the ground as a 'cares a lot / cares a little' scale and step to a spot for each value named aloud; no paper needed
 assets:
   - path: assets/images/L.05.002.05-values-cards.svg
-    alt: Three value cards side by side. The first shows a balanced set of scales and the label "fairness." The second shows an open, honest hand with a small mirror and the label "honesty." The third shows two hands passing a bowl of food to another and the label "kindness." Each card uses a distinct symbol plus a label so it prints clearly in grayscale.
+    alt: "Three value cards side by side. The first shows a balanced set of scales and the label \"fairness.\" The second shows an open, honest hand with a small mirror and the label \"honesty.\" The third shows two hands passing a bowl of food to another and the label \"kindness.\" Each card uses a distinct symbol plus a label, ."
     kind: image
     source: original
 duration_minutes: 45

@@ -56,7 +56,7 @@ context_variants:
     note: Use a chalk grid on the ground and walk to points, counting steps along each axis to reach the ordered pair
 assets:
   - path: assets/images/L.05.006.07-plotting-points-relationships.svg
-    alt: 'A first-quadrant coordinate grid numbered 0 to 6 on the x-axis and y-axis. Points (1,2), (2,4), and (3,6) are plotted as filled dots and connected by a dashed line, with each point labeled. A caption reads "as x goes up by 1, y goes up by 2 — the relationship y = 2x," showing a doubling pattern. Axes are labeled x-axis and y-axis and the origin is marked 0. Labels and coordinates, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A first-quadrant coordinate grid numbered 0 to 6 on the x-axis and y-axis. Points (1,2), (2,4), and (3,6) are plotted as filled dots and connected by a dashed line, with each point labeled. A caption reads \"as x goes up by 1, y goes up by 2 — the relationship y = 2x,\" showing a doubling pattern."
     kind: image
     source: original
 duration_minutes: 50

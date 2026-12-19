@@ -58,7 +58,7 @@ context_variants:
     note: Sort and tally natural objects (leaves, seeds, stones) into a table drawn on the ground; name the variable each column holds
 assets:
   - path: assets/images/L.06.006.01-data-tables.svg
-    alt: "A diagram showing how raw observations become an organized table. On the left, a scattered pile of tally marks and scribbled counts labeled 'messy observations.' An arrow points right to a neat table with three columns and a header row labeled 'cloth type,' 'drops absorbed,' and 'tally.' Below the table, a caption reads: a table lines up every observation under a clear header, so the pattern is easy to read. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram showing how raw observations become an organized table. On the left, a scattered pile of tally marks and scribbled counts labeled 'messy observations.' An arrow points right to a neat table with three columns and a header row labeled 'cloth type,' 'drops absorbed,' and 'tally.'"
     kind: image
     source: original
 duration_minutes: 50

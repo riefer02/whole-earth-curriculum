@@ -58,7 +58,7 @@ context_variants:
     note: Find real rocks, sand, and soil outdoors and decide where each sits in the cycle and what process likely made it
 assets:
   - path: assets/images/L.06.006.11-rock-cycle.svg
-    alt: "A circular diagram of the rock cycle. At the top, a volcano releases magma labeled 'magma,' which cools into an igneous rock labeled 'igneous — made by cooling.' An arrow leads to 'weathering and erosion' which breaks rock into grains labeled 'sediment,' pressing into a layered rock labeled 'sedimentary — made by pressing layers.' Heat and pressure turn this into a folded rock labeled 'metamorphic — changed by heat and pressure,' which then melts back into magma, completing the loop. A caption reads: Earth's rock is recycled — broken down and made again, over and over. Labels, arrows, and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A circular diagram of the rock cycle. At the top, a volcano releases magma labeled 'magma,' which cools into an igneous rock labeled 'igneous — made by cooling.' An arrow leads to 'weathering and erosion' which breaks rock into grains labeled 'sediment,' pressing into a layered rock labeled…"
     kind: image
     source: original
 duration_minutes: 50

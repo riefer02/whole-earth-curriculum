@@ -58,7 +58,7 @@ context_variants:
     note: Drop stones, seeds, and leaves from a height outdoors and observe; discuss why "down" is the same direction everywhere
 assets:
   - path: assets/images/L.05.007.06-gravity-at-a-distance.svg
-    alt: "A gravity diagram. A large circle labeled Earth sits in the lower center, with arrows at several points on its surface pointing straight toward the Earth's center, labeled 'gravity pulls toward Earth's center.' A person and a tree stand on the surface. A dropped ball above the Earth has an arrow pointing down toward the center. In the upper corner, the Moon is shown with a curved orbit path around the Earth and a weaker arrow labeled 'gravity also pulls on the Moon.' A caption reads: gravity is a pull that acts at a distance, with no touching. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A gravity diagram. A large circle labeled Earth sits in the lower center, with arrows at several points on its surface pointing straight toward the Earth's center, labeled 'gravity pulls toward Earth's center.' A person and a tree stand on the surface."
     kind: image
     source: original
 duration_minutes: 50

@@ -57,7 +57,7 @@ context_variants:
     note: Compare a real local shelter (a lean-to, a shade, a nest) to the house cards, discussing how each answers its own climate
 assets:
   - path: assets/images/L.05.008.10-houses-for-climates.svg
-    alt: A four-panel comparison titled "The environment shapes design." The left panel, labeled "igloo — Arctic cold," shows a dome of snow blocks with the note "snow blocks — dome sheds wind, packed snow holds warmth." The second panel, labeled "yurt (ger) — open steppe," shows a round tent with a felt covering and the note "felt from sheep wool on a wooden lattice — portable for herders." The third panel, labeled "stilt house — floodplain," shows a wooden house raised on posts above water with the note "wood on stilts — lifted above the flood." The right panel, labeled "adobe house — dry heat," shows a flat-roofed house with thick walls and the note "thick mud-brick walls — cool inside the heat." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A four-panel comparison titled \"The environment shapes design.\" The left panel, labeled \"igloo — Arctic cold,\" shows a dome of snow blocks with the note \"snow blocks — dome sheds wind, packed snow holds warmth.\""
     kind: image
     source: original
 duration_minutes: 55

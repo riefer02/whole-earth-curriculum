@@ -56,7 +56,7 @@ context_variants:
     note: In pairs, mime a feeling in a scene, let the partner guess, then check with words — swapping roles so every learner asks and answers; no paper needed
 assets:
   - path: assets/images/L.05.004.06-check-my-guess.svg
-    alt: 'A two-part panel. On the left, a child''s face is drawn with a frown and crossed arms, but a thought bubble above reads "I didn''t sleep and my head hurts" — labeled "what I see" above and "what might be true inside" inside the bubble. On the right, the same two children are talking, and a speech bubble reads "I thought you might be angry, but I want to check — how are you really doing?" labeled "check with them." Labels, arrows, and the thought bubble, not color alone, carry the meaning.'
+    alt: "A two-part panel. On the left, a child's face is drawn with a frown and crossed arms, but a thought bubble above reads \"I didn't sleep and my head hurts\" — labeled \"what I see\" above and \"what might be true inside\" inside the bubble."
     kind: image
     source: original
 duration_minutes: 45

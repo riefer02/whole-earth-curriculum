@@ -55,7 +55,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what came before this? what changed? what stayed the same?" rather than telling
 assets:
   - path: assets/images/L.02.009.09-community-timeline.svg
-    alt: "A simple timeline sheet with a 'long ago' end on the left and a 'now' end on the right. Along the line are three event spots in order, and beside one of them a small two-column 'changed' and 'stayed the same' mark. The labels and the left-to-right arrow, not color, carry the meaning so it prints in grayscale, and it shows how a timeline and a then-and-now comparison fit together."
+    alt: "A simple timeline sheet with a 'long ago' end on the left and a 'now' end on the right. Along the line are three event spots in order, and beside one of them a small two-column 'changed' and 'stayed the same' mark."
     kind: image
     source: original
 duration_minutes: 50

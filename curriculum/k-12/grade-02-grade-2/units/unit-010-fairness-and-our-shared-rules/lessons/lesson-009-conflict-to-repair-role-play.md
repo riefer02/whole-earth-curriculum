@@ -52,7 +52,7 @@ context_variants:
     note: Older learners play the helper; younger learners play the two sides and try each step
 assets:
   - path: assets/images/L.02.010.09-conflict-to-repair-role-play.svg
-    alt: "A three-step strip shows the whole path from conflict to repair. Step 1, conflict: two children pull the same ball and frown. Step 2, peaceful solve: the two face each other and take turns with the ball. Step 3, real apology: one child says 'I am sorry' and both smile, with a caption 'fix the harm.' Numbered labels and the actions, not color, carry the meaning."
+    alt: "A three-step strip shows the whole path from conflict to repair. Step 1, conflict: two children pull the same ball and frown. Step 2, peaceful solve: the two face each other and take turns with the ball. Step 3, real apology: one child says 'I am sorry' and both smile, with a caption 'fix the harm.' Numbered."
     kind: image
     source: original
 duration_minutes: 45

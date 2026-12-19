@@ -55,7 +55,7 @@ context_variants:
     note: Discuss aloud in a circle, using the chart drawn in the dirt or simply spoken and remembered
 assets:
   - path: assets/images/L.09.010.05-contraception-and-protection.svg
-    alt: A simple chart comparing how the main approaches work — barrier methods like condoms (which also reduce infections), hormonal methods, the IUD, and emergency contraception — with the reminder that condoms are the only method that helps protect against both pregnancy and many infections, and that testing and honest communication matter too
+    alt: "A simple chart comparing how the main approaches work — barrier methods like condoms (which also reduce infections), hormonal methods, the IUD, and emergency contraception — with the reminder that condoms are the only method that helps protect against both pregnancy and many infections…"
     kind: image
     source: original
 duration_minutes: 50

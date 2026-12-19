@@ -55,7 +55,7 @@ context_variants:
     note: Use two lines or stones on the ground as two "choices"; step to the choice a character would make and say the value that guided it
 assets:
   - path: assets/images/L.05.011.01-values-shape-choices.svg
-    alt: 'A two-panel diagram. In both panels two children face the same situation, one extra bowl of food on a table. The top child holds a heart labeled "kindness" and passes the bowl; the bottom child holds a heart labeled "look out for myself" and pulls the bowl away. An arrow flows from each heart to each choice, and a caption reads "same situation, different values, different choices." Labels, arrows, and shapes carry the meaning, not color alone.'
+    alt: "A two-panel diagram. In both panels two children face the same situation, one extra bowl of food on a table. The top child holds a heart labeled \"kindness\" and passes the bowl; the bottom child holds a heart labeled \"look out for myself\" and pulls the bowl away."
     kind: image
     source: original
 duration_minutes: 45

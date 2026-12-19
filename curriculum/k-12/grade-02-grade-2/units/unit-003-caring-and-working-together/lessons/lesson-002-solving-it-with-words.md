@@ -53,7 +53,7 @@ context_variants:
     note: Pair learners so each pair has one who can model the sentence and one who repeats it
 assets:
   - path: assets/images/L.02.003.02-solving-it-with-words.svg
-    alt: A strip shows two children reaching for the same red ball, then a speech bubble from one child reading "Can I have a turn next?" Below, four numbered squares show the solving steps — one, stop and breathe; two, use words; three, listen; four, make a plan. The words and numbers carry the meaning, not color, so the picture prints clearly in grayscale.
+    alt: "A strip shows two children reaching for the same red ball, then a speech bubble from one child reading \"Can I have a turn next?\" Below, four numbered squares show the solving steps — one, stop and breathe; two, use words; three, listen; four, make a plan."
     kind: image
     source: original
 duration_minutes: 45

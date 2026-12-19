@@ -55,12 +55,7 @@ context_variants:
     note: Use feet on the ground and hands on knees, or tap two stones together, to make a rhythm in the open air
 assets:
   - path: assets/images/L.00.007.04-singing-and-clapping.svg
-    alt: >-
-      Two hands, one light and one deep brown, clap together with motion lines.
-      Below, three numbered beat markers show a clap-clap-pat pattern, and a hand
-      rests on a drum labeled "feel the beat". Teaches that rhythm is made with the
-      body and that a beat can be seen and felt, not only heard; labels and numbers
-      carry the meaning, so it prints clearly in grayscale.
+    alt: "Two hands, one light and one deep brown, clap together with motion lines. Below, three numbered beat markers show a clap-clap-pat pattern, and a hand rests on a drum labeled \"feel the beat\". Teaches that rhythm is made with the body and that a beat can be seen and felt, not only heard."
     kind: image
     source: original
 duration_minutes: 45

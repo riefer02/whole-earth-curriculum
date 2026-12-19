@@ -56,7 +56,7 @@ context_variants:
     note: Mark two points on a chalk grid on the ground and pace the distance along the grid lines, counting steps
 assets:
   - path: assets/images/L.05.006.09-location-distance.svg
-    alt: 'A first-quadrant coordinate grid with two distance examples. First, two points (1,2) and (4,2) are plotted on the same horizontal line, and the 3-unit horizontal distance between them is marked and labeled 3 units. Second, two points (3,1) and (3,5) are plotted on the same vertical line, and the 4-unit vertical distance is marked and labeled 4 units. Labels and counts, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A first-quadrant coordinate grid with two distance examples. First, two points (1,2) and (4,2) are plotted on the same horizontal line, and the 3-unit horizontal distance between them is marked and labeled 3 units."
     kind: image
     source: original
 duration_minutes: 50

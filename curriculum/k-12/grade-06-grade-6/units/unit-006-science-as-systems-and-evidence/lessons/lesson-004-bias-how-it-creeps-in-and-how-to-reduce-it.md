@@ -58,7 +58,7 @@ context_variants:
     note: Compare two ways to count plants or insects — checking only the path edge versus stepping to random spots; discuss which is fairer
 assets:
   - path: assets/images/L.06.006.04-bias-and-how-to-reduce-it.svg
-    alt: "A diagram contrasting biased and fair sampling. On the left, a garden bed is shown with many plants; a dashed circle encloses only the plants nearest the path, and a caption reads 'selection bias: only the sunniest, easiest plants were measured.' On the right, the same garden shows several small circles scattered at random spots across the whole bed, labeled 'random sample: spots chosen without a pattern, so no corner is favored.' Below, a panel shows a person reading a ruler while peeking at a label, labeled 'observer bias: the reader leans toward the answer they expect,' with a crossed-out version labeled 'blind measurement: the reader does not know which sample is which.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram contrasting biased and fair sampling. On the left, a garden bed is shown with many plants; a dashed circle encloses only the plants nearest the path, and a caption reads 'selection bias: only the sunniest, easiest plants were measured.'"
     kind: image
     source: original
 duration_minutes: 50

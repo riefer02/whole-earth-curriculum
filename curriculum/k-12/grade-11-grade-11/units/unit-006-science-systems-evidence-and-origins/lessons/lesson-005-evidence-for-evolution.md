@@ -52,7 +52,7 @@ context_variants:
     note: Find real variation outdoors — leaf sizes, seed shapes — and name the rule (heat, drought, grazing) that might sort them
 assets:
   - path: assets/images/L.11.006.05-natural-selection.svg
-    alt: A three-panel diagram of natural selection. Panel one shows a population with varied traits (small, medium, and large forms). Panel two shows an environmental pressure (only some survive, e.g., larger forms reach food). Panel three shows the next generation shifted toward the surviving forms. Arrows connect the panels and labels note variation, inheritance, and selection.
+    alt: "A three-panel diagram of natural selection. Panel one shows a population with varied traits (small, medium, and large forms). Panel two shows an environmental pressure (only some survive, e.g., larger forms reach food). Panel three shows the next generation shifted toward the surviving forms."
     kind: image
     source: original
 duration_minutes: 55

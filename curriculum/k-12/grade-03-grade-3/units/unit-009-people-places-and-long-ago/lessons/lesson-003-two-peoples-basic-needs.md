@@ -60,7 +60,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what is this place like? how does that shape the food?" rather than telling
 assets:
   - path: assets/images/L.03.009.03-two-peoples-basic-needs.svg
-    alt: "Two panels compare how two peoples meet the same needs in different places. The Arctic panel shows a warm parka, a snow house, and a fish, labeled clothing, shelter, and food. The desert panel shows a light robe, a tent, and dates with a milk bowl, labeled the same three needs. The place shapes each choice, and labels and shapes, not color, carry the meaning so it prints in grayscale."
+    alt: "Two panels compare how two peoples meet the same needs in different places. The Arctic panel shows a warm parka, a snow house, and a fish, labeled clothing, shelter, and food. The desert panel shows a light robe, a tent, and dates with a milk bowl, labeled the same three needs. The place."
     kind: image
     source: original
 duration_minutes: 50

@@ -55,7 +55,7 @@ context_variants:
     note: Use real outdoor amounts — distances walked, water collected, gathered produce — and convert to compare or combine them
 assets:
   - path: assets/images/L.05.006.14-conversions-real-problems.svg
-    alt: 'A real-problem conversion diagram. Top left shows two bottles labeled 500 mL and 250 mL, and a note that together they make 750 mL, which is 0.75 L. Top right shows a walking route labeled 1.5 km, converted to 1500 m. Bottom shows a grain bag labeled 1 kg and a smaller 250 g bag, noting the large bag is 4 times the small one, since 1000 g divided by 250 g equals 4. Labels and numbers, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A real-problem conversion diagram. Top left shows two bottles labeled 500 mL and 250 mL, and a note that together they make 750 mL, which is 0.75 L. Top right shows a walking route labeled 1.5 km, converted to 1500 m."
     kind: image
     source: original
 duration_minutes: 50

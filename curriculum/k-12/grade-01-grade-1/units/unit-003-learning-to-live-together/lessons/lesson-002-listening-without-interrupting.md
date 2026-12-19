@@ -50,7 +50,7 @@ context_variants:
     note: An older learner reads or tells a short story while a younger learner practices a listening body, then they swap
 assets:
   - path: assets/images/L.01.003.02-listening-body.svg
-    alt: Two children face each other — a speaker holds a listening stone and speaks, while a listener wearing a hearing aid turns their body toward them, keeps their mouth closed, and holds a bursting thought by tapping their knee. Three insets show respectful ways to listen — eyes looking down or to the side, watching face and hands, and hands free to sign or tap — teaching that listening is attention, not eye contact.
+    alt: "Two children face each other — a speaker holds a listening stone and speaks, while a listener wearing a hearing aid turns their body toward them, keeps their mouth closed, and holds a bursting thought by tapping their knee."
     kind: image
     source: original
 duration_minutes: 45

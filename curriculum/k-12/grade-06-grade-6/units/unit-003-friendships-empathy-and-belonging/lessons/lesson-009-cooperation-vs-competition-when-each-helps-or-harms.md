@@ -56,7 +56,7 @@ context_variants:
     note: Do a real shared task (lift or build together) and a real fair race, then discuss which mode each needed and when each helps or harms; no paper needed
 assets:
   - path: assets/images/L.06.003.09-cooperation-vs-competition.svg
-    alt: Two panels. The left panel, labeled "cooperation," shows several figures of varied skin tones rowing one boat together, with a caption "helps when the goal is shared." The right panel, labeled "competition," shows two figures racing toward one finish line, with a caption "helps when it is fair play — harms when winning is all." Labels and captions, not color alone, carry the meaning.
+    alt: "Two panels. The left panel, labeled \"cooperation,\" shows several figures of varied skin tones rowing one boat together, with a caption \"helps when the goal is shared.\" The right panel, labeled \"competition,\" shows two figures racing toward one finish line…"
     kind: image
     source: original
 duration_minutes: 45

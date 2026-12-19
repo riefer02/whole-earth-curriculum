@@ -52,7 +52,7 @@ context_variants:
     note: Learners ready to extend name a rule that is fair for most but not all, and how to fix it so everyone is included
 assets:
   - path: assets/images/L.03.012.05-rules-and-routines.svg
-    alt: "Two side-by-side scenes of the same classroom. On the left, labeled 'without a routine,' children crowd and push at one water cup while one child is left out. On the right, labeled 'with a routine,' the same children form an orderly line and each takes a turn, so everyone gets a drink. Labels name what a routine does — take turns, share, listen. One child uses a wheelchair in the fair scene."
+    alt: "Two side-by-side scenes of the same classroom. On the left, labeled 'without a routine,' children crowd and push at one water cup while one child is left out. On the right, labeled 'with a routine,' the same children form an orderly line and each takes a turn, so everyone gets a drink."
     kind: image
     source: original
 duration_minutes: 50

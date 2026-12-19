@@ -56,7 +56,7 @@ context_variants:
     note: Complete a natural-materials artwork (leaf mosaic, sand drawing, stone pattern), following the plan and adjusting to what nature provides
 assets:
   - path: assets/images/L.05.008.02-from-plan-to-artwork.svg
-    alt: A three-panel sequence titled "From plan to finished artwork." The left panel, labeled "plan," shows a small pencil sketch on a page with the word "idea." The middle panel, labeled "make," shows hands with a pencil and paper, mid-work, with the words "follow my plan, adjust as I go." The right panel, labeled "complete," shows a finished framed picture with a title label reading "my finished artwork." Arrows point from plan to make to complete. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A three-panel sequence titled \"From plan to finished artwork.\" The left panel, labeled \"plan,\" shows a small pencil sketch on a page with the word \"idea.\" The middle panel, labeled \"make,\" shows hands with a pencil and paper, mid-work, with the words \"follow my plan, adjust as I go.\""
     kind: image
     source: original
 duration_minutes: 55

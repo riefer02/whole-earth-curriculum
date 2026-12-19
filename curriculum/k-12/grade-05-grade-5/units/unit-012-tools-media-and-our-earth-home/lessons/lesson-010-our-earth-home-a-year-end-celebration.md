@@ -69,7 +69,7 @@ context_variants:
     note: Lay the artifacts on a cloth on the ground as a "story path," walk it together, and each learner names one connection and one steward action aloud; no poster needed
 assets:
   - path: assets/images/L.05.012.10-earth-home-celebration.svg
-    alt: "A celebration web diagram for a year-end capstone. A central circle reads 'Our Earth Home.' Three petals surround it, reading 'the whole person,' 'the caring community,' and 'the living Earth.' Eight small thread boxes around the outside read: 'tools change our days,' 'two places, one tool,' 'check before you believe,' 'fair reporting,' 'water's cycle,' 'all connected,' 'pollution and action,' and 'use it so it lasts.' At the bottom, three diverse figures hold hands beside the note 'and we look ahead to Grade 6.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A celebration web diagram for a year-end capstone. A central circle reads 'Our Earth Home.' Three petals surround it, reading 'the whole person,' 'the caring community,' and 'the living Earth.' Eight small thread boxes around the outside read…"
     kind: image
     source: original
 duration_minutes: 60

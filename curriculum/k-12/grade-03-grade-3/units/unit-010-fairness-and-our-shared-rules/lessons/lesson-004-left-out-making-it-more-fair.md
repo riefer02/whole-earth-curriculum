@@ -53,7 +53,7 @@ context_variants:
     note: Learners who need more support use two clear cards (not invited, always last); learners ready for more propose two different changes and compare which is fairer
 assets:
   - path: assets/images/L.03.010.04-left-out-making-it-more-fair.svg
-    alt: "Two panels show noticing and then changing. Left, labeled 'left out': three children play a ball game while a fourth child sits apart looking down, with a caption 'not invited.' Right, labeled 'more fair': the same four children now play together in a circle, all smiling, with a caption 'everyone is included.' A small arrow between the panels is labeled 'notice, then change.' Faces, the two scenes, and labels, not color, carry the meaning."
+    alt: "Two panels show noticing and then changing. Left, labeled 'left out': three children play a ball game while a fourth child sits apart looking down, with a caption 'not invited.' Right, labeled 'more fair': the same four children now play together in a circle, all smiling, with a caption 'everyone is included.'"
     kind: image
     source: original
 duration_minutes: 45

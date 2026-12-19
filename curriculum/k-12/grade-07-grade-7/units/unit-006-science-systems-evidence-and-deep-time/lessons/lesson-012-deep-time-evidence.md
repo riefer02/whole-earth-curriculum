@@ -56,7 +56,7 @@ context_variants:
     note: Find a real exposure of soil or rock layers outdoors and read it bottom (oldest) to top (youngest); note any change in color or texture
 assets:
   - path: assets/images/L.07.006.12-deep-time-evidence.svg
-    alt: 'A diagram titled "Reading Deep Time." Left: a stack of rock layers labeled youngest (top) to oldest (bottom) with a fossil in the deepest layer. Middle: an ice core column with horizontal bands labeled "each band = one year of snowfall." Right: a geologic time bar from "Earth forms" (4.6 billion years ago) to "today," with ticks for first life, first fish, and dinosaurs. A caption reads "older is deeper — and much older than a lifetime."'
+    alt: "A diagram titled \"Reading Deep Time.\" Left: a stack of rock layers labeled youngest (top) to oldest (bottom) with a fossil in the deepest layer. Middle: an ice core column with horizontal bands labeled \"each band = one year of snowfall.\""
     kind: image
     source: original
 duration_minutes: 50

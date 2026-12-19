@@ -56,7 +56,7 @@ context_variants:
     note: Draw the four boxes on the ground and place stones or marks for each food and drink, then describe the day aloud to a partner
 assets:
   - path: assets/images/L.06.008.03-day-of-food-drink.svg
-    alt: A worksheet-style diagram titled "my day of food and drink." Four boxes labeled "morning," "midday," "afternoon," and "evening," plus a row labeled "drinks." Inside are example foods from several regions — rice and beans, flatbread and vegetables, fruit, soup, nuts, and a cup of water — drawn simply, with space to add your own. A caption reads "Record what you actually eat and drink — with curiosity, never judgment." Labels, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A worksheet-style diagram titled \"my day of food and drink.\" Four boxes labeled \"morning,\" \"midday,\" \"afternoon,\" and \"evening,\" plus a row labeled \"drinks.\" Inside are example foods from several regions — rice and beans, flatbread and vegetables, fruit, soup, nuts, and a cup of water — drawn simply…"
     kind: image
     source: original
 duration_minutes: 45

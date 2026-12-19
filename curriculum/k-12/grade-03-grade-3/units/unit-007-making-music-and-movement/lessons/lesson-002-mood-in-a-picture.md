@@ -53,13 +53,7 @@ context_variants:
     note: Read the mood of the sky, the trees, or the light, and point to what makes it feel that way, then draw a mood in the dirt
 assets:
   - path: assets/images/L.03.007.02-mood-in-a-picture.svg
-    alt: >-
-      Two framed pictures side by side. The left picture is labeled "calm" and shows
-      smooth, soft, curving lines. The right picture is labeled "wild" and shows
-      sharp, dark, zigzag lines. Two arrows point to the soft curves (labeled "smooth
-      line") and the sharp zigzags (labeled "sharp line") to show the picture clues
-      that create each mood. Labels and line quality carry all meaning, so the picture
-      prints clearly in grayscale.
+    alt: "Two framed pictures side by side. The left picture is labeled \"calm\" and shows smooth, soft, curving lines. The right picture is labeled \"wild\" and shows sharp, dark, zigzag lines. Two arrows point to the soft curves (labeled \"smooth line\") and the sharp zigzags (labeled \"sharp line\") to show the picture clues that…"
     kind: image
     source: original
 duration_minutes: 45

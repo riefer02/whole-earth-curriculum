@@ -57,7 +57,7 @@ context_variants:
     note: Learners who need more support fill a sentence frame ("In the ___, the rule is ___, so that ___"); learners ready for more propose two rules and compare their reasons
 assets:
   - path: assets/images/L.03.010.06-proposing-a-rule-with-a-reason.svg
-    alt: "A 'propose a rule' page has three labeled boxes. Box 1, 'my shared space,' shows a playground. Box 2, 'my rule,' reads 'wait your turn at the swing.' Box 3, 'my reason,' reads 'so that everyone gets a turn, not just the fastest.' A dashed draw-or-write area sits under each label. A small banner reads 'a fair rule is one whose reason everyone can hear.' Labels and the three boxes, not color, carry the meaning."
+    alt: "A 'propose a rule' page has three labeled boxes. Box 1, 'my shared space,' shows a playground. Box 2, 'my rule,' reads 'wait your turn at the swing.' Box 3, 'my reason,' reads 'so that everyone gets a turn, not just the fastest.' A dashed draw-or-write area sits under each label."
     kind: image
     source: original
 duration_minutes: 45

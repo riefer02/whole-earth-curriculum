@@ -57,7 +57,7 @@ context_variants:
     note: Solve a real outdoor problem — shade a plant, keep water from pooling, carry gathered sticks — using natural materials
 assets:
   - path: assets/images/L.05.008.09-design-cycle.svg
-    alt: 'A circular design-cycle diagram titled "Design to solve a real problem." Six steps are arranged around a circle, each with an icon and label — "name the problem" (a question mark), "imagine" (a light-bulb sketch), "choose materials" (three shapes), "build" (hands on a box), "test" (a drop of water), and "improve" (an upward arrow). In the center, a small worked example reads "rain comes under the door → a raised shelf and a door guard." Arrows connect the steps around the circle. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A circular design-cycle diagram titled \"Design to solve a real problem.\" Six steps are arranged around a circle, each with an icon and label — \"name the problem\" (a question mark), \"imagine\" (a light-bulb sketch), \"choose materials\" (three shapes), \"build\" (hands on a box), \"test\" (a drop of water)…"
     kind: image
     source: original
 duration_minutes: 55

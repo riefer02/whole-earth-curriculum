@@ -55,7 +55,7 @@ context_variants:
     note: Observe a real chain outside — sun on soil, soil drying, plants wilting — and say each cause-and-effect link aloud in order
 assets:
   - path: assets/images/L.05.005.05-cause-and-effect.svg
-    alt: A horizontal chain of four boxes connected by arrows. Box one reads "heavy rain" and is labeled "cause." Box two reads "river rises" and is labeled "effect (and cause)." Box three reads "fields flood" and is labeled "effect (and cause)." Box four reads "crops are lost" and is labeled "effect." Signal words "because" and "so" appear above the arrows. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A horizontal chain of four boxes connected by arrows. Box one reads \"heavy rain\" and is labeled \"cause.\" Box two reads \"river rises\" and is labeled \"effect (and cause).\" Box three reads \"fields flood\" and is labeled \"effect (and cause).\" Box four reads \"crops are lost\" and is labeled \"effect.\""
     kind: image
     source: original
 duration_minutes: 50

@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early explain why a family might buy something even when the message is an ad; others sort one message
 assets:
   - path: assets/images/L.03.011.03-advertisement-or-information.svg
-    alt: "Two message cards are compared. The left card, labeled information, says brushing your teeth twice a day helps keep them clean, with no price and no buy. The right card, labeled advertisement, says buy Sparkle Paste, the best ever, only five coins, buy now, with a price tag. Clues are listed: an ad asks you to buy and shows a price; information tells facts and asks for nothing. Word labels carry the meaning so it prints in grayscale."
+    alt: "Two message cards are compared. The left card, labeled information, says brushing your teeth twice a day helps keep them clean, with no price and no buy. The right card, labeled advertisement, says buy Sparkle Paste, the best ever, only five coins, buy now, with a price tag."
     kind: image
     source: original
 duration_minutes: 45

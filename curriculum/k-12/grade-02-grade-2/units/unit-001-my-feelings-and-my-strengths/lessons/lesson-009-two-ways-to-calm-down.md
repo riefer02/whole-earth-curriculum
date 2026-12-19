@@ -53,7 +53,7 @@ context_variants:
     note: Learners ready to extend name when and where they would use each strategy on their own, without a reminder
 assets:
   - path: assets/images/L.02.001.09-calm-down-menu.svg
-    alt: 'A menu card showing two calming strategies. Left, "take three slow breaths," with a flower to smell and soup to blow on. Right, "count slowly to ten," with the numbers 1 to 10 in a row. At the bottom, a star labeled "my choice" invites the learner to mark which one they will use. A note says a calm-down is a helpful tool, never a punishment. Shapes and words, not color, carry the meaning.'
+    alt: "A menu card showing two calming strategies. Left, \"take three slow breaths,\" with a flower to smell and soup to blow on. Right, \"count slowly to ten,\" with the numbers 1 to 10 in a row. At the bottom, a star labeled \"my choice\" invites the learner to mark which one they will use."
     kind: image
     source: original
 duration_minutes: 50

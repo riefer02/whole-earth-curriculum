@@ -56,7 +56,7 @@ context_variants:
     note: Stand in three spots — hunched, pointed, upright — and deliver one line three ways, moving to the matching spot each time; no paper needed
 assets:
   - path: assets/images/L.06.003.03-three-voices.svg
-    alt: Three figures in a row. The left figure is hunched and silent, labeled "passive" with a thought bubble "whatever you want." The middle figure points sharply and shouts, labeled "aggressive" with a speech bubble "do it my way or else." The right figure stands upright and calm, labeled "assertive" with a speech bubble "I need quiet to finish — can we talk after?" A check mark, not color alone, marks the assertive figure.
+    alt: "Three figures in a row. The left figure is hunched and silent, labeled \"passive\" with a thought bubble \"whatever you want.\" The middle figure points sharply and shouts, labeled \"aggressive\" with a speech bubble \"do it my way or else.\""
     kind: image
     source: original
 duration_minutes: 45

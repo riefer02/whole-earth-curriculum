@@ -55,7 +55,7 @@ context_variants:
     note: In pairs, one gives a real outdoor direction missing a detail (a tree, a path), and the other asks clarifying questions to find it
 assets:
   - path: assets/images/L.05.005.02-asking-clarifying-questions.svg
-    alt: A scene with two figures. On the left, a speaker with a raised finger says, "Meet me at the tall tree at noon." On the right, a listener with a puzzled face and a hand by the ear says, "Which tall tree — the one by the well, or the one by the road?" The listener's bubble is labeled "clarifying question." A small question mark floats between them. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A scene with two figures. On the left, a speaker with a raised finger says, \"Meet me at the tall tree at noon.\" On the right, a listener with a puzzled face and a hand by the ear says, \"Which tall tree — the one by the well, or the one by the road?\" The listener's bubble is labeled \"clarifying question.\""
     kind: image
     source: original
 duration_minutes: 45

@@ -56,7 +56,7 @@ context_variants:
     note: In a circle, each learner says one true, encouraging thing about a teammate's effort, then the next person tries
 assets:
   - path: assets/images/L.06.002.06-encourage-every-skill.svg
-    alt: Two speech bubbles side by side. The left bubble, with a green check, reads "I saw your cross today — you're getting it!" and is labeled "encourages effort and progress." The right bubble, with a red X, reads "you're the slowest" and is labeled "ranks instead of encouraging." A caption reads "Encourage every skill level; rank no one." Labels and check marks, not color alone, carry the meaning.
+    alt: "Two speech bubbles side by side. The left bubble, with a green check, reads \"I saw your cross today — you're getting it!\" and is labeled \"encourages effort and progress.\" The right bubble, with a red X, reads \"you're the slowest\" and is labeled \"ranks instead of encouraging.\""
     kind: image
     source: original
 duration_minutes: 45

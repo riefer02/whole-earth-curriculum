@@ -49,7 +49,7 @@ context_variants:
     note: Older learners model giving a reason, then younger learners try with their own examples
 assets:
   - path: assets/images/L.02.010.01-right-and-wrong-with-a-reason.svg
-    alt: "Two panels compare a wrong and a right choice with reasons. Left, labeled wrong to do: one child knocks a block tower over and turns away while the other child looks down sadly; a bubble says 'because I wanted to be first,' and a note says a reason helps us understand but does not make a wrong choice right. Right, labeled right to do: the same child helps rebuild the tower together, and a bubble says 'because I care how they feel.' Labels, faces, and the because-bubbles, not color, carry the meaning."
+    alt: "Two panels compare a wrong and a right choice with reasons. Left, labeled wrong to do: one child knocks a block tower over and turns away while the other child looks down sadly; a bubble says 'because I wanted to be first,' and a note says a reason helps us understand but does not make a wrong choice right."
     kind: image
     source: original
 duration_minutes: 45

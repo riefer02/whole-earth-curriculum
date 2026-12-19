@@ -59,12 +59,7 @@ context_variants:
     note: Use leaves or cloth and squeeze into a marked bottle; record three trials per material with the same bottle
 assets:
   - path: assets/images/L.05.001.07-three-trials-and-a-mean.svg
-    alt: >-
-      A trials table with three rows labelled Trial 1, Trial 2, and Trial 3, showing
-      18, 21, and 19 millilitres, and a Mean row showing 19.3 millilitres. Below the
-      table, a number line from 10 to 30 millilitres holds three dots at 18, 19, and
-      21, joined by a bracket labelled "the spread." A note says the mean summarizes
-      three trials, not one lucky one.
+    alt: "A trials table with three rows labelled Trial 1, Trial 2, and Trial 3, showing 18, 21, and 19 millilitres, and a Mean row showing 19.3 millilitres. Below the table, a number line from 10 to 30 millilitres holds three dots at 18, 19, and 21, joined by a bracket labelled \"the spread.\""
     kind: image
     source: original
 duration_minutes: 50

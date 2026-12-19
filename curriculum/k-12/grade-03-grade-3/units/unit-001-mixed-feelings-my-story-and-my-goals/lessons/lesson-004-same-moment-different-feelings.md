@@ -54,7 +54,7 @@ context_variants:
     note: Use the weather itself — feel how the same wind or rain feels different to each learner, and say why
 assets:
   - path: assets/images/L.03.001.04-same-moment-different-feelings.svg
-    alt: 'One scene of rain falling from a cloud with three people beneath it. The first looks disappointed and says "I wanted to play outside." The second looks relieved and says "My crops needed this rain." The third, a child in a wheelchair, looks delighted and says "Puddles!" A note says "Same moment, different feelings — and no feeling is wrong."'
+    alt: "One scene of rain falling from a cloud with three people beneath it. The first looks disappointed and says \"I wanted to play outside.\" The second looks relieved and says \"My crops needed this rain.\" The third, a child in a wheelchair, looks delighted and says \"Puddles!\""
     kind: image
     source: original
 duration_minutes: 45

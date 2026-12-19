@@ -50,7 +50,7 @@ context_variants:
     note: Anchor the boundaries to one real local system — water, soil, or air — and name the boundary it presses against
 assets:
   - path: assets/images/L.12.011.10-planetary-boundaries.svg
-    alt: "Nine labeled bars, each a planetary boundary: climate change, biosphere integrity, land-system change, freshwater change, biogeochemical flows, ocean acidification, aerosol loading, ozone depletion, novel entities. Each bar is marked with a word — 'safe,' 'at risk,' or 'crossed' — so it reads in grayscale without color or numbers."
+    alt: "Nine labeled bars, each a planetary boundary: climate change, biosphere integrity, land-system change, freshwater change, biogeochemical flows, ocean acidification, aerosol loading, ozone depletion, novel entities. Each bar is marked with a word — 'safe,' 'at risk,' or 'crossed' —, without color or numbers."
     kind: image
     source: original
 duration_minutes: 55

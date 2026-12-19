@@ -56,7 +56,7 @@ context_variants:
     note: Hold up real objects from around you — a leaf, a stone, a drawing made yesterday — and decide together which are "made at the time" and which are "made later" about the same event
 assets:
   - path: assets/images/L.06.009.01-primary-vs-secondary.svg
-    alt: "Two panels compare a primary source and a secondary source. The left panel, labeled 'PRIMARY SOURCE — made at the time,' shows an open captain's logbook with the date 'August 1883.' The right panel, labeled 'SECONDARY SOURCE — made later,' shows a closed book titled 'Volcanoes: A History (2018).' A caption reads 'Both tell about the same event: the Krakatoa eruption, 1883.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "Two panels compare a primary source and a secondary source. The left panel, labeled 'PRIMARY SOURCE — made at the time,' shows an open captain's logbook with the date 'August 1883.' The right panel, labeled 'SECONDARY SOURCE — made later,' shows a closed book titled 'Volcanoes: A History (2018).'"
     kind: image
     source: original
 duration_minutes: 50

@@ -55,7 +55,7 @@ context_variants:
     note: Draw a real space on the ground at a stated scale and pace out the actual lengths to check
 assets:
   - path: assets/images/L.07.005.11-scale-drawings.svg
-    alt: 'A scale drawing diagram. A map of a rectangular garden is shown on a grid with a scale bar reading "1 cm = 2 m." A side measures 3 cm on the drawing, and a worked computation shows 3 × 2 = 6 metres actual. A second small drawing shows the same garden reproduced at double scale (scale factor 2), labeled "reproduce at scale factor 2: every length doubles." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A scale drawing diagram. A map of a rectangular garden is shown on a grid with a scale bar reading \"1 cm = 2 m.\" A side measures 3 cm on the drawing, and a worked computation shows 3 × 2 = 6 metres actual."
     kind: image
     source: original
 duration_minutes: 50

@@ -54,7 +54,7 @@ context_variants:
     note: Measure a real distance across a gap (a stream, a clearing) by laying a baseline and taking two angles
 assets:
   - path: assets/images/L.11.005.12-trigonometry-of-general-triangles.svg
-    alt: A general (non-right) triangle with sides a, b, c and opposite angles A, B, C labeled. Beside it, the Law of Sines (a over sin A equals b over sin B equals c over sin C) and the Law of Cosines (c squared equals a squared plus b squared minus 2ab cosine C), and a small surveying scene of measuring a distance across a river using a baseline and two angles
+    alt: "A general (non-right) triangle with sides a, b, c and opposite angles A, B, C labeled. Beside it, the Law of Sines (a over sin A equals b over sin B equals c over sin C) and the Law of Cosines (c squared equals a squared plus b squared minus 2ab cosine C)…"
     kind: image
     source: original
 duration_minutes: 55

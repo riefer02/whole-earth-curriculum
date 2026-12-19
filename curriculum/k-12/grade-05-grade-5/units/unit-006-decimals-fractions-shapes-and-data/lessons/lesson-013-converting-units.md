@@ -59,7 +59,7 @@ context_variants:
     note: Measure real lengths, masses of gathered objects, or water amounts outdoors and convert them between units
 assets:
   - path: assets/images/L.05.006.13-converting-units.svg
-    alt: 'A unit conversion chart with four rows. Row one shows 1 meter equals 100 centimeters. Row two shows 1 kilometer equals 1000 meters. Row three shows 1 kilogram equals 1000 grams. Row four shows 1 liter equals 1000 milliliters. A note reads "larger to smaller: multiply · smaller to larger: divide." Labels and numbers, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A unit conversion chart with four rows. Row one shows 1 meter equals 100 centimeters. Row two shows 1 kilometer equals 1000 meters. Row three shows 1 kilogram equals 1000 grams. Row four shows 1 liter equals 1000 milliliters. A note reads \"larger to smaller: multiply · smaller to larger: divide.\""
     kind: image
     source: original
 duration_minutes: 50

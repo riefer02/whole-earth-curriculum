@@ -56,7 +56,7 @@ context_variants:
     note: Use a real or drawn path with a 'step' marked on it; learners walk the rule's steps and one steps aside where the rule excludes them
 assets:
   - path: assets/images/L.06.010.05-systems-unintended-unfairness.svg
-    alt: "A flow diagram of a rule leaving people out without intent. At the top, a sign reads 'the only way in is up these stairs.' A first arrow leads to 'step 1: a person using a wheelchair arrives.' A second arrow leads to 'step 2: there is no ramp or lift.' A third arrow leads to an outcome box reading 'that person is left out.' A caption reads 'no one meant harm — but the system still excludes.' A small 'fix' box reads 'add a ramp or a ground-level door.' Arrows, labels, and shapes carry the meaning, not color alone."
+    alt: "A flow diagram of a rule leaving people out without intent. At the top, a sign reads 'the only way in is up these stairs.' A first arrow leads to 'step 1: a person using a wheelchair arrives.' A second arrow leads to 'step 2: there is no ramp or lift.'"
     kind: image
     source: original
 duration_minutes: 45

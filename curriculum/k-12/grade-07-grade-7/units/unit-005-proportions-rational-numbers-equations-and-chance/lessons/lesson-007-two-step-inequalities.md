@@ -56,7 +56,7 @@ context_variants:
     note: Mark a number line outdoors; stand or place stones on the boundary and the shaded side to show the solution set
 assets:
   - path: assets/images/L.07.005.07-two-step-inequalities.svg
-    alt: 'A two-step inequality diagram for 2x + 3 ≤ 11. The solving steps are shown: subtract 3 → 2x ≤ 8, divide by 2 → x ≤ 4. Below, a number line from 0 to 8 has a closed (filled) circle at 4 and shading to the left, labeled "x ≤ 4." A note reads "a closed circle means 4 is included; the shaded side is the whole solution set." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A two-step inequality diagram for 2x + 3 ≤ 11. The solving steps are shown: subtract 3 → 2x ≤ 8, divide by 2 → x ≤ 4. Below, a number line from 0 to 8 has a closed (filled) circle at 4 and shading to the left, labeled \"x ≤ 4.\""
     kind: image
     source: original
 duration_minutes: 50

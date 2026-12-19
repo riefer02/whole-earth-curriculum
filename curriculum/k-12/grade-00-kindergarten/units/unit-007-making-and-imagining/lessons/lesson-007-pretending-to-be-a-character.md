@@ -55,12 +55,7 @@ context_variants:
     note: Act the story outside using found things — a stick for a walking cane, a leaf for a dish — to become the character
 assets:
   - path: assets/images/L.00.007.07-pretending-to-be-a-character.svg
-    alt: >-
-      A child as a kind helper carrying a basket of food, with three labeled cards
-      pointing to the parts of a character: "voice" with a speech bubble reading
-      "I can help!", "face" with a warm smiling face, and "body" with feet and
-      motion lines for "my walk". Teaches that voice, face, and body make a
-      character; the labels carry the meaning, so it prints clearly in grayscale.
+    alt: "A child as a kind helper carrying a basket of food, with three labeled cards pointing to the parts of a character: \"voice\" with a speech bubble reading \"I can help!\", \"face\" with a warm smiling face, and \"body\" with feet and motion lines for \"my walk\". Teaches that voice."
     kind: image
     source: original
 duration_minutes: 45

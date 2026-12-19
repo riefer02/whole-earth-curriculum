@@ -52,7 +52,7 @@ context_variants:
     note: Group by comfort with speaking, not age; every group practices the same three starters, and confident speakers model first
 assets:
   - path: assets/images/L.04.003.01-listen-and-say-it-back.svg
-    alt: Two children facing each other in a listening loop. One speaks, the other replies with the words "So what I hear you saying is…". A circling arrow labeled "listen → say it back → check" links them, with a small "Did I get it right?" bubble. The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "Two children facing each other in a listening loop. One speaks, the other replies with the words \"So what I hear you saying is…\". A circling arrow labeled \"listen → say it back → check\" links them, with a small \"Did I get it right?\" bubble."
     kind: image
     source: original
 duration_minutes: 45

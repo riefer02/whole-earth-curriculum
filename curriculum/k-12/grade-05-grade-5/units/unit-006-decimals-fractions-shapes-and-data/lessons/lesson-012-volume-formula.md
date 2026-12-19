@@ -56,7 +56,7 @@ context_variants:
     note: Measure a real box or crate outdoors and multiply its length, width, and height to find its volume in cubic units
 assets:
   - path: assets/images/L.05.006.12-volume-formula.svg
-    alt: 'A labeled rectangular prism with length 4, width 2, and height 3 marked on its edges. Below, the volume formula V equals length times width times height is shown with the values substituted: V equals 4 times 2 times 3 equals 24 cubic units. Labels and numbers, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A labeled rectangular prism with length 4, width 2, and height 3 marked on its edges. Below, the volume formula V equals length times width times height is shown with the values substituted: V equals 4 times 2 times 3 equals 24 cubic units."
     kind: image
     source: original
 duration_minutes: 50

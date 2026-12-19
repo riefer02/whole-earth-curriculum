@@ -56,7 +56,7 @@ context_variants:
     note: Sit outside and retell the stories under the open sky, then name what each story notices about sky, earth, or water; no paper needed
 assets:
   - path: assets/images/L.05.010.04-origin-stories.svg
-    alt: "Three panels titled 'Origin stories reflect their people.' The left panel, 'Māori — Aotearoa New Zealand,' shows sky and earth being pushed apart as light enters, with the note 'a sea-and-sky people tell of light and separation.' The middle panel, 'Haudenosaunee — Turtle Island,' shows a turtle whose back carries growing plants, with the note 'a planting people tell of the land carried on Turtle's back.' The right panel, 'Yoruba — West Africa,' shows land rising from water, with the note 'a coast-and-water people tell of land made from the waters.' A caption reads 'Told with respect, kept alive by the peoples who tell them.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "Three panels titled 'Origin stories reflect their people.' The left panel, 'Māori — Aotearoa New Zealand,' shows sky and earth being pushed apart as light enters, with the note 'a sea-and-sky people tell of light and separation.'"
     kind: image
     source: original
 duration_minutes: 50

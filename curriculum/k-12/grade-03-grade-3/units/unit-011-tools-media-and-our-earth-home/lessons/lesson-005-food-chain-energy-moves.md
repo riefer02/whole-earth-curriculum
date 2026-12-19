@@ -57,7 +57,7 @@ context_variants:
     note: Learners who finish early build a second chain of their own choosing and add a second animal-eater; others order the given chain
 assets:
   - path: assets/images/L.03.011.05-food-chain-energy-moves.svg
-    alt: "A food chain of four parts with arrows showing the direction energy moves. The sun gives energy to grass, the grass is eaten by a rabbit, and the rabbit is eaten by a fox. Each part is labeled: sun, plant (grass), plant-eater (rabbit), animal-eater (fox). A note says the arrows point the way energy moves — from the sun to the plant, and from the plant to the animals that eat it. Word labels carry the meaning so it prints in grayscale."
+    alt: "A food chain of four parts with arrows showing the direction energy moves. The sun gives energy to grass, the grass is eaten by a rabbit, and the rabbit is eaten by a fox. Each part is labeled: sun, plant (grass), plant-eater (rabbit), animal-eater (fox)."
     kind: image
     source: original
 duration_minutes: 45

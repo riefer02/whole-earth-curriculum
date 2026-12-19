@@ -55,7 +55,7 @@ context_variants:
     note: Act out one mutual-aid scene together — raising a beam, carrying a harvest — then name a real local example; no paper needed
 assets:
   - path: assets/images/L.05.004.09-mutual-aid-gallery.svg
-    alt: 'A gallery of four small scenes in a row. Scene one, "barn raising," shows several figures lifting a roof beam together. Scene two, "harvest sharing," shows people passing baskets of food. Scene three, "shared water," shows people filling containers at a well. Scene four, "tree planting," shows people planting saplings. Each scene is labeled, and a caption reads "Mutual aid: people help one another because they belong to each other." Labels and pictures, not color alone, carry the meaning.'
+    alt: "A gallery of four small scenes in a row. Scene one, \"barn raising,\" shows several figures lifting a roof beam together. Scene two, \"harvest sharing,\" shows people passing baskets of food. Scene three, \"shared water,\" shows people filling containers at a well. Scene four, \"tree planting,\" shows people planting saplings."
     kind: image
     source: original
 duration_minutes: 45

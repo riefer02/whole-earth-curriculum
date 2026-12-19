@@ -50,7 +50,7 @@ context_variants:
     note: Older learners partner with younger ones to do a job together and talk through how it helped
 assets:
   - path: assets/images/L.01.010.06-a-small-job-that-helps.svg
-    alt: "Four cards show small jobs and how each helps: watering the plant (a watering can over a sprout) so the plant grows; tidying the shelf (books on a shelf) so everyone finds things; helping carry (two children with a basket, one using a wheelchair) so the load is lighter; and caring for the class animal (a bird in a nest) so the animal is well. Every job is labeled a contribution, and no job is more important than another."
+    alt: "Four cards show small jobs and how each helps: watering the plant (a watering can over a sprout) so the plant grows; tidying the shelf (books on a shelf) so everyone finds things; helping carry (two children with a basket, one using a wheelchair) so the load is lighter…"
     kind: image
     source: original
 duration_minutes: 45

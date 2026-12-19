@@ -56,7 +56,7 @@ context_variants:
     note: Look at a real poster or package outdoors, spot its loaded word and emotional image, and say what feeling each aims for; no paper needed
 assets:
   - path: assets/images/L.06.011.04-persuasion-loaded-words-images.svg
-    alt: "A diagram analyzing a drink advertisement. A poster in the center shows a bottle with the word 'PURE!' in large letters beside a smiling child. A line points to the word 'PURE!' with a label reading 'Loaded word: PURE makes you feel it is clean and safe.' Another line points to the smiling child with a label reading 'Emotional image: a happy, healthy person makes you feel good about buying it.' A caption reads 'Persuasion works on feelings. Ask: what is it making me feel, and why?' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram analyzing a drink advertisement. A poster in the center shows a bottle with the word 'PURE!' in large letters beside a smiling child. A line points to the word 'PURE!' with a label reading 'Loaded word: PURE makes you feel it is clean and safe.'"
     kind: image
     source: original
 duration_minutes: 50

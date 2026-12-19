@@ -60,7 +60,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "is this decision fair to everyone? what could you do?" rather than telling
 assets:
   - path: assets/images/L.04.009.09-rules-leaders-fair-decisions.svg
-    alt: "A flow chart shows how a group decides: propose, then discuss, then decide. From 'decide,' two paths split — 'fair' leads to 'everyone can live with it,' and 'unfair' leads to three actions: speak up, gather others, propose a better rule. Small circle figures of many skin tones sit around a table at the top. Labels and shapes, not color, carry the meaning, so it prints in grayscale."
+    alt: "A flow chart shows how a group decides: propose, then discuss, then decide. From 'decide,' two paths split — 'fair' leads to 'everyone can live with it,' and 'unfair' leads to three actions: speak up, gather others, propose a better rule. Small circle figures of many skin tones sit around a table at the top."
     kind: image
     source: original
 duration_minutes: 50

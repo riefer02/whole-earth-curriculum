@@ -56,7 +56,7 @@ context_variants:
     note: Use a cup or basket as the variable and real objects outdoors to build and evaluate each expression
 assets:
   - path: assets/images/L.06.005.05-variables-expressions.svg
-    alt: 'An expression diagram for the cost of cups of tea. Four cup shapes are each labeled "4 coins", plus a pot labeled "3 coins", which equals the expression "4t + 3" where t stands for the number of cups. Below, an evaluation shows substituting t = 5: 4 times 5 plus 3 equals 23 coins. Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "An expression diagram for the cost of cups of tea. Four cup shapes are each labeled \"4 coins\", plus a pot labeled \"3 coins\", which equals the expression \"4t + 3\" where t stands for the number of cups. Below, an evaluation shows substituting t = 5: 4 times 5 plus 3 equals 23 coins."
     kind: image
     source: original
 duration_minutes: 50

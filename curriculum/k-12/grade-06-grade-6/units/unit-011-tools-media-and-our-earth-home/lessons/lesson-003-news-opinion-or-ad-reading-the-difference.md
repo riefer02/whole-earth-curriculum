@@ -56,7 +56,7 @@ context_variants:
     note: Look at a real sign, poster, or package outdoors and decide news, opinion, or ad, and the clue; no paper needed
 assets:
   - path: assets/images/L.06.011.03-news-opinion-advertisement.svg
-    alt: "A diagram showing one event written three ways. A news card reads 'A new park opened Tuesday. It has trees, a pond, and a play area,' with the clue 'reports facts you can check — who, what, when, where.' An opinion card reads 'The new park is the best thing to happen to this town!' with the clue 'someone's view — words like best and should.' An advertisement card reads 'Visit the new park cafe — buy one drink, get one free!' with the clue 'tries to sell — words like buy and free offer.' A caption reads 'Ask: is it telling me facts, a view, or a sales pitch?' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram showing one event written three ways. A news card reads 'A new park opened Tuesday. It has trees, a pond, and a play area,' with the clue 'reports facts you can check — who, what, when, where.' An opinion card reads 'The new park is the best thing to happen to this town!'"
     kind: image
     source: original
 duration_minutes: 50

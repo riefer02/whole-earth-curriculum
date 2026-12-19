@@ -48,12 +48,7 @@ context_variants:
     note: Use a stream or a puddle and natural objects only
 assets:
   - path: assets/images/L.05.001.01-do-heavy-things-always-sink.svg
-    alt: >-
-      Two basins side by side. In the left basin a ball of clay sits on the
-      bottom, labeled ball sinks. In the right basin the same clay shaped as a
-      boat floats on the water, labeled boat floats. Below, three piles sort
-      statements into evidence (I saw it), inference (I reason it), and opinion
-      (I think it). The diagram prints clearly in grayscale.
+    alt: "Two basins side by side. In the left basin a ball of clay sits on the bottom, labeled ball sinks. In the right basin the same clay shaped as a boat floats on the water, labeled boat floats. Below, three piles sort statements into evidence (I saw it), inference (I reason it), and opinion (I think it). , ."
     kind: image
     source: original
 duration_minutes: 60

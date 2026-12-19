@@ -55,7 +55,7 @@ context_variants:
     note: Walk between two arrows drawn on the ground — peers, media — naming what each makes you notice; no paper needed
 assets:
   - path: assets/images/L.06.001.07-media-peers.svg
-    alt: A diagram of two forces shaping self-image. In the center is a figure holding a mirror labeled "me." An arrow labeled "peers" comes from a group with a speech bubble reading "everyone has one." An arrow labeled "media" comes from a phone screen showing edited, sparkly images. A caption reads "Peers and media are like mirrors. Some mirrors are warped — noticing that gives me power."
+    alt: "A diagram of two forces shaping self-image. In the center is a figure holding a mirror labeled \"me.\" An arrow labeled \"peers\" comes from a group with a speech bubble reading \"everyone has one.\" An arrow labeled \"media\" comes from a phone screen showing edited, sparkly images."
     kind: image
     source: original
 duration_minutes: 45

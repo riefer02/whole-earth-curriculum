@@ -56,7 +56,7 @@ context_variants:
     note: Listen to the real soundscape — wind, birds, traffic, voices — and name how each layer sets a mood, then imagine adding or removing one layer to change it; no device needed
 assets:
   - path: assets/images/L.07.007.03-sound-mood.svg
-    alt: "A chart titled 'One picture, three sounds.' A single drawing of a hallway with a half-open door is labeled 'The same picture.' Below it, three rows pair a sound with its mood: soft, slow music (gentle waves) makes it calm and safe; a sudden loud sting (a sharp spike) makes it fearful and alarming; a cheerful, bouncy rhythm (skipping dots) makes it playful and funny. Word labels carry the meaning so it prints in grayscale."
+    alt: "A chart titled 'One picture, three sounds.' A single drawing of a hallway with a half-open door is labeled 'The same picture.' Below it, three rows pair a sound with its mood: soft, slow music (gentle waves) makes it calm and safe; a sudden loud sting (a sharp spike) makes it fearful and alarming; a cheerful…"
     kind: image
     source: original
 duration_minutes: 55

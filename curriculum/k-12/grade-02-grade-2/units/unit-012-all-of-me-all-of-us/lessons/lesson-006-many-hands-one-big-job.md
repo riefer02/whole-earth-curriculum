@@ -53,7 +53,7 @@ context_variants:
     note: Learners ready to extend write the plan first (who does what) and check it after, naming one thing they would change
 assets:
   - path: assets/images/L.02.012.06-many-hands-one-big-job.svg
-    alt: "A heavy basket held up by many hands. Four children reach in from the sides, each hand lifting a corner or edge, so the load is shared. At the bottom left, a single hand strains under the basket labeled 'too heavy for one'; at the bottom right, four hands lift together labeled 'together, we lift it.' Children vary in skin tone, hair, and dress, and one wears a head covering. The closing line teaches that when we cooperate and share the load, a job no one could do alone becomes possible."
+    alt: "A heavy basket held up by many hands. Four children reach in from the sides, each hand lifting a corner or edge, so the load is shared. At the bottom left, a single hand strains under the basket labeled 'too heavy for one'; at the bottom right, four hands lift together labeled 'together, we lift it.'"
     kind: image
     source: original
 duration_minutes: 50

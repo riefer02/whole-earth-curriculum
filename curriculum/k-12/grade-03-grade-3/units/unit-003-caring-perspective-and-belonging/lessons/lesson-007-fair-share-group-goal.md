@@ -55,7 +55,7 @@ context_variants:
     note: Match each learner to a part that fits what they can do well, so everyone contributes and no one is left idle
 assets:
   - path: assets/images/L.03.003.07-fair-share-group-goal.svg
-    alt: A group of four children building one tall block tower together. Each child has a labeled job — one hands blocks, one stacks, one steadies the base, one checks the plan. A jobs chart beside them lists each name and part, with the words "everyone contributes; no one does everything; no one does nothing." The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "A group of four children building one tall block tower together. Each child has a labeled job — one hands blocks, one stacks, one steadies the base, one checks the plan. A jobs chart beside them lists each name and part, with the words \"everyone contributes; no one does everything; no one does nothing.\""
     kind: image
     source: original
 duration_minutes: 45

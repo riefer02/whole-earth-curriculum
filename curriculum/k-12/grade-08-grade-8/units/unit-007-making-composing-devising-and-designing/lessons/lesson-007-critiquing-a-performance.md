@@ -57,7 +57,7 @@ context_variants:
     note: Critique movement outdoors — a game, a dance, a ritual, or everyday gesture — using the four lenses where they apply
 assets:
   - path: assets/images/L.08.007.07-performance-elements.svg
-    alt: "A performer caught mid-gesture on a low stage — one arm swept up, one arm out with a hand, weight on one leg and the other leg extended back. Four labelled boxes stand around them, each joined by a thin leader line — movement and action (levels, speed, space), expression and energy (face, force, feeling), context (where, when, tradition), and purpose (what it means to say). A closing line reads 'separate what you saw from what you felt about it.'"
+    alt: "A performer caught mid-gesture on a low stage — one arm swept up, one arm out with a hand, weight on one leg and the other leg extended back. Four labelled boxes stand around them, each joined by a thin leader line — movement and action (levels, speed, space), expression and energy (face, force, feeling)…"
     kind: image
     source: original
 duration_minutes: 55

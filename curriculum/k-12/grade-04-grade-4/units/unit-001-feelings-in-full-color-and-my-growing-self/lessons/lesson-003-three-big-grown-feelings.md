@@ -57,7 +57,7 @@ context_variants:
     note: Take the three feeling cards outside and find a real moment from the day for each, telling it aloud to a partner
 assets:
   - path: assets/images/L.04.001.03-complex-feelings.svg
-    alt: Three labeled cards in a row. The first, "jealousy," shows a face with down-turned brows looking sideways at a prize someone else holds, labeled "I want what someone else has." The second, "guilt," shows a face with a frown and a heavy heart, labeled "I wish I hadn't done that." The third, "pride," shows a face with a soft smile and a raised sparkle, labeled "I did something hard." A caption reads "Complex feelings point to what I care about."
+    alt: "Three labeled cards in a row. The first, \"jealousy,\" shows a face with down-turned brows looking sideways at a prize someone else holds, labeled \"I want what someone else has.\" The second, \"guilt,\" shows a face with a frown and a heavy heart, labeled \"I wish I hadn't done that.\""
     kind: image
     source: original
 duration_minutes: 45

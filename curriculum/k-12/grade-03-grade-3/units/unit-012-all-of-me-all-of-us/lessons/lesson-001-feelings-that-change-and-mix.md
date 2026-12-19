@@ -52,7 +52,7 @@ context_variants:
     note: Learners ready to extend name a situation where a feeling changed *and* a second feeling appeared at the same time
 assets:
   - path: assets/images/L.03.012.01-feelings-that-change-and-mix.svg
-    alt: "Two ideas in one picture. The top half shows a winding path from morning to evening with three labeled faces — nervous in the morning, calm at midday, proud by evening — teaching that one feeling can change over time. The bottom half shows one face that is half-smiling and half-sad, labeled 'happy and sad at once,' teaching that sometimes we feel more than one feeling at the same time, like a goodbye that is sad and exciting together."
+    alt: "Two ideas in one picture. The top half shows a winding path from morning to evening with three labeled faces — nervous in the morning, calm at midday, proud by evening — teaching that one feeling can change over time."
     kind: image
     source: original
 duration_minutes: 50

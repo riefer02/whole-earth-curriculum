@@ -57,7 +57,7 @@ context_variants:
     note: Walk your own place and name, in each direction, one way the land shapes people and one way people shape the land; no paper needed
 assets:
   - path: assets/images/L.06.009.07-people-and-environment.svg
-    alt: "A two-panel diagram about the Andes. The top panel, labeled 'ENVIRONMENT SHAPES PEOPLE,' shows steep mountains and a figure herding llamas, labeled 'steep mountains and high altitude shaped farming, herding, and travel.' The bottom panel, labeled 'PEOPLE SHAPE ENVIRONMENT,' shows mountains cut with terraces and an irrigation canal, labeled 'people carved terraces and canals into the slopes to farm.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-panel diagram about the Andes. The top panel, labeled 'ENVIRONMENT SHAPES PEOPLE,' shows steep mountains and a figure herding llamas, labeled 'steep mountains and high altitude shaped farming, herding, and travel.'"
     kind: image
     source: original
 duration_minutes: 50

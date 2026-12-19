@@ -56,7 +56,7 @@ context_variants:
     note: Group by comfort with comparing; every group fills the same chart, with confident readers modeling the first row
 assets:
   - path: assets/images/L.03.003.05-my-community-and-one-far-away.svg
-    alt: Two panels side by side. The left panel shows a river village with houses on stilts, a boat, and people fishing and carrying water. The right panel shows a mountain town with stone houses, terraced fields, and people carrying firewood and tending animals. Beneath, a chart lists what is alike — "both need food, water, shelter, care, and play" — and what is different — "river vs. mountain, boat vs. path, fish vs. grain." The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "Two panels side by side. The left panel shows a river village with houses on stilts, a boat, and people fishing and carrying water. The right panel shows a mountain town with stone houses, terraced fields, and people carrying firewood and tending animals."
     kind: image
     source: original
 duration_minutes: 45

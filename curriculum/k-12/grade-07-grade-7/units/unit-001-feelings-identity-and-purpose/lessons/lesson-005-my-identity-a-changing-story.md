@@ -54,7 +54,7 @@ context_variants:
     note: Compare yourself to a growing thing — a sapling that is not the seed it was — and name one way you have changed like it; no paper needed
 assets:
   - path: assets/images/L.07.001.05-changing-story.svg
-    alt: "A two-panel timeline. The left panel is labeled 'me then' and shows a younger child; the right panel is labeled 'me now' and shows an older young person. Between them an arrow points forward, with small labels underneath: 'interests changed,' 'abilities grew,' 'values deepened,' 'relationships shifted.' A caption reads 'I am a story still being written.'"
+    alt: "A two-panel timeline. The left panel is labeled 'me then' and shows a younger child; the right panel is labeled 'me now' and shows an older young person. Between them an arrow points forward, with small labels underneath: 'interests changed,' 'abilities grew,' 'values deepened,' 'relationships shifted.'"
     kind: image
     source: original
 duration_minutes: 50

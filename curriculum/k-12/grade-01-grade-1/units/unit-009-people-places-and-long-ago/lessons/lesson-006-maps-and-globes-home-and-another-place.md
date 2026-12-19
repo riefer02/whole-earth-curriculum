@@ -53,7 +53,7 @@ context_variants:
     note: Learners who can read labels help others find the two places; the whole group names the difference
 assets:
   - path: assets/images/L.01.009.06-map-and-globe.svg
-    alt: "A map and a globe side by side. The flat map shows a home, a tree, water, and an another-place pin from above. The round globe on a stand shows land and water shapes with a home pin and an another-place pin joined by a line labeled far. Shows that a map is a picture from above and a globe is the Earth as a ball, and every place on them is someone's home."
+    alt: "A map and a globe side by side. The flat map shows a home, a tree, water, and an another-place pin from above. The round globe on a stand shows land and water shapes with a home pin and an another-place pin joined by a line labeled far."
     kind: image
     source: original
 duration_minutes: 45

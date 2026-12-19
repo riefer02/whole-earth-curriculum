@@ -49,7 +49,7 @@ context_variants:
     note: Name one inheritance from the land and one change happening on it now, then say one future you would help make for that place
 assets:
   - path: assets/images/L.12.009.04-past-present-and-possible-futures.svg
-    alt: "Three circles in a left-to-right chain connected by arrows — 'past: what I inherit,' 'present: what is happening now,' 'possible futures: what I could help make' — with the arrow out of 'present' splitting toward two future circles and continuing past the page edge, marked 'unfinished.' Labels carry the meaning, so it prints in grayscale."
+    alt: "Three circles in a left-to-right chain connected by arrows — 'past: what I inherit,' 'present: what is happening now,' 'possible futures: what I could help make' — with the arrow out of 'present' splitting toward two future circles and continuing past the page edge, marked 'unfinished.'"
     kind: image
     source: original
 duration_minutes: 55

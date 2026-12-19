@@ -55,7 +55,7 @@ context_variants:
     note: Choose the change by stepping to one of several marked spots, then say the reason and the first step aloud
 assets:
   - path: assets/images/L.06.008.04-one-change-fuel.svg
-    alt: A choose-one diagram titled "one small change to fuel my body." Four option cards are shown — "drink more water," "add a fruit or vegetable," "choose a whole grain," and "eat a fuller breakfast" — each with a simple drawing (a cup, an apple, a bowl of grain, a plate). A bottom line reads "Add or swap, never restrict. Choose one that fits your life." Labels, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A choose-one diagram titled \"one small change to fuel my body.\" Four option cards are shown — \"drink more water,\" \"add a fruit or vegetable,\" \"choose a whole grain,\" and \"eat a fuller breakfast\" — each with a simple drawing (a cup, an apple, a bowl of grain, a plate). A bottom line reads \"Add or swap, never restrict."
     kind: image
     source: original
 duration_minutes: 45

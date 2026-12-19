@@ -50,7 +50,7 @@ context_variants:
     note: Point to any solid object and "read" it down to quarks and electrons — a recipe for everything in view
 assets:
   - path: assets/images/L.12.006.10-particles-and-unification.svg
-    alt: "A recipe diagram building ordinary matter: two up quarks and one down quark make a proton; protons, neutrons, and electrons make an atom; atoms make everything — with a note that the Standard Model unifies the particles and three forces, while gravity remains outside. Labels carry the meaning, so it prints in grayscale."
+    alt: "A recipe diagram building ordinary matter: two up quarks and one down quark make a proton; protons, neutrons, and electrons make an atom; atoms make everything — with a note that the Standard Model unifies the particles and three forces, while gravity remains outside."
     kind: image
     source: original
 duration_minutes: 55

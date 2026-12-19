@@ -54,7 +54,7 @@ context_variants:
     note: "Use the rest-vs-move feeling from the last lesson: a body denied fuel cannot grow or play its best — say it plainly, then name one trusted adult to talk to; no paper needed"
 assets:
   - path: assets/images/L.07.002.08-fueling-a-growing-body.svg
-    alt: "Two side-by-side panels. The left panel shows a growing body receiving labeled building blocks of food and energy, with an upward growth arrow and strong bones, labeled fueled: grows, plays, feels strong. The right panel shows the same body with the blocks removed, a downward arrow, and labels slowed growth, weak bones, tiredness, labeled restriction harms a growing body. A final line reads help is available: talk to a trusted adult."
+    alt: "Two side-by-side panels. The left panel shows a growing body receiving labeled building blocks of food and energy, with an upward growth arrow and strong bones, labeled fueled: grows, plays, feels strong."
     kind: image
     source: original
 duration_minutes: 50

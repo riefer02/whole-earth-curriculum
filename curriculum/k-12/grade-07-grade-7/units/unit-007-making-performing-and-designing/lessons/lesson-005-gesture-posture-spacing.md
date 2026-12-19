@@ -56,7 +56,7 @@ context_variants:
     note: Use real space and distance — stand near and far, high and low — to feel how posture and spacing change a message; no paper needed
 assets:
   - path: assets/images/L.07.007.05-gesture-posture-spacing.svg
-    alt: "A chart titled 'Bodies speak without words' showing five simple labeled figures — open palms up (welcome, offering), arms crossed leaning away (closed, unsure), leaning forward with lifted face (interested, listening), standing tall with chin up (confident, proud), and a slouched figure in a wheelchair (tired, low). Below, a spacing strip shows two figures standing close labeled 'close = together, intimate' and two figures far apart labeled 'far = distant, formal.' Labels carry the meaning so it prints in grayscale."
+    alt: "A chart titled 'Bodies speak without words' showing five simple labeled figures — open palms up (welcome, offering), arms crossed leaning away (closed, unsure), leaning forward with lifted face (interested, listening), standing tall with chin up (confident, proud), and a slouched figure in a wheelchair (tired, low)."
     kind: image
     source: original
 duration_minutes: 50

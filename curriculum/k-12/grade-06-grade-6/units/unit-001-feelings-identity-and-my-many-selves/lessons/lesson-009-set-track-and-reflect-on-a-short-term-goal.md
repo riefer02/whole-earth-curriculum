@@ -55,7 +55,7 @@ context_variants:
     note: Draw a ladder on the ground and mark each day's step; say the goal and the reflection question aloud; no paper needed
 assets:
   - path: assets/images/L.06.001.09-goal-cycle.svg
-    alt: A cycle diagram with three connected steps — set (a small, specific goal for this week), track (a little each day, with a row of checkboxes), and reflect (what worked, what next). Arrows loop from set to track to reflect and back to set. A caption reads "Small, specific goals — tracked a little each day — and reflected on."
+    alt: "A cycle diagram with three connected steps — set (a small, specific goal for this week), track (a little each day, with a row of checkboxes), and reflect (what worked, what next). Arrows loop from set to track to reflect and back to set."
     kind: image
     source: original
 duration_minutes: 45

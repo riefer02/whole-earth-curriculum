@@ -60,7 +60,7 @@ context_variants:
     note: Hold a small ball (Moon) out toward the Sun and turn slowly; watch its lit shape change exactly as the real Moon's does
 assets:
   - path: assets/images/L.05.007.08-earth-moon-sun-phases.svg
-    alt: "An Earth–Moon–Sun diagram. On the left, a large circle labeled Sun sends light rays to the right. In the center, a circle labeled Earth shows a lit day side and a dark night side, with an arrow showing it spins once in about 24 hours. Around the Earth, a dashed circle shows the Moon's orbit, with eight Moon positions spaced around it. Each Moon is half lit on the side facing the Sun, and each position is labeled with the phase seen from Earth: new moon, waxing crescent, first quarter, waxing gibbous, full moon, waning gibbous, last quarter, and waning crescent. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "An Earth–Moon–Sun diagram. On the left, a large circle labeled Sun sends light rays to the right. In the center, a circle labeled Earth shows a lit day side and a dark night side, with an arrow showing it spins once in about 24 hours."
     kind: image
     source: original
 duration_minutes: 55

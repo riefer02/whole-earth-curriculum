@@ -52,7 +52,7 @@ context_variants:
     note: Pair a confident speaker with a quieter learner so every voice is heard in the sharing
 assets:
   - path: assets/images/L.02.003.05-a-welcoming-group.svg
-    alt: A circle of diverse children — different skin tones and hair, one in a wheelchair, one wearing a hearing aid — opens up to let a new child in, with arms open. Around the circle, four labels name what welcome looks like — "say hi", "learn my name", "make room", "invite me in." The written words carry the meaning, not color, so the picture prints clearly in grayscale.
+    alt: "A circle of diverse children — different skin tones and hair, one in a wheelchair, one wearing a hearing aid — opens up to let a new child in, with arms open. Around the circle, four labels name what welcome looks like — \"say hi\", \"learn my name\", \"make room\", \"invite me in.\" The written."
     kind: image
     source: original
 duration_minutes: 45

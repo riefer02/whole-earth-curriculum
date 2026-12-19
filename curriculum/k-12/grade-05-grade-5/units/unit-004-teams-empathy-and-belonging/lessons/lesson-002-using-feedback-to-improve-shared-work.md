@@ -55,7 +55,7 @@ context_variants:
     note: Improve a real outdoor shared thing — a marked path, a tidy-up plan, a garden sign — using one piece of spoken feedback; no paper needed
 assets:
   - path: assets/images/L.05.004.02-improve-shared-work.svg
-    alt: 'A before-and-after panel. The top panel, labeled "before," shows a hand-drawn sign reading "water plants" with no order and an arrow pointing away. The bottom panel, labeled "after feedback," shows the same sign improved: it now reads "1. Fill can. 2. Water each plant. 3. Put can away." with a check mark. A small speech bubble at the side reads "Could you number the steps?" showing the feedback that prompted the change. Labels and the check, not color alone, carry the meaning.'
+    alt: "A before-and-after panel. The top panel, labeled \"before,\" shows a hand-drawn sign reading \"water plants\" with no order and an arrow pointing away. The bottom panel, labeled \"after feedback,\" shows the same sign improved: it now reads \"1. Fill can. 2. Water each plant. 3. Put can away.\" with a check mark."
     kind: image
     source: original
 duration_minutes: 45

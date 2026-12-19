@@ -56,7 +56,7 @@ context_variants:
     note: Find one real population (one kind of insect or plant) and the wider community around it, then say who eats whom; no paper needed
 assets:
   - path: assets/images/L.06.011.05-population-community-predator-prey.svg
-    alt: "A three-part diagram. The top left panel shows many grasshoppers inside a dashed oval labeled 'A POPULATION: all the grasshoppers in this meadow.' The top right panel shows grass, a grasshopper, a mouse, and a hawk together, labeled 'A COMMUNITY: all the living things there together.' The bottom panel shows a four-step cycle: 'Many mice, so hawks eat well,' then 'Hawk numbers rise,' then 'Fewer mice, so hawks eat less,' then 'Hawk numbers fall, mice recover.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A three-part diagram. The top left panel shows many grasshoppers inside a dashed oval labeled 'A POPULATION: all the grasshoppers in this meadow.' The top right panel shows grass, a grasshopper, a mouse, and a hawk together, labeled 'A COMMUNITY: all the living things there together.'"
     kind: image
     source: original
 duration_minutes: 50

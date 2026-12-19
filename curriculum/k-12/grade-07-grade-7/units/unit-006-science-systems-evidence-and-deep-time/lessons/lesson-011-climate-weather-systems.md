@@ -56,7 +56,7 @@ context_variants:
     note: Observe today's weather outdoors and name what part of the system (sun, wind, water, land) is making it; compare with the region's climate
 assets:
   - path: assets/images/L.07.006.11-climate-weather-systems.svg
-    alt: 'A cross-section diagram titled "Atmosphere, Oceans, and Land." The Sun shines on an atmosphere band (air, greenhouse gases, clouds), an ocean with a looping current arrow, and land with mountains. Arrows show sunlight in, evaporation from ocean to clouds, and heat moving. A box contrasts "Weather = today''s conditions" with "Climate = the long-term pattern."'
+    alt: "A cross-section diagram titled \"Atmosphere, Oceans, and Land.\" The Sun shines on an atmosphere band (air, greenhouse gases, clouds), an ocean with a looping current arrow, and land with mountains. Arrows show sunlight in, evaporation from ocean to clouds, and heat moving."
     kind: image
     source: original
 duration_minutes: 50

@@ -52,7 +52,7 @@ context_variants:
     note: Discuss aloud what you would keep and what you would lose if this whole school ran in a language you barely knew
 assets:
   - path: assets/images/L.11.004.14-classroom-languages.svg
-    alt: A classroom with four children, each holding a sign with a different home language, and a blackboard with a single language of instruction. Lines show one child's language matching the board while the others' do not. A note reads that when school speaks only one language, some children learn in theirs — and some must learn in a stranger's
+    alt: "A classroom with four children, each holding a sign with a different home language, and a blackboard with a single language of instruction. Lines show one child's language matching the board while the others' do not."
     kind: image
     source: original
 duration_minutes: 55

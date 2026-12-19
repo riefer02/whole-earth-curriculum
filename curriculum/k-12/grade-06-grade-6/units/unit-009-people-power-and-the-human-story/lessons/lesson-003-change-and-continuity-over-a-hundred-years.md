@@ -57,7 +57,7 @@ context_variants:
     note: Walk around your own place and name one thing that has changed and one that has stayed the same in living memory; no paper needed
 assets:
   - path: assets/images/L.06.009.03-change-and-continuity.svg
-    alt: "A two-part diagram about one society across about a hundred years. The top part, labeled 'CHANGE — what became different,' shows a rising city skyline labeled 'the Songhai empire grew; Timbuktu became a great center of learning.' The bottom part, labeled 'CONTINUITY — what stayed the same,' shows a winding river with a boat, a field, and a figure labeled 'the Niger River still shaped farming and trade; griots still passed history by word.' A note reads 'about a hundred years, 1464–1591.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-part diagram about one society across about a hundred years. The top part, labeled 'CHANGE — what became different,' shows a rising city skyline labeled 'the Songhai empire grew; Timbuktu became a great center of learning.'"
     kind: image
     source: original
 duration_minutes: 50

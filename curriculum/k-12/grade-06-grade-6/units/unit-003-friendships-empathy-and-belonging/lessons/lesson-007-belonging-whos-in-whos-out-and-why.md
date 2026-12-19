@@ -56,7 +56,7 @@ context_variants:
     note: Make a real circle with rope or stones, stand some in and one out, and talk through the why and the opening; no paper needed
 assets:
   - path: assets/images/L.06.003.07-belonging-in-out.svg
-    alt: A large circle contains several figures of varied skin tones and one wheelchair user, all facing inward. One figure stands outside the circle, looking in. Arrows ask "why are they out?" and "what would open the circle?" A dashed opening in the circle is labeled "a way in." Labels and the dashed opening, not color alone, carry the meaning.
+    alt: "A large circle contains several figures of varied skin tones and one wheelchair user, all facing inward. One figure stands outside the circle, looking in. Arrows ask \"why are they out?\" and \"what would open the circle?\" A dashed opening in the circle is labeled \"a way in.\""
     kind: image
     source: original
 duration_minutes: 45

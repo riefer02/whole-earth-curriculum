@@ -51,7 +51,7 @@ context_variants:
     note: Older learners model "when you do this, I might feel…" then younger learners try
 assets:
   - path: assets/images/L.02.010.02-how-acts-reach-others-feelings.svg
-    alt: "Two rows show how an act reaches a feeling, drawn as an arrow from act to feeling. Top row: a child offers a cracker to another, an arrow, then a glad face, labeled kind act reaches a warm feeling. Bottom row: a child grabs a toy away, an arrow, then a sad face, labeled unkind act reaches a hurt feeling. The arrows and labels, not color, carry the meaning."
+    alt: "Two rows show how an act reaches a feeling, drawn as an arrow from act to feeling. Top row: a child offers a cracker to another, an arrow, then a glad face, labeled kind act reaches a warm feeling. Bottom row: a child grabs a toy away, an arrow, then a sad face, labeled unkind act reaches a hurt feeling."
     kind: image
     source: original
 duration_minutes: 45

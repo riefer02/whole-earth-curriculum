@@ -53,12 +53,7 @@ context_variants:
     note: Meet a need outdoors — a stick bridge over a puddle, a stone ring to hold a pot — and improve it after testing
 assets:
   - path: assets/images/L.03.007.07-imagine-plan-make-improve.svg
-    alt: >-
-      A four-step design loop shown as four boxes joined by arrows in a circle:
-      imagine (a thought bubble with a pencil holder), plan (a small drawing), make
-      (hands building), and improve (a test-and-fix arrow), with the word "loop"
-      nearby. Each box is labeled and uses a simple icon, so the picture prints clearly
-      in grayscale.
+    alt: "A four-step design loop shown as four boxes joined by arrows in a circle: imagine (a thought bubble with a pencil holder), plan (a small drawing), make (hands building), and improve (a test-and-fix arrow), with the word \"loop\" nearby. Each box is labeled and uses a simple icon, ."
     kind: image
     source: original
 duration_minutes: 50

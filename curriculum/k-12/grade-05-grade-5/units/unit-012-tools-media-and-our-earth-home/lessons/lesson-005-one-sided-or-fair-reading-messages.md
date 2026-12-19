@@ -56,7 +56,7 @@ context_variants:
     note: Read a message about a local place (a new road, a market, a field) aloud and discuss benefits, concerns, and voices while standing where they can point; no paper needed
 assets:
   - path: assets/images/L.05.012.05-one-sided-or-fair.svg
-    alt: "A comparison of a one-sided message and fair reporting. The left panel, labeled 'a one-sided message,' shows a speech bubble reading 'The new road brings JOBS! Wonderful for everyone!' with a single happy face. The right panel, labeled 'fair reporting would add,' lists three items: 'the benefits (jobs, faster travel),' 'the concerns (homes and trees lost, air and noise),' and 'who is speaking (the builder? neighbors? families who live there?).' A bottom band reads 'fair reporting includes all sides, evidence, and who is speaking.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A comparison of a one-sided message and fair reporting. The left panel, labeled 'a one-sided message,' shows a speech bubble reading 'The new road brings JOBS! Wonderful for everyone!' with a single happy face."
     kind: image
     source: original
 duration_minutes: 50

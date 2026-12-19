@@ -58,7 +58,7 @@ context_variants:
     note: Learners who need more support weigh just two reasons (one for, one against); learners ready for more weigh several on each side before deciding
 assets:
   - path: assets/images/L.03.010.01-reasons-for-and-against.svg
-    alt: "A balance scale with two pans helps weigh a choice. The left pan, labeled 'for,' holds two labeled reasons: 'they are hungry' and 'sharing feels kind.' The right pan, labeled 'against,' holds one labeled reason: 'I wanted it first.' The 'for' side sits lower, so a banner reads 'the reasons for win — I will share.' A second small panel shows the same choice sorted into a two-column chart with 'for' and 'against' lists. Labels, the two pans, and the reasons, not color, carry the meaning."
+    alt: "A balance scale with two pans helps weigh a choice. The left pan, labeled 'for,' holds two labeled reasons: 'they are hungry' and 'sharing feels kind.' The right pan, labeled 'against,' holds one labeled reason: 'I wanted it first.' The 'for' side sits lower, so a banner reads 'the reasons for win — I will share.'"
     kind: image
     source: original
 duration_minutes: 45

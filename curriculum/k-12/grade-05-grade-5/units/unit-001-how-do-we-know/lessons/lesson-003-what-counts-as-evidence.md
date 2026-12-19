@@ -59,12 +59,7 @@ context_variants:
     note: Record three things about one tree or wall — exact detail, time, place — using chalk marks or a dictated note
 assets:
   - path: assets/images/L.05.001.03-evidence-three-checks.svg
-    alt: >-
-      A clipboard titled "Three checks for evidence" with three checked rows: "exact
-      — a number or clear detail," "recorded — written at the time," and "checkable
-      — someone else can look." Below the clipboard, an example strip reads "14 cm on
-      Monday, 19 cm on Friday" beside a small ruler, showing a record that passes all
-      three checks.
+    alt: "A clipboard titled \"Three checks for evidence\" with three checked rows: \"exact — a number or clear detail,\" \"recorded — written at the time,\" and \"checkable — someone else can look.\" Below the clipboard, an example strip reads \"14 cm on Monday, 19 cm on Friday\" beside a small ruler…"
     kind: image
     source: original
 duration_minutes: 50

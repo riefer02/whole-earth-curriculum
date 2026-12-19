@@ -59,7 +59,7 @@ context_variants:
     note: Build a tiny nonfiction text from three real observations outside, then act a short scene in the open air, noticing how space changes a performance
 assets:
   - path: assets/images/L.06.004.08-reading-nonfiction-and-drama.svg
-    alt: Two pages side by side. The left page is labeled "nonfiction — information" and shows a heading ("How Rain Reaches the River"), three fact lines with a check mark each, and the label "facts — can be checked." The right page is labeled "drama — a play" and shows two character names with dialogue lines and a bracketed stage direction "(she sets the basket down slowly)" labeled "stage direction." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "Two pages side by side. The left page is labeled \"nonfiction — information\" and shows a heading (\"How Rain Reaches the River\"), three fact lines with a check mark each, and the label \"facts — can be checked.\""
     kind: image
     source: original
 duration_minutes: 50

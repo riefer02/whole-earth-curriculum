@@ -53,7 +53,7 @@ context_variants:
     note: Group by comfort with speaking; every pair works the same five steps, and confident speakers model the "say what you need" turn
 assets:
   - path: assets/images/L.04.003.02-negotiating-a-fair-fix.svg
-    alt: Two children sitting across a small table working out a disagreement. Between them is a balance scale with two pans that sit level, labeled "what I need" and "what you need". Speech bubbles read "Let's find a fix we both like" and "Both of us win something". A caption lists the steps "name it → needs → options → choose → check". The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "Two children sitting across a small table working out a disagreement. Between them is a balance scale with two pans that sit level, labeled \"what I need\" and \"what you need\". Speech bubbles read \"Let's find a fix we both like\" and \"Both of us win something\"."
     kind: image
     source: original
 duration_minutes: 45

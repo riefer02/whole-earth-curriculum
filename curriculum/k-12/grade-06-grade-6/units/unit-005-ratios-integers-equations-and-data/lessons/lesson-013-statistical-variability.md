@@ -57,7 +57,7 @@ context_variants:
     note: Measure a real varying quantity outdoors (leaf lengths, pebble sizes) and build a dot plot with found objects
 assets:
   - path: assets/images/L.06.005.13-statistical-variability.svg
-    alt: 'A dot plot of daily rainfall in millimeters across fourteen days. Dots are stacked at values 0, 1, 2, 3, 4, 5, and 6 millimeters. A vertical line marks the center near 3, a double-headed bracket shows the spread from 0 to 6, and a label notes the shape is roughly symmetric with one peak. Labels, numbers, and position, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A dot plot of daily rainfall in millimeters across fourteen days. Dots are stacked at values 0, 1, 2, 3, 4, 5, and 6 millimeters. A vertical line marks the center near 3, a double-headed bracket shows the spread from 0 to 6, and a label notes the shape is roughly symmetric with one peak."
     kind: image
     source: original
 duration_minutes: 50

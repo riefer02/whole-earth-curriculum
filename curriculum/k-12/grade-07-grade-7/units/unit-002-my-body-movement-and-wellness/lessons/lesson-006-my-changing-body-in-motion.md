@@ -53,7 +53,7 @@ context_variants:
     note: On open ground, try the same movement at two reaches or two tempos and feel the difference; name the adaptation with no paper needed
 assets:
   - path: assets/images/L.07.002.06-my-changing-body-in-motion.svg
-    alt: Two human figures side by side. The left figure is shorter and younger, labeled before the growth spurt. The right figure is taller with lengthened limbs, labeled during the growth spurt, with a small dot marking the center of gravity moved slightly higher. A caption reads every pace is normal. One figure uses a walking aid, shown as an ordinary part of the picture.
+    alt: "Two human figures side by side. The left figure is shorter and younger, labeled before the growth spurt. The right figure is taller with lengthened limbs, labeled during the growth spurt, with a small dot marking the center of gravity moved slightly higher. A caption reads every pace is normal."
     kind: image
     source: original
 duration_minutes: 50

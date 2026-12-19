@@ -58,7 +58,7 @@ context_variants:
     note: Find a pond, puddle, or damp soil and imagine the single-celled life in it; use the diagram to name what its one cell must do
 assets:
   - path: assets/images/L.06.006.05-cell-basic-unit.svg
-    alt: "A diagram of cells as the basic unit of life. On the left, an animal cell is shown as a rounded shape with a labeled outer membrane, a central labeled nucleus, and labeled cytoplasm filling the inside. In the middle, a plant cell is shown as a more boxy shape with a thick labeled cell wall outside the membrane, a nucleus, cytoplasm, and small labeled chloroplasts. On the right, a single-celled organism (an amoeba) is shown as one irregular cell with a nucleus and a caption reading 'one cell = one whole living thing.' A title reads: cells are the basic unit of life. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram of cells as the basic unit of life. On the left, an animal cell is shown as a rounded shape with a labeled outer membrane, a central labeled nucleus, and labeled cytoplasm filling the inside."
     kind: image
     source: original
 duration_minutes: 50

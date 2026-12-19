@@ -55,7 +55,7 @@ context_variants:
     note: Choose an outdoor action — clearing a path, watering shared plants, a litter walk — plan it aloud, do it, and reflect in a circle
 assets:
   - path: assets/images/L.05.011.08-collective-action-cycle.svg
-    alt: 'A circular three-step diagram labeled "plan," "do," and "reflect," with arrows flowing from one to the next in a loop. In the center, three children work together carrying a bundle, with the caption "collective action for the common good." Each step has one sentence: plan (choose the action and roles), do (carry it out together), reflect (what worked, what to change). Labels, arrows, and shapes carry the meaning, not color alone.'
+    alt: "A circular three-step diagram labeled \"plan,\" \"do,\" and \"reflect,\" with arrows flowing from one to the next in a loop. In the center, three children work together carrying a bundle, with the caption \"collective action for the common good.\""
     kind: image
     source: original
 duration_minutes: 45

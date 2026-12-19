@@ -60,12 +60,7 @@ context_variants:
     note: Test drying in sun and shade with two identical cloths, timing with counted seconds; present the CER in a circle
 assets:
   - path: assets/images/L.05.001.10-claim-evidence-reasoning.svg
-    alt: >-
-      Three stacked blocks. The top block is labelled "Claim" and reads "one sentence
-      that answers your question." The middle block is labelled "Evidence" and reads
-      "numbers, units, and three trials." The bottom block is labelled "Reasoning" and
-      reads "why this evidence supports the claim." Arrows connect the blocks downward,
-      and a side note asks what else could explain the result.
+    alt: "Three stacked blocks. The top block is labelled \"Claim\" and reads \"one sentence that answers your question.\" The middle block is labelled \"Evidence\" and reads \"numbers, units, and three trials.\" The bottom block is labelled \"Reasoning\" and reads \"why this evidence supports the claim.\""
     kind: image
     source: original
 duration_minutes: 60

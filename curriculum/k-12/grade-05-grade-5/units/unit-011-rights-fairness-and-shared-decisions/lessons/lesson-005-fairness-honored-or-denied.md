@@ -55,7 +55,7 @@ context_variants:
     note: Use two marked areas as 'honored' and 'denied'; for each spoken example, learners stand in the matching area and name who benefited
 assets:
   - path: assets/images/L.05.011.05-fairness-honored-or-denied.svg
-    alt: 'A two-panel comparison. The left panel, labeled "fairness honored," shows three children each holding a bowl of equal size, with a caption "everyone gets a turn — all benefit." The right panel, labeled "fairness denied," shows one child holding all three bowls while two children hold empty hands, with a caption "one gains, others are left out." Each panel has a "who benefits?" label. Shapes, labels, and counts carry the meaning, not color alone.'
+    alt: "A two-panel comparison. The left panel, labeled \"fairness honored,\" shows three children each holding a bowl of equal size, with a caption \"everyone gets a turn — all benefit.\" The right panel, labeled \"fairness denied,\" shows one child holding all three bowls while two children hold empty hands…"
     kind: image
     source: original
 duration_minutes: 45

@@ -56,7 +56,7 @@ context_variants:
     note: Use a rope or a line of people outdoors; drop a leaf in moving water and watch it bob in place as ripples pass
 assets:
   - path: assets/images/L.07.006.09-waves-carry-energy.svg
-    alt: 'A labeled diagram titled "Anatomy of a Wave." A wavy line crosses a dashed rest line. Labels point to "crest" (highest point), "trough" (lowest point), "amplitude" (height from rest to crest, vertical arrow), and "wavelength" (distance from crest to crest, horizontal arrow). A note reads "a wave carries energy, not stuff — the medium moves in place while energy travels."'
+    alt: "A labeled diagram titled \"Anatomy of a Wave.\" A wavy line crosses a dashed rest line. Labels point to \"crest\" (highest point), \"trough\" (lowest point), \"amplitude\" (height from rest to crest, vertical arrow), and \"wavelength\" (distance from crest to crest, horizontal arrow)."
     kind: image
     source: original
 duration_minutes: 50

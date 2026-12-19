@@ -56,7 +56,7 @@ context_variants:
     note: Step the four counts on open ground or along a path, counting aloud; tally in the dirt with marks
 assets:
   - path: assets/images/L.06.002.03-traveling-step.svg
-    alt: Four footprints in a row showing the traveling step. Count 1 is a foot stepping to the side, count 2 is a foot crossing behind, count 3 steps to the side again, and count 4 taps the feet together. Each footprint is labeled with its count number. A caption reads "Side, cross behind, side, tap — the traveling step." Labels, not color alone, carry the meaning.
+    alt: "Four footprints in a row showing the traveling step. Count 1 is a foot stepping to the side, count 2 is a foot crossing behind, count 3 steps to the side again, and count 4 taps the feet together. Each footprint is labeled with its count number. A caption reads \"Side, cross behind, side, tap — the traveling step.\""
     kind: image
     source: original
 duration_minutes: 45

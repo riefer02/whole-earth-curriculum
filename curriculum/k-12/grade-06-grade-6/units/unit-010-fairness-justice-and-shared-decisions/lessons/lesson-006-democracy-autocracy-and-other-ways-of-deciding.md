@@ -56,7 +56,7 @@ context_variants:
     note: Try the same small decision outdoors three ways — vote by raising hands, one person decides, talk until all agree — and name a strength and limit of each from the felt experience
 assets:
   - path: assets/images/L.06.010.06-ways-of-deciding.svg
-    alt: "Three side-by-side panels comparing ways of deciding. Left panel 'democracy': several raised hands and a vote tally, with 'strength: many voices heard' and 'limit: majority can overlook a minority.' Middle panel 'autocracy': a single figure at a desk, with 'strength: fast, clear decision' and 'limit: one voice, others may not be heard.' Right panel 'consensus': a talking circle of diverse figures, with 'strength: everyone agrees' and 'limit: can take a long time.' Labels, shapes, and counts carry the meaning, not color alone."
+    alt: "Three side-by-side panels comparing ways of deciding. Left panel 'democracy': several raised hands and a vote tally, with 'strength: many voices heard' and 'limit: majority can overlook a minority.' Middle panel 'autocracy': a single figure at a desk…"
     kind: image
     source: original
 duration_minutes: 45

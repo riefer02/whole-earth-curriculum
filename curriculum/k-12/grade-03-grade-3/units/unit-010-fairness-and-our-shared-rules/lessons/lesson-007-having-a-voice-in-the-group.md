@@ -59,7 +59,7 @@ context_variants:
     note: Learners who need more support name one situation where a voice was missed; learners ready for more explain what changed once the voice was heard
 assets:
   - path: assets/images/L.03.010.07-having-a-voice-in-the-group.svg
-    alt: "Two panels compare a voice heard and a voice not heard. Left, labeled 'voice heard': a circle of children passes a turn marker; one child speaks while others lean in and listen, with a caption 'every voice gets a turn.' Right, labeled 'voice not heard': a child raises a hand while others talk over them and a decision is made without them, with a caption 'a voice was missed.' A note below reads 'when a voice is missed, good ideas are lost and someone feels left out.' Labels and the two scenes, not color, carry the meaning."
+    alt: "Two panels compare a voice heard and a voice not heard. Left, labeled 'voice heard': a circle of children passes a turn marker; one child speaks while others lean in and listen, with a caption 'every voice gets a turn.'"
     kind: image
     source: original
 duration_minutes: 45

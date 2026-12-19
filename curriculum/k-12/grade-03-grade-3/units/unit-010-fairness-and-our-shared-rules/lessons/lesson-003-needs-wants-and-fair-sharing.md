@@ -57,7 +57,7 @@ context_variants:
     note: Learners who need more support sort a few clear cards (water vs. sweets); learners ready for more also explain why a need matters more to fairness than a want
 assets:
   - path: assets/images/L.03.010.03-needs-wants-and-fair-sharing.svg
-    alt: "A two-circle sort separates needs from wants. The left circle, labeled 'need — everyone must have enough,' holds icons for food, water, shelter, safety, health, learning, and rest. The right circle, labeled 'want — nice but not needed to live,' holds icons for a toy, sweets, and a fancy gadget. A banner at the bottom reads 'fair means everyone's needs are met first.' Icons and labels, not color, carry the meaning."
+    alt: "A two-circle sort separates needs from wants. The left circle, labeled 'need — everyone must have enough,' holds icons for food, water, shelter, safety, health, learning, and rest. The right circle, labeled 'want — nice but not needed to live,' holds icons for a toy, sweets, and a fancy gadget."
     kind: image
     source: original
 duration_minutes: 45

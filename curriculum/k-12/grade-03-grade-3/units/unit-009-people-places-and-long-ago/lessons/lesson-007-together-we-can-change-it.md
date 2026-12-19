@@ -56,7 +56,7 @@ context_variants:
     note: Learners who grasp the story quickly coach peers by asking "what did they do first? what did it change?" rather than telling
 assets:
   - path: assets/images/L.03.009.07-together-we-can-change-it.svg
-    alt: "Three panels tell a gentle, hopeful story of people working together to change something unfair. The first shows a person noticing an unfair rule, with a question mark, labeled 'notice.' The second shows a long line of people walking peacefully together, labeled 'work together, peacefully.' The third shows people at the shore gathering salt under a sun, with a check mark, labeled 'change it — and it changes.' Labels and shapes, not color, carry the meaning so it prints in grayscale."
+    alt: "Three panels tell a gentle, hopeful story of people working together to change something unfair. The first shows a person noticing an unfair rule, with a question mark, labeled 'notice.' The second shows a long line of people walking peacefully together, labeled 'work together, peacefully.'"
     kind: image
     source: original
 duration_minutes: 50

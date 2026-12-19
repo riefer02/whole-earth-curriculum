@@ -60,7 +60,7 @@ context_variants:
     note: Try moving a heavy object with and without rollers (logs or round stones) to feel the wheel's effect, then talk about before and after; no paper needed
 assets:
   - path: assets/images/L.05.010.03-tools-change-lives.svg
-    alt: "A before-and-after chain titled 'Writing changed how people lived and worked.' On the left, under 'before writing,' a figure with a furrowed brow holds a hand to their head above the note 'people had to remember everything, and ideas could only travel if people traveled.' A broken arrow leads to the right, under 'after writing,' where a figure marks a clay tablet with a stylus above the note 'records were kept, trade was counted, and laws and stories could travel farther and last longer.' A caption reads 'A tool changes the work; the work changes the life.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A before-and-after chain titled 'Writing changed how people lived and worked.' On the left, under 'before writing,' a figure with a furrowed brow holds a hand to their head above the note 'people had to remember everything, and ideas could only travel if people traveled.'"
     kind: image
     source: original
 duration_minutes: 50

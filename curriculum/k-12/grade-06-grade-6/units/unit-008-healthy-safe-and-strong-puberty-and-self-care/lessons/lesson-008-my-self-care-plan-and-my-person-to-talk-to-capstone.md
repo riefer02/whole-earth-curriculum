@@ -61,7 +61,7 @@ context_variants:
     note: Draw the plan's boxes on the ground, step to each in turn, and say the trusted person and the self-care action aloud
 assets:
   - path: assets/images/L.06.008.08-self-care-plan.svg
-    alt: A one-page plan diagram titled "my self-care plan." Three boxes show "my trusted person" (someone I can talk to, two figures, one listening), "my self-care action" (what I do when I notice stress — a glass of water, slow breaths, and a figure stretching), and "what I know now" (small icons for the unit's ideas — a growing figure, a plate of food, a road, a phone). A caption reads "A plan I can carry forward." Labels, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A one-page plan diagram titled \"my self-care plan.\" Three boxes show \"my trusted person\" (someone I can talk to, two figures, one listening), \"my self-care action\" (what I do when I notice stress — a glass of water, slow breaths, and a figure stretching)…"
     kind: image
     source: original
 duration_minutes: 50

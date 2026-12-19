@@ -52,7 +52,7 @@ context_variants:
     note: Pair a learner who "can" a skill with one who is "not yet," so the first teaches and both grow
 assets:
   - path: assets/images/L.02.001.07-still-learning.svg
-    alt: 'A growth ladder with three rungs labeled "not yet," "with help," and "on my own," and a small climber stepping from "not yet" up toward "on my own." Beside the ladder, a speech bubble says "Not yet means I am still learning." A note at the bottom says everyone is learning something, and "not yet" is information, not a verdict. Shapes and words, not color, carry the meaning.'
+    alt: "A growth ladder with three rungs labeled \"not yet,\" \"with help,\" and \"on my own,\" and a small climber stepping from \"not yet\" up toward \"on my own.\" Beside the ladder, a speech bubble says \"Not yet means I am still learning.\""
     kind: image
     source: original
 duration_minutes: 45

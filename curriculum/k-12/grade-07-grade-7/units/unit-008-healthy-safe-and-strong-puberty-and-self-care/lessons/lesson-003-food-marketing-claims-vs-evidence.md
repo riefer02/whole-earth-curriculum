@@ -53,7 +53,7 @@ context_variants:
     note: At a market, stall, or shop window, find one food sign and name its claim, then ask one evidence question — no paper needed
 assets:
   - path: assets/images/L.07.008.03-food-claim-vs-evidence.svg
-    alt: "Two panels. Left panel, labeled The claim, shows a food package with a speech bubble reading Makes you strong! Right panel, labeled The evidence, shows a checklist: What is actually in it? What does the label list? What do independent tests show? Who is saying it, and why? Caption: A claim is what they say; evidence is what can be checked."
+    alt: "Two panels. Left panel, labeled The claim, shows a food package with a speech bubble reading Makes you strong! Right panel, labeled The evidence, shows a checklist: What is actually in it? What does the label list? What do independent tests show? Who is saying it, and why?"
     kind: image
     source: original
 duration_minutes: 50

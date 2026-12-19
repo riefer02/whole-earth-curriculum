@@ -55,7 +55,7 @@ context_variants:
     note: Group by comfort with speaking, not age; confident speakers model first, and every group practices the same words
 assets:
   - path: assets/images/L.02.003.01-words-that-encourage.svg
-    alt: Two children side by side. The first is climbing a small hill with a worried face while the second, cheering beside them, sends two speech bubbles reading "You can do it!" and "Nice try!" A heart floats between them, and two smaller bubbles hold the words in other languages — "¡Sí puedes!" and "Unaweza!" — with the note that every language has its own way to cheer someone on. The written words carry the meaning, not color, so the picture prints clearly in grayscale.
+    alt: "Two children side by side. The first is climbing a small hill with a worried face while the second, cheering beside them, sends two speech bubbles reading \"You can do it!\" and \"Nice try!\" A heart floats between them, and two smaller bubbles hold the words in other languages — \"¡Sí puedes!\""
     kind: image
     source: original
 duration_minutes: 45

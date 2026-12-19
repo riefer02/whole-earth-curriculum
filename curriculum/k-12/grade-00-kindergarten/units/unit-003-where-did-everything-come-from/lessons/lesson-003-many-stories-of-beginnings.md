@@ -45,12 +45,7 @@ materials_enriched:
     notes: Let learners hear a real storyteller's voice if one is accessible
 assets:
   - path: assets/images/L.00.003.03-many-stories-of-beginnings.svg
-    alt: >-
-      Four equal side-by-side panels showing beginning stories held without
-      ranking: a golden egg that splits and lets light out, a sky and an earth
-      held apart with light between them, water with scattered soil forming dry
-      land, and a winding river through hills with a dotted path. Each panel is
-      labeled with its name and place.
+    alt: "Four equal side-by-side panels showing beginning stories held without ranking: a golden egg that splits and lets light out, a sky and an earth held apart with light between them, water with scattered soil forming dry land, and a winding river through hills with a dotted path."
     kind: image
     source: original
 context_variants:

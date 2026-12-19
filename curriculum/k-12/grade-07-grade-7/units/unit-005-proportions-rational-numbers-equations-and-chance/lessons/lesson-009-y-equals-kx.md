@@ -55,7 +55,7 @@ context_variants:
     note: Use found objects to find "per one," then write y = kx in the dust or on a slate
 assets:
   - path: assets/images/L.07.005.09-y-equals-kx.svg
-    alt: 'A diagram of the proportional equation y = kx. A table shows x = 1, 2, 3 and y = 3, 6, 9, with k = 3 circled. A graph shows the line y = 3x rising steeply through the origin. The equation y = 3x is written large, with an arrow labeling "k = 3 is the constant of proportionality — the amount of y for each 1 of x." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A diagram of the proportional equation y = kx. A table shows x = 1, 2, 3 and y = 3, 6, 9, with k = 3 circled. A graph shows the line y = 3x rising steeply through the origin. The equation y = 3x is written large, with an arrow labeling \"k = 3 is the constant of proportionality — the amount of y for each 1 of x.\""
     kind: image
     source: original
 duration_minutes: 50

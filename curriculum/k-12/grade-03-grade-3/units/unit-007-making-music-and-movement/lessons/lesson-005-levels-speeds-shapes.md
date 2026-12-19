@@ -55,14 +55,7 @@ context_variants:
     note: Move like the world outside — tall as a tree (high), low as a stone (low), fast as rain, slow as a cloud — in an open space
 assets:
   - path: assets/images/L.03.007.05-levels-speeds-shapes.svg
-    alt: >-
-      Three figures show movement at three levels. The left figure reaches high and is
-      labeled "high level." The middle figure stands at a middle height labeled "middle
-      level." The right figure is seated low and is labeled "low level." Small arrows
-      labeled "fast" and "slow" show speed, and a round shape and an angular shape show
-      two body shapes. The figures vary in skin tone and one is seated, showing every
-      body can move. Labels carry all meaning, so the picture prints clearly in
-      grayscale.
+    alt: "Three figures show movement at three levels. The left figure reaches high and is labeled \"high level.\" The middle figure stands at a middle height labeled \"middle level.\" The right figure is seated low and is labeled \"low level.\""
     kind: image
     source: original
 duration_minutes: 45

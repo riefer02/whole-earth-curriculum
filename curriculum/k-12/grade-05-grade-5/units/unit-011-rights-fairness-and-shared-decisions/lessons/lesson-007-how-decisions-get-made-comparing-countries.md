@@ -56,7 +56,7 @@ context_variants:
     note: Use the three corners outdoors; name examples and move to the matching corner, then say who decides and how
 assets:
   - path: assets/images/L.05.011.07-comparing-countries.svg
-    alt: 'A three-column comparison chart. The first column, labeled "talking together (consensus)," shows a circle of people with a speech bubble and a note "everyone talks until they agree." The second, labeled "direct votes," shows a hand dropping a ballot into a box with a note "citizens vote on laws." The third, labeled "choosing representatives," shows people raising hands toward one elected figure with a note "citizens choose who decides." Each column asks "who decides?" Labels, icons, and shapes carry the meaning, not color alone.'
+    alt: "A three-column comparison chart. The first column, labeled \"talking together (consensus),\" shows a circle of people with a speech bubble and a note \"everyone talks until they agree.\" The second, labeled \"direct votes,\" shows a hand dropping a ballot into a box with a note \"citizens vote on laws.\""
     kind: image
     source: original
 duration_minutes: 45

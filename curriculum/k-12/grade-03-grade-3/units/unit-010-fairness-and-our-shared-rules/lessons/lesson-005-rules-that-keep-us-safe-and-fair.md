@@ -55,7 +55,7 @@ context_variants:
     note: Learners who need more support sort rules into "keeps us safe" or "keeps us fair"; learners ready for more also name the reason behind each rule
 assets:
   - path: assets/images/L.03.010.05-rules-that-keep-us-safe-and-fair.svg
-    alt: "A two-column chart matches rules to their reasons. Left column, labeled 'rule,' lists: wait your turn, wash hands before eating, walk inside, share the tools, one voice at a time. Right column, labeled 'why,' pairs each with a reason: so everyone gets a turn, so germs don't spread, so no one gets bumped, so everyone can work, so every voice is heard. Arrows connect each rule to its reason. Labels and the arrows, not color, carry the meaning."
+    alt: "A two-column chart matches rules to their reasons. Left column, labeled 'rule,' lists: wait your turn, wash hands before eating, walk inside, share the tools, one voice at a time. Right column, labeled 'why,' pairs each with a reason: so everyone gets a turn…"
     kind: image
     source: original
 duration_minutes: 45

@@ -58,7 +58,7 @@ context_variants:
     note: Older learners help younger ones label their four parts and run the closing celebration
 assets:
   - path: assets/images/L.00.012.08-tools-media-and-our-earth-home.svg
-    alt: "A big circle, the Earth home, is divided into four parts. The first part, labeled \"Tool\", shows a spoon. The second, labeled \"Real / Pretend\", shows a leaf and a dragon side by side. The third, labeled \"Living\", shows a plant with a sun. The fourth, labeled \"Care\", shows two hands holding a heart. The four parts are clearly labeled and each drawing is simple, so the picture prints clearly in grayscale and brings the whole unit together: tools, real-and-pretend stories, living things, and care all belong to our one Earth home."
+    alt: "A big circle, the Earth home, is divided into four parts. The first part, labeled \"Tool\", shows a spoon. The second, labeled \"Real / Pretend\", shows a leaf and a dragon side by side. The third, labeled \"Living\", shows a plant with a sun. The fourth, labeled \"Care\", shows two hands holding a heart."
     kind: image
     source: original
 duration_minutes: 45

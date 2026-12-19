@@ -57,7 +57,7 @@ context_variants:
     note: Measure a real relationship outdoors (buckets of water, steps and distance) and plot it on a chalk grid
 assets:
   - path: assets/images/L.06.005.07-tables-graphs-two-quantities.svg
-    alt: 'A table and a graph of two quantities: number of buckets and liters of water carried. The table lists buckets 1, 2, 3, 4 with liters 3, 6, 9, 12. The graph plots the points (1,3), (2,6), (3,9), and (4,12) on a first-quadrant grid and connects them with a dashed line. A caption reads "liters = 3 × buckets — each bucket holds 3 liters." Labels, numbers, and position, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A table and a graph of two quantities: number of buckets and liters of water carried. The table lists buckets 1, 2, 3, 4 with liters 3, 6, 9, 12. The graph plots the points (1,3), (2,6), (3,9), and (4,12) on a first-quadrant grid and connects them with a dashed line."
     kind: image
     source: original
 duration_minutes: 50

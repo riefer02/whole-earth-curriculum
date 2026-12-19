@@ -58,7 +58,7 @@ context_variants:
     note: Stand in a shield pose and name three pressures pushing in, then step through pause–name–choose aloud; no paper needed
 assets:
   - path: assets/images/L.06.001.10-values-under-pressure.svg
-    alt: A diagram of a figure holding a shield labeled "my values" in the center. Three arrows press in from outside, labeled "stress," "distraction," and "peer pressure," and each meets a small pause bar. A three-step strip reads "pause — name what presses — choose what stays true." A caption reads "My values are my anchor when pressure pushes on me."
+    alt: "A diagram of a figure holding a shield labeled \"my values\" in the center. Three arrows press in from outside, labeled \"stress,\" \"distraction,\" and \"peer pressure,\" and each meets a small pause bar. A three-step strip reads \"pause — name what presses — choose what stays true.\""
     kind: image
     source: original
 duration_minutes: 50

@@ -57,12 +57,7 @@ context_variants:
     note: Use a local measurement — shade and sun temperatures over an afternoon — as the data, and state its limits
 assets:
   - path: assets/images/L.09.001.05-claim-data-limits.svg
-    alt: >-
-      A worked frame for an evidence-based explanation: a claim that sea level rose
-      about 0.20 metres from 1901 to 2018; the data — rates of 1.3, 1.9 and 3.7
-      millimetres per year over 71, 35 and 12 years, and a total with its likely
-      range; and the limits — a global mean hides local change, a range is not a
-      guarantee, and the table alone does not name a cause.
+    alt: "A worked frame for an evidence-based explanation: a claim that sea level rose about 0.20 metres from 1901 to 2018; the data — rates of 1.3, 1.9 and 3.7 millimetres per year over 71, 35 and 12 years, and a total with its likely range; and the limits — a global mean hides local change, a range is not a guarantee…"
     kind: image
     source: original
 duration_minutes: 55

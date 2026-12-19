@@ -56,7 +56,7 @@ context_variants:
     note: Divide a real outdoor job — clearing, gathering, building a trail marker — by skill and interest so everyone has a real part; no paper needed
 assets:
   - path: assets/images/L.05.004.03-fair-task-division.svg
-    alt: 'A team job chart with four rows, each showing a job, a small stick-figure person, and a check mark. Jobs are labeled "draw the title," "cut the pieces," "write the steps," and "check the work." A caption reads "Every job has a name beside it, and every person has a real part." The four figures have different skin tones and one uses a wheelchair, showing a diverse team. Labels and checks, not color alone, carry the meaning.'
+    alt: "A team job chart with four rows, each showing a job, a small stick-figure person, and a check mark. Jobs are labeled \"draw the title,\" \"cut the pieces,\" \"write the steps,\" and \"check the work.\" A caption reads \"Every job has a name beside it, and every person has a real part.\""
     kind: image
     source: original
 duration_minutes: 45

@@ -51,7 +51,7 @@ context_variants:
     note: Sit under a tree and take turns telling one real thing you saw outside and one pretend thing, signaling which is which
 assets:
   - path: assets/images/L.00.012.04-stories-real-and-pretend.svg
-    alt: "An open storybook with two pages. The left page, labeled \"Real story\", shows a bird sitting on a fence beside a small sun, things that really happen. The right page, labeled \"Pretend story\", shows a mouse wearing a tiny coat singing a song, with a music note and a speech bubble saying \"la la la\". The two pages are clearly labeled and the drawings differ in what they show, so the picture prints clearly in grayscale and shows that both a true story and a made-up story are worth telling."
+    alt: "An open storybook with two pages. The left page, labeled \"Real story\", shows a bird sitting on a fence beside a small sun, things that really happen. The right page, labeled \"Pretend story\", shows a mouse wearing a tiny coat singing a song, with a music note and a speech bubble saying \"la la la\"."
     kind: image
     source: original
 duration_minutes: 45

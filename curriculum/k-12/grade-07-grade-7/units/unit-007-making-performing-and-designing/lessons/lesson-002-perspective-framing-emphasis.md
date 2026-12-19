@@ -57,7 +57,7 @@ context_variants:
     note: Use a real scene — a tree, a doorway, a classmate — and move nearer and farther, and crouch low versus stand on a step, naming how the subject's size and power seem to change; no paper needed
 assets:
   - path: assets/images/L.07.007.02-framing-emphasis.svg
-    alt: "Three panels showing the same simple scene of a person walking toward a distant mountain, drawn three ways. The first, labeled 'Wide frame,' shows the whole landscape so the person looks small. The second, labeled 'Close frame,' zooms in on the person so they look important. The third, labeled 'Emphasis,' shows one dark, bold figure against a light field so the eye goes straight to it. Below, three notes explain low angle (subject looks powerful), high angle (subject looks small), and eye level (subject looks like an equal). Labels carry the meaning so it prints in grayscale."
+    alt: "Three panels showing the same simple scene of a person walking toward a distant mountain, drawn three ways. The first, labeled 'Wide frame,' shows the whole landscape so the person looks small. The second, labeled 'Close frame,' zooms in on the person so they look important."
     kind: image
     source: original
 duration_minutes: 55

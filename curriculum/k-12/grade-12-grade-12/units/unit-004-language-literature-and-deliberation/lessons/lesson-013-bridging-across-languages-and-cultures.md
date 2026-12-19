@@ -52,7 +52,7 @@ context_variants:
     note: Stand on two "banks" of an imagined river and pass a message across, first word-by-word, then meaning-by-meaning, and compare
 assets:
   - path: assets/images/L.12.004.13-bridging-across-languages-and-cultures.svg
-    alt: "A bridge spanning two banks, each holding a group of people with speech bubbles in different scripts. On the bridge stands a figure labeled bridge (interpreter/translator), carrying a message from one side to the other. Below, two notes contrast translation (written, revisable) and interpretation (spoken, in the moment). Labels carry the meaning, so it prints in grayscale."
+    alt: "A bridge spanning two banks, each holding a group of people with speech bubbles in different scripts. On the bridge stands a figure labeled bridge (interpreter/translator), carrying a message from one side to the other."
     kind: image
     source: original
 duration_minutes: 55

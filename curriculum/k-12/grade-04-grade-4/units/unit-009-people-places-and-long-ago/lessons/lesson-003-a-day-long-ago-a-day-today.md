@@ -61,7 +61,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "is this part the same as your day, or different?" rather than telling
 assets:
   - path: assets/images/L.04.009.03-a-day-long-ago-a-day-today.svg
-    alt: "Two panels compare a child's day long ago and today. The left panel, 'a child in Mohenjo-Daro, about 2500 BCE,' shows a brick house, a well for water, flatbread and dates, a clay toy cart, and learning from an elder. The right panel, 'me today,' shows a home with a water tap, a meal, a toy or game, and learning at a table. Between the panels, arrows point to 'changed' and 'stayed the same' items. Labels and shapes, not color, carry the meaning, so it prints in grayscale."
+    alt: "Two panels compare a child's day long ago and today. The left panel, 'a child in Mohenjo-Daro, about 2500 BCE,' shows a brick house, a well for water, flatbread and dates, a clay toy cart, and learning from an elder."
     kind: image
     source: original
 duration_minutes: 50

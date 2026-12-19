@@ -58,7 +58,7 @@ context_variants:
     note: Divide a real limited outdoor resource — gathered fruit, a shared blanket, turns at a tool — by equal or need-based shares, talking it through aloud
 assets:
   - path: assets/images/L.05.004.10-fair-division.svg
-    alt: 'A division diagram with two panels. The left panel, "equal shares," shows four circles each with three dots, all the same, labeled "same for each." The right panel, "need-based shares," shows four circles with different numbers of dots — one circle with more dots is labeled "greater need," and a caption reads "the goal: everyone has enough." Below, a caption reads "Fair can mean equal, or it can mean each gets what they need." Labels, counts, and sizes, not color alone, carry the meaning.'
+    alt: "A division diagram with two panels. The left panel, \"equal shares,\" shows four circles each with three dots, all the same, labeled \"same for each.\" The right panel, \"need-based shares,\" shows four circles with different numbers of dots…"
     kind: image
     source: original
 duration_minutes: 45

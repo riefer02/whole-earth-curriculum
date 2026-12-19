@@ -58,7 +58,7 @@ context_variants:
     note: Make a ground graph with sticks for axes and stones for bars; a taller bar is more stones, read left to right
 assets:
   - path: assets/images/L.06.006.02-graph-support-revise-claim.svg
-    alt: "A bar graph that supports or revises a claim. The horizontal axis lists cloth types: thin cotton, wool, paper, plastic. The vertical axis is labeled 'drops absorbed' with a scale from 0 to 20. Four bars rise to different heights: thin cotton reaches 18, wool reaches 14, paper reaches 9, and plastic reaches 2. Above the graph, a claim box reads: 'claim: the thickest cloth absorbs the most.' Below, a verdict box reads: 'the graph revises this claim — the thin cotton, not the thickest cloth, absorbed the most.' Labels, numbers, and bar heights, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A bar graph that supports or revises a claim. The horizontal axis lists cloth types: thin cotton, wool, paper, plastic. The vertical axis is labeled 'drops absorbed' with a scale from 0 to 20. Four bars rise to different heights: thin cotton reaches 18, wool reaches 14, paper reaches 9, and plastic reaches 2."
     kind: image
     source: original
 duration_minutes: 50

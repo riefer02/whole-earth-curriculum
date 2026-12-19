@@ -56,7 +56,7 @@ context_variants:
     note: Form a real circle, leave a gap, and invite one learner in while the group names what made them feel welcome; no paper needed
 assets:
   - path: assets/images/L.06.012.04-welcome-circle.svg
-    alt: A welcoming circle contains four figures of varied skin tones — one with a drum, one with shared food, one with a speech bubble reading "hello / hola," and one wheelchair user with a hearing aid. Just outside, a fifth figure stands with an open arm and a dashed arrow pointing through a gap into the circle, labeled "you are welcome." A banner reads "culture, language, ability — all belong, and it is ordinary."
+    alt: "A welcoming circle contains four figures of varied skin tones — one with a drum, one with shared food, one with a speech bubble reading \"hello / hola,\" and one wheelchair user with a hearing aid. Just outside, a fifth figure stands with an open arm and a dashed arrow pointing through a gap into the circle…"
     kind: image
     source: original
 duration_minutes: 50

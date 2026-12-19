@@ -56,7 +56,7 @@ context_variants:
     note: Learners who need more support use two clear pairs (shout-to-warn vs. shout-to-scare); learners ready for more invent a third pair of their own
 assets:
   - path: assets/images/L.03.010.02-same-act-different-situations.svg
-    alt: "Two rows show the same act in two situations. The act is 'shouting.' Top row, labeled good here: a child shouts 'Watch out!' to warn a friend about a falling branch; a checkmark and a caption say it protects someone. Bottom row, labeled not good here: a child shouts at another child who looks sad and small; an X and a caption say it hurts someone. The same act appears in both, but the situation and the effect, not color, carry the meaning."
+    alt: "Two rows show the same act in two situations. The act is 'shouting.' Top row, labeled good here: a child shouts 'Watch out!' to warn a friend about a falling branch; a checkmark and a caption say it protects someone."
     kind: image
     source: original
 duration_minutes: 45

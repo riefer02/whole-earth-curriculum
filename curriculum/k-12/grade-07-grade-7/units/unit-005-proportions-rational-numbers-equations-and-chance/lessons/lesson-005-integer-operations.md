@@ -56,7 +56,7 @@ context_variants:
     note: Use a long line outdoors and step or hop the moves; describe each operation aloud
 assets:
   - path: assets/images/L.07.005.05-integer-operations.svg
-    alt: 'An integer operations diagram on a vertical temperature number line from −20 to +20. Arrows show: −5 + 8 = +3 (a rise from −5 up 8), 3 − 5 = −2 (a fall of 5 from 3), and −3 × −2 = +6 with a note "a negative times a negative is positive." A small table lists the sign rules for multiply/divide: same signs → positive, different signs → negative. Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "An integer operations diagram on a vertical temperature number line from −20 to +20. Arrows show: −5 + 8 = +3 (a rise from −5 up 8), 3 − 5 = −2 (a fall of 5 from 3), and −3 × −2 = +6 with a note \"a negative times a negative is positive.\""
     kind: image
     source: original
 duration_minutes: 50

@@ -63,7 +63,7 @@ context_variants:
     note: Use the dirt line plot and real collected measurements outdoors to answer the data questions together
 assets:
   - path: assets/images/L.05.006.16-line-plot-data-problems.svg
-    alt: 'A line plot of weekly rainwater collected, marked in eighths of a unit, with X marks stacked above 1/2, 5/8, 3/4, and 1. Beside the plot, a panel lists the questions it answers: the total of all weeks (adding fractions), the range (largest minus smallest), the most common amount, and a conversion note that 8 eighths make 1 whole unit. Labels and marks, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A line plot of weekly rainwater collected, marked in eighths of a unit, with X marks stacked above 1/2, 5/8, 3/4, and 1. Beside the plot, a panel lists the questions it answers: the total of all weeks (adding fractions), the range (largest minus smallest), the most common amount…"
     kind: image
     source: original
 duration_minutes: 55

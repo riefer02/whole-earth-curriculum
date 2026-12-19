@@ -56,7 +56,7 @@ context_variants:
     note: Observe two quantities outdoors (sun and shadow length, rain and puddles) and name which depends on which
 assets:
   - path: assets/images/L.06.005.08-dependent-independent-quantities.svg
-    alt: 'A diagram showing dependent and independent quantities. Two example rows each have an input box, an arrow, and an output box. Example A: "number of portions you cook (you choose)" points to "cooking time (depends on portions)". Example B: "water you give a plant (you choose)" points to "plant growth (depends on water)". The input box is labeled "independent" and the output box is labeled "dependent". Labels, arrows, and position, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A diagram showing dependent and independent quantities. Two example rows each have an input box, an arrow, and an output box. Example A: \"number of portions you cook (you choose)\" points to \"cooking time (depends on portions)\"."
     kind: image
     source: original
 duration_minutes: 50

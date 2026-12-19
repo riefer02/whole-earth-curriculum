@@ -55,7 +55,7 @@ context_variants:
     note: Pair up outside on a real difference of opinion — which path, which spot — and practice one respectful disagreement using the starters, the idea placed between you
 assets:
   - path: assets/images/L.06.004.04-disagreeing-respectfully.svg
-    alt: Two figures of varied skin tones stand facing each other, with a small light-bulb object drawn on the ground between them labeled "the idea." The left figure's speech bubble reads "I hear you — and I see it differently because the path floods in rain." The right figure's bubble reads "That's a fair point about the path; I wonder about the climb." A banner reads "disagree with the idea, not the person." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "Two figures of varied skin tones stand facing each other, with a small light-bulb object drawn on the ground between them labeled \"the idea.\" The left figure's speech bubble reads \"I hear you — and I see it differently because the path floods in rain.\""
     kind: image
     source: original
 duration_minutes: 50

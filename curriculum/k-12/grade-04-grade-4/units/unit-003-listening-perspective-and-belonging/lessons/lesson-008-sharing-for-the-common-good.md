@@ -53,7 +53,7 @@ context_variants:
     note: Group by comfort with explaining; every group sorts the same scenarios, and confident speakers model the "common good" sentence
 assets:
   - path: assets/images/L.04.003.08-sharing-for-the-common-good.svg
-    alt: Two scenes compared side by side. On the left, cups are handed out so every child has one, labeled "sharing for the common good — everyone has enough". On the right, one child grabs a large pile while another is left with none, labeled "more than my share — someone is left out". The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "Two scenes compared side by side. On the left, cups are handed out so every child has one, labeled \"sharing for the common good — everyone has enough\". On the right, one child grabs a large pile while another is left with none, labeled \"more than my share — someone is left out\"."
     kind: image
     source: original
 duration_minutes: 45

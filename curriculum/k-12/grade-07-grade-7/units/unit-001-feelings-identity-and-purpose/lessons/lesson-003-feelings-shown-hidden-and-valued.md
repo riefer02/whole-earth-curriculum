@@ -55,7 +55,7 @@ context_variants:
     note: Use voices and bodies — act out a loud grief, a quiet grief, an open joy, a contained joy — and name which a given community would show, hide, or value; no paper needed
 assets:
   - path: assets/images/L.07.001.03-shown-hidden-valued.svg
-    alt: "A three-column chart titled 'Which feelings are shown, hidden, or valued?' The left column 'SHOWN' lists open joy and spoken thanks. The middle column 'HIDDEN' lists fear and, in some places, grief held quietly. The right column 'VALUED' lists courage and calm in hard moments. A caption reads 'Norms differ by culture and family — none is the only right way.'"
+    alt: "A three-column chart titled 'Which feelings are shown, hidden, or valued?' The left column 'SHOWN' lists open joy and spoken thanks. The middle column 'HIDDEN' lists fear and, in some places, grief held quietly. The right column 'VALUED' lists courage and calm in hard moments."
     kind: image
     source: original
 duration_minutes: 55

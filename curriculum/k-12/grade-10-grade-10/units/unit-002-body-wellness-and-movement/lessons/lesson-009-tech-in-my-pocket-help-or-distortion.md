@@ -53,7 +53,7 @@ context_variants:
     note: Compare a tracker's numbers against a real walk — notice what the device counts and what it silently leaves out (joy, fresh air, company)
 assets:
   - path: assets/images/L.10.002.09-tracker-help-distortion.svg
-    alt: A wrist-worn tracker and a phone screen shown as a two-sided scale — one side shows helpful prompts like "steps," "activity," and "rest," the other shows distorting pressures like "streak broken," "you're behind," and "not enough," illustrating that the same tool can support or strain a healthy relationship with the body
+    alt: "A wrist-worn tracker and a phone screen shown as a two-sided scale — one side shows helpful prompts like \"steps,\" \"activity,\" and \"rest,\" the other shows distorting pressures like \"streak broken,\" \"you're behind,\" and \"not enough,\" illustrating that the same tool can support or strain a healthy relationship with the…"
     kind: image
     source: original
 duration_minutes: 55

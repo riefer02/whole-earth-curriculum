@@ -57,7 +57,7 @@ context_variants:
     note: Step the journey on a drawn ground map, naming each stage aloud; where possible, visit a garden, market, or field nearby
 assets:
   - path: assets/images/L.06.008.05-farm-to-table.svg
-    alt: A journey diagram titled "from farm to table." Four steps connected by arrows — grow (soil and water, a farmer plants and tends), harvest (a worker picks or gathers), transport (by truck, boat, or train, using fuel), and table (a family eats). Along the bottom, small labels note "people at each step" and "the environment — soil, water, fuel, packaging." Labels, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A journey diagram titled \"from farm to table.\" Four steps connected by arrows — grow (soil and water, a farmer plants and tends), harvest (a worker picks or gathers), transport (by truck, boat, or train, using fuel), and table (a family eats)."
     kind: image
     source: original
 duration_minutes: 45

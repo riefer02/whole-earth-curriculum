@@ -57,7 +57,7 @@ context_variants:
     note: Sit in a circle and share, by word, something you learned from an older person; then name which of the three ways (word, page, or doing) it used
 assets:
   - path: assets/images/L.06.009.05-knowledge-across-generations.svg
-    alt: "Three panels show three ways knowledge passes between generations. The left panel, labeled 'ORAL TRADITION,' shows an elder and a child with song lines above them, labeled 'songlines — Australia.' The middle panel, labeled 'WRITTEN RECORDS,' shows an open manuscript page, labeled 'Timbuktu manuscripts — Mali.' The right panel, labeled 'APPRENTICESHIP,' shows a craftsperson teaching a young person at a workbench, labeled 'master and apprentice — Japan.' A caption reads 'Three different ways to keep knowledge — none better than another.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "Three panels show three ways knowledge passes between generations. The left panel, labeled 'ORAL TRADITION,' shows an elder and a child with song lines above them, labeled 'songlines — Australia.' The middle panel, labeled 'WRITTEN RECORDS,' shows an open manuscript page, labeled 'Timbuktu manuscripts — Mali.'"
     kind: image
     source: original
 duration_minutes: 50

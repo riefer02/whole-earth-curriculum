@@ -50,7 +50,7 @@ context_variants:
     note: Older learners tell the story to younger ones and help them find reasons for each choice
 assets:
   - path: assets/images/L.01.010.02-why-a-character-made-that-choice.svg
-    alt: "Two panels follow Amara at a water queue. First, a good choice: she bends down to help a smaller child pick up a dropped cup, with a thought bubble 'why? she cared.' Second, a hurtful choice: she pushes past a person toward the tap, with a thought bubble 'why? tired and hot' and a note that a reason helps us understand but does not make the hurt okay."
+    alt: "Two panels follow Amara at a water queue. First, a good choice: she bends down to help a smaller child pick up a dropped cup, with a thought bubble 'why? she cared.' Second, a hurtful choice: she pushes past a person toward the tap, with a thought bubble 'why?"
     kind: image
     source: original
 duration_minutes: 45

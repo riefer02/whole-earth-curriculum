@@ -58,7 +58,7 @@ context_variants:
     note: Compare two ways celebration sounds locally — a festival rhythm, a work song, a call — and connect each to its place and instruments
 assets:
   - path: assets/images/L.06.007.04-celebration-two-traditions.svg
-    alt: "A two-panel comparison titled 'Celebration, two ways.' The left panel, labeled 'Brazilian samba,' shows a small drum with two sticks and dancing figures, with labels 'surdo, tamborim, cuíca,' 'a syncopated groove,' and 'call-and-response with dancing crowds.' The right panel, labeled 'Japanese taiko,' shows a large drum with two players holding bachi sticks, with labels 'large drums and bachi sticks,' 'unison strikes with full-body form,' and 'intensity that builds and builds.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-panel comparison titled 'Celebration, two ways.' The left panel, labeled 'Brazilian samba,' shows a small drum with two sticks and dancing figures, with labels 'surdo, tamborim, cuíca,' 'a syncopated groove,' and 'call-and-response with dancing crowds.'"
     kind: image
     source: original
 duration_minutes: 50

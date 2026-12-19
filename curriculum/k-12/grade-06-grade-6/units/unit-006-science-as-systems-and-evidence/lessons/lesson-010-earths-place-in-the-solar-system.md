@@ -58,7 +58,7 @@ context_variants:
     note: Lay out the solar system across a long outdoor space with found objects, spacing each planet farther than the last
 assets:
   - path: assets/images/L.06.006.10-solar-system-scale.svg
-    alt: "A diagram of the solar system. The Sun is drawn large on the left, labeled 'Sun — a star.' Eight planets are drawn in order to the right, labeled Mercury, Venus, Earth (with a small moon), Mars, Jupiter, Saturn (with rings), Uranus, and Neptune. An arrow along the bottom reads 'distance from the Sun increases.' Below, a size inset shows the Sun as a large circle and Earth as a tiny dot beside it, labeled 'not to scale — the Sun is about 100 times wider than Earth.' A caption reads: Earth is the third planet from the Sun, one world among many. Labels, order, and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram of the solar system. The Sun is drawn large on the left, labeled 'Sun — a star.' Eight planets are drawn in order to the right, labeled Mercury, Venus, Earth (with a small moon), Mars, Jupiter, Saturn (with rings), Uranus, and Neptune. An arrow along the bottom reads 'distance from the Sun increases.'"
     kind: image
     source: original
 duration_minutes: 50

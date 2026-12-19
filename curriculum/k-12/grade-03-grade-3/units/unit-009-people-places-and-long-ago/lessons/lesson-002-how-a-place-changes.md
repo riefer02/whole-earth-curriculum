@@ -59,7 +59,7 @@ context_variants:
     note: Learners who grasp cause quickly coach peers by asking "what was it like before? what changed it?" rather than telling
 assets:
   - path: assets/images/L.03.009.02-how-a-place-changes.svg
-    alt: "Three panels show the same riverside market at three times: long ago with a few stalls, in between with a bridge being built, and now as a big busy market with boats. An arrow points from the bridge to the busy market, labeled 'the bridge let more people cross, so the market grew.' Labels and shapes, not color, carry the meaning so it prints in grayscale, and it shows that a place changes for a reason we can find and name."
+    alt: "Three panels show the same riverside market at three times: long ago with a few stalls, in between with a bridge being built, and now as a big busy market with boats. An arrow points from the bridge to the busy market, labeled 'the bridge let more people cross, so the market grew.'"
     kind: image
     source: original
 duration_minutes: 50

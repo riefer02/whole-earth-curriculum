@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what does this place give people? why live here?" rather than telling
 assets:
   - path: assets/images/L.03.009.06-rivers-mountains-and-where-people-settle.svg
-    alt: "Three panels show how the land shapes where people settle. The first shows a village beside a river, labeled 'rivers — water, travel, and good soil.' The second shows fields cut in steps on a mountainside, labeled 'mountains — terraces to grow on the slopes.' The third shows homes beside a desert oasis, labeled 'climate — settle near water where it is dry.' Labels and shapes, not color, carry the meaning so it prints in grayscale."
+    alt: "Three panels show how the land shapes where people settle. The first shows a village beside a river, labeled 'rivers — water, travel, and good soil.' The second shows fields cut in steps on a mountainside, labeled 'mountains — terraces to grow on the slopes.'"
     kind: image
     source: original
 duration_minutes: 50

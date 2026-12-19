@@ -52,7 +52,7 @@ context_variants:
     note: Use a remembered claim from the community (a rule, a proverb, a dispute) and probe it aloud in a circle
 assets:
   - path: assets/images/L.11.004.02-assumption-iceberg.svg
-    alt: An iceberg diagram with the waterline marked. Above the water is a speech bubble labeled "what is said aloud (the claim)." Below the water, three submerged blocks are labeled "what must already be true," "what is taken for granted," and "what a listener might question." The note reads that most of an argument sits below the surface
+    alt: "An iceberg diagram with the waterline marked. Above the water is a speech bubble labeled \"what is said aloud (the claim).\" Below the water, three submerged blocks are labeled \"what must already be true,\" \"what is taken for granted,\" and \"what a listener might question.\""
     kind: image
     source: original
 duration_minutes: 55

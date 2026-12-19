@@ -52,7 +52,7 @@ context_variants:
     note: "Look at the night sky or the horizon and reason: what would expansion look like from here, and what evidence would we need?"
 assets:
   - path: assets/images/L.11.006.13-big-bang-model.svg
-    alt: "A three-part diagram. Part one shows a dotted balloon being inflated, with arrows showing points moving apart, labeled expansion. Part two shows a wavy line of light shifting toward the red end, labeled redshift. Part three shows a faint microwave glow filling the sky, labeled cosmic microwave background. A caption reads: three lines of evidence, held as a model."
+    alt: "A three-part diagram. Part one shows a dotted balloon being inflated, with arrows showing points moving apart, labeled expansion. Part two shows a wavy line of light shifting toward the red end, labeled redshift. Part three shows a faint microwave glow filling the sky, labeled cosmic microwave background."
     kind: image
     source: original
 duration_minutes: 55

@@ -53,7 +53,7 @@ context_variants:
     note: "Learners ready to extend check afterward: was the work fair? name one part that was uneven and how to fix it"
 assets:
   - path: assets/images/L.03.012.06-contributing-fairly.svg
-    alt: "A community garden being made by four children who each do a fair, different part — one digs, one plants, one waters, one carries a basket of seedlings. A banner reads 'our group goal: a garden.' A small inset shows one child doing everything alone, labeled 'not fair,' next to the main scene labeled 'a fair share,' teaching that contributing fairly means everyone gives a real part and no one does it all or nothing. One child wears a hearing aid."
+    alt: "A community garden being made by four children who each do a fair, different part — one digs, one plants, one waters, one carries a basket of seedlings. A banner reads 'our group goal: a garden.' A small inset shows one child doing everything alone…"
     kind: image
     source: original
 duration_minutes: 50

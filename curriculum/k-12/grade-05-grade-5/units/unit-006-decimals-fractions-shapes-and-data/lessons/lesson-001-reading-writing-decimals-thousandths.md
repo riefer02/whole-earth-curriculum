@@ -57,7 +57,7 @@ context_variants:
     note: Draw a place-value chart in the dirt or sand and use stones, leaves, or seeds as digits; a twig marks the decimal point
 assets:
   - path: assets/images/L.05.006.01-reading-writing-decimals.svg
-    alt: 'A place-value chart with columns for ones, tenths, hundredths, and thousandths, showing the number 3.456 built with digits and expanded as 3 plus 4-tenths plus 5-hundredths plus 6-thousandths. A decimal-point marker sits between the ones and tenths columns. Labels and digits, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A place-value chart with columns for ones, tenths, hundredths, and thousandths, showing the number 3.456 built with digits and expanded as 3 plus 4-tenths plus 5-hundredths plus 6-thousandths. A decimal-point marker sits between the ones and tenths columns."
     kind: image
     source: original
 duration_minutes: 45

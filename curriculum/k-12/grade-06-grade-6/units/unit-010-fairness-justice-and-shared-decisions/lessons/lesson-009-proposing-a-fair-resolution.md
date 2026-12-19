@@ -57,7 +57,7 @@ context_variants:
     note: Stand the two sides on either bank of a drawn 'bridge' and walk ideas across it; choose the resolution both step onto together
 assets:
   - path: assets/images/L.06.010.09-fair-resolution.svg
-    alt: "A bridge diagram for a fair resolution. On the left bank stands a figure labeled 'side 1: needs water for the garden.' On the right bank stands a figure labeled 'side 2: needs water for cooking and washing.' A bridge spans between them, labeled 'fair resolution: a shared schedule — garden water in the cool morning, household water at midday.' Two steps are labeled below: 'name both needs' and 'choose what both accept.' Labels, shapes, and the bridge carry the meaning, not color alone."
+    alt: "A bridge diagram for a fair resolution. On the left bank stands a figure labeled 'side 1: needs water for the garden.' On the right bank stands a figure labeled 'side 2: needs water for cooking and washing.'"
     kind: image
     source: original
 duration_minutes: 45

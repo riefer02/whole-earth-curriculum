@@ -55,7 +55,7 @@ context_variants:
     note: Use found twigs of set lengths; try to close each triple into a triangle on the ground and record the result
 assets:
   - path: assets/images/L.07.005.10-triangles-possible-impossible.svg
-    alt: 'A diagram of the triangle inequality. Three panels show: (a) lengths 3, 4, 5 forming a closed triangle labeled "possible: 3 + 4 > 5"; (b) lengths 2, 3, 5 lying flat in a line labeled "impossible: 2 + 3 = 5, no triangle"; and (c) lengths 1, 2, 4 not reaching, labeled "impossible: 1 + 2 < 4." A caption reads "the two shorter sides must add to more than the longest side." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A diagram of the triangle inequality. Three panels show: (a) lengths 3, 4, 5 forming a closed triangle labeled \"possible: 3 + 4 > 5\"; (b) lengths 2, 3, 5 lying flat in a line labeled \"impossible: 2 + 3 = 5, no triangle\"; and (c) lengths 1, 2, 4 not reaching, labeled \"impossible: 1 + 2 < 4.\""
     kind: image
     source: original
 duration_minutes: 50

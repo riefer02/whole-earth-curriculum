@@ -55,7 +55,7 @@ context_variants:
     note: Stand where the whole group can hear, pick something visible around you, and state its main idea in one clear sentence
 assets:
   - path: assets/images/L.05.005.03-presentation-main-idea.svg
-    alt: A speaker stands before a small audience holding up a large banner that reads "One main idea." Above the speaker, a thought bubble shows a tangle of many small words crossed out, and an arrow leads to the single clear banner. The banner is labeled "main idea" and the crossed-out tangle is labeled "too many ideas." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A speaker stands before a small audience holding up a large banner that reads \"One main idea.\" Above the speaker, a thought bubble shows a tangle of many small words crossed out, and an arrow leads to the single clear banner. The banner is labeled \"main idea\" and the crossed-out tangle is labeled \"too many ideas.\""
     kind: image
     source: original
 duration_minutes: 45

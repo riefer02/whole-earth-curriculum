@@ -56,7 +56,7 @@ context_variants:
     note: Act out a peaceful march or walk-off together, then name a real unfairness people have stood up to and one way they helped one another; no paper needed
 assets:
   - path: assets/images/L.05.010.08-standing-up.svg
-    alt: "A three-panel strip titled 'Standing up, helping one another.' The left panel, 'Salt March — India, 1930,' shows a long line of walkers moving toward the sea with a small sign reading 'make our own salt.' The middle panel, 'Aba Women's War — Nigeria, 1929,' shows women gathered together, holding hands in a ring. The right panel, 'Wave Hill walk-off — Australia, 1966,' shows stockworkers walking away from a station, carrying a few belongings, heads held high. A caption reads 'People who are treated unfairly can resist peacefully and help one another.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A three-panel strip titled 'Standing up, helping one another.' The left panel, 'Salt March — India, 1930,' shows a long line of walkers moving toward the sea with a small sign reading 'make our own salt.' The middle panel, 'Aba Women's War — Nigeria, 1929,' shows women gathered together, holding hands in a ring."
     kind: image
     source: original
 duration_minutes: 50

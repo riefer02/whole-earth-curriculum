@@ -57,7 +57,7 @@ context_variants:
     note: Two learners stand as the two sides of a real or told conflict; the group names each side's feeling and need aloud, moving between them
 assets:
   - path: assets/images/L.06.010.08-two-sides-conflict.svg
-    alt: "A two-sides conflict diagram. In the center, a box reads 'two neighbors, one shared water tap.' Two panels flank it. The left panel, labeled 'side 1,' shows one figure with a thought bubble 'feeling: worried' and a speech label 'need: water for my garden.' The right panel, labeled 'side 2,' shows another figure with a thought bubble 'feeling: frustrated' and a speech label 'need: water for my family's cooking and washing.' A caption reads 'analyze the conflict: each side has feelings and needs.' Labels, shapes, and speech bubbles carry the meaning, not color alone."
+    alt: "A two-sides conflict diagram. In the center, a box reads 'two neighbors, one shared water tap.' Two panels flank it. The left panel, labeled 'side 1,' shows one figure with a thought bubble 'feeling: worried' and a speech label 'need: water for my garden.'"
     kind: image
     source: original
 duration_minutes: 45

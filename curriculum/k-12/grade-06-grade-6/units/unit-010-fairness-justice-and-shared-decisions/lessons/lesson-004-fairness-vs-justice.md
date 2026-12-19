@@ -55,7 +55,7 @@ context_variants:
     note: Use two marked areas as 'fairness' and 'justice'; for each spoken example, learners stand in the matching area and say why
 assets:
   - path: assets/images/L.06.010.04-fairness-vs-justice.svg
-    alt: "A two-column comparison. The left column, labeled 'fairness — what people deserve,' shows three children each holding one equal bowl with the note 'each gets a fair share.' The right column, labeled 'justice — correcting wrongs and protecting rights,' shows a stolen bowl being returned to its owner while the person who took it helps repair the harm, with the note 'a wrong is made right.' Labels, shapes, and counts carry the meaning, not color alone."
+    alt: "A two-column comparison. The left column, labeled 'fairness — what people deserve,' shows three children each holding one equal bowl with the note 'each gets a fair share.' The right column, labeled 'justice — correcting wrongs and protecting rights,' shows a stolen bowl being returned to its owner while the person…"
     kind: image
     source: original
 duration_minutes: 45

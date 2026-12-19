@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what did this people observe about the Sun, and how does their story show it?" rather than telling
 assets:
   - path: assets/images/L.04.009.06-two-stories-for-the-sun.svg
-    alt: "Two panels each tell one people's story of the Sun. The left panel shows a radiant figure emerging from a cave as others celebrate, labeled 'Japan — Amaterasu, the Sun returning.' The right panel shows a figure in a boat crossing a sky with a horizon, labeled 'Egypt — Ra, the Sun crossing the sky.' Between them a caption reads 'the same Sun, two peoples' stories, and both watched it closely.' Labels and shapes, not color, carry the meaning, so it prints in grayscale."
+    alt: "Two panels each tell one people's story of the Sun. The left panel shows a radiant figure emerging from a cave as others celebrate, labeled 'Japan — Amaterasu, the Sun returning.' The right panel shows a figure in a boat crossing a sky with a horizon, labeled 'Egypt — Ra, the Sun crossing the sky.'"
     kind: image
     source: original
 duration_minutes: 50

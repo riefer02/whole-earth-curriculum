@@ -56,7 +56,7 @@ context_variants:
     note: Learners who need more support fill the frame with a partner and one feeling word; learners ready for more practice a full exchange including the "I need ___" request
 assets:
   - path: assets/images/L.04.010.08-active-listening-and-i-statements.svg
-    alt: "Two children sit facing each other to solve a disagreement. The speaker's speech bubble reads 'I feel sad when I am interrupted, because my idea never gets finished. I need a turn to finish.' The listener's bubble reads 'I hear that you feel sad — can you tell me more?' and the listener's body leans in with eyes toward the speaker and hands open. A calm-body caption below reads 'face each other, listen, reflect, then take your turn.' Labels, the two bubbles, and the open vs. leaned-in bodies, not color, carry the meaning."
+    alt: "Two children sit facing each other to solve a disagreement. The speaker's speech bubble reads 'I feel sad when I am interrupted, because my idea never gets finished. I need a turn to finish.' The listener's bubble reads 'I hear that you feel sad — can you tell me more?'"
     kind: image
     source: original
 duration_minutes: 45

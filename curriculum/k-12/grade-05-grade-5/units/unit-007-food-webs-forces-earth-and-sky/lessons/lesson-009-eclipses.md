@@ -57,7 +57,7 @@ context_variants:
     note: Model the solar eclipse with the real Sun — hold a small stone up between the Sun and your eye and observe the tiny shadow; but never look at the Sun directly
 assets:
   - path: assets/images/L.05.007.09-eclipses.svg
-    alt: "An eclipse diagram with two panels, labeled not to scale. The top panel shows a solar eclipse: the Sun on the left, the Moon in the middle directly between the Sun and Earth, and Earth on the right, with the Moon's shadow cone falling on a small spot of Earth, labeled 'the Moon's shadow falls on Earth — solar eclipse (new moon).' The bottom panel shows a lunar eclipse: the Sun on the left, Earth in the middle, and the Moon on the right, with Earth's shadow cone covering the Moon, labeled 'Earth's shadow falls on the Moon — lunar eclipse (full moon).' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "An eclipse diagram with two panels, labeled not to scale. The top panel shows a solar eclipse: the Sun on the left, the Moon in the middle directly between the Sun and Earth, and Earth on the right, with the Moon's shadow cone falling on a small spot of Earth, labeled 'the…"
     kind: image
     source: original
 duration_minutes: 50

@@ -55,7 +55,7 @@ context_variants:
     note: Point to something outside and say one checkable fact and one opinion about it; a partner decides which is which
 assets:
   - path: assets/images/L.05.005.07-fact-vs-opinion.svg
-    alt: A two-column chart. The left column is headed "fact — can be checked" and contains the sentence "This river floods every year" with a small check mark and the question "Can we check it? Yes." The right column is headed "opinion — what someone thinks" and contains the sentence "This river is the most beautiful in the world" with a small person icon and the question "Does someone believe it? Yes." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A two-column chart. The left column is headed \"fact — can be checked\" and contains the sentence \"This river floods every year\" with a small check mark and the question \"Can we check it? Yes.\" The right column is headed \"opinion — what someone thinks\" and contains the sentence…"
     kind: image
     source: original
 duration_minutes: 50

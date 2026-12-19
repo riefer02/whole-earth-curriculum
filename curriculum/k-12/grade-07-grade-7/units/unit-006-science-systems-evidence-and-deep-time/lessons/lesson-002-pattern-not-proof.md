@@ -55,7 +55,7 @@ context_variants:
     note: "Observe a pattern outdoors (wet ground after rain) and run the four questions aloud — what is the pattern, the third thing, the mechanism, the test?"
 assets:
   - path: assets/images/L.07.006.02-pattern-not-proof.svg
-    alt: 'A four-step flow diagram titled "Does a Pattern Prove a Cause?" The four steps are: 1. Observe a pattern (correlation); 2. Ask: could a third thing cause both? 3. Ask: is there a mechanism and can a fair test show it? 4. Only then: cautiously call it a cause — and stay open to new evidence. Downward arrows connect the steps.'
+    alt: "A four-step flow diagram titled \"Does a Pattern Prove a Cause?\" The four steps are: 1. Observe a pattern (correlation); 2. Ask: could a third thing cause both? 3. Ask: is there a mechanism and can a fair test show it? 4. Only then: cautiously call it a cause — and stay open to new evidence."
     kind: image
     source: original
 duration_minutes: 50

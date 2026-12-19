@@ -53,12 +53,7 @@ context_variants:
     note: Gather leaves, stones, and shells and press them in a repeated row in sand, or draw a repeating line in the dirt with a stick
 assets:
   - path: assets/images/L.03.007.01-patterns-in-art.svg
-    alt: >-
-      Three pattern strips shown one above another. The first repeats a triangle and a
-      circle in a row labeled "shape pattern." The second repeats a zigzag line labeled
-      "line pattern." The third repeats two labeled color blocks (blue, blue, green)
-      labeled "color pattern." Labels and shape differences carry all meaning, so the
-      picture prints clearly in grayscale.
+    alt: "Three pattern strips shown one above another. The first repeats a triangle and a circle in a row labeled \"shape pattern.\" The second repeats a zigzag line labeled \"line pattern.\" The third repeats two labeled color blocks (blue, blue, green) labeled \"color pattern.\""
     kind: image
     source: original
 duration_minutes: 45

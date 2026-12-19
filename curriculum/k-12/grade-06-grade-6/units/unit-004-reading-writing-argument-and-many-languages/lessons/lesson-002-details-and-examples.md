@@ -55,7 +55,7 @@ context_variants:
     note: Argue for a real change outside — shade here, a path there — and give one general detail and one specific example for each, a partner checking which is which
 assets:
   - path: assets/images/L.06.004.02-details-and-examples.svg
-    alt: A two-column chart. The left column is headed "supporting detail — general reason" and contains "Shade keeps people cool all day" with a broad band icon and the test "applies broadly? yes." The right column is headed "example — specific instance" and contains "Yesterday the market seller napped in the one shady spot" with a single dot icon and the test "one specific case? yes." A bottom line reads "details are general; examples are specific." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A two-column chart. The left column is headed \"supporting detail — general reason\" and contains \"Shade keeps people cool all day\" with a broad band icon and the test \"applies broadly? yes.\" The right column is headed \"example — specific instance\" and contains \"Yesterday the market seller napped in the one shady spot\"…"
     kind: image
     source: original
 duration_minutes: 50

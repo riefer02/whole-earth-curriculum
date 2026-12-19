@@ -55,7 +55,7 @@ context_variants:
     note: Use folded leaves or a marked stick as fraction models and describe each operation aloud
 assets:
   - path: assets/images/L.07.005.04-fraction-decimal-operations.svg
-    alt: 'A fraction and decimal operations diagram. Four panels show the four operations. Add/subtract: 1/2 + 1/4 shown as shaded strips with a common denominator 2/4 + 1/4 = 3/4. Multiply: 1/2 × 1/3 shown as an overlapping area model equal to 1/6. Divide: 2 ÷ 1/2 = 4 shown as "how many halves in 2 wholes." Decimal: 0.4 × 3 = 1.2 on a place-value strip. Each panel carries a short rule. Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A fraction and decimal operations diagram. Four panels show the four operations. Add/subtract: 1/2 + 1/4 shown as shaded strips with a common denominator 2/4 + 1/4 = 3/4. Multiply: 1/2 × 1/3 shown as an overlapping area model equal to 1/6. Divide: 2 ÷ 1/2 = 4 shown as \"how many halves in 2 wholes.\""
     kind: image
     source: original
 duration_minutes: 50

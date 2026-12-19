@@ -54,7 +54,7 @@ context_variants:
     note: Name a real both/and moment in nature — the last warm day of a season, a bird leaving its nest — and say the two feelings aloud together; no paper needed
 assets:
   - path: assets/images/L.07.001.01-holding-two-feelings.svg
-    alt: "One scene drawn twice, side by side. The left panel shows a person smiling and waving goodbye with a moving box, labeled 'happy — a new beginning.' The right panel shows the same person with a tear and a heavy chest, labeled 'sad — an ending.' Between the two panels, a large 'AND' joins them, with a caption reading 'Both are true at once.'"
+    alt: "One scene drawn twice, side by side. The left panel shows a person smiling and waving goodbye with a moving box, labeled 'happy — a new beginning.' The right panel shows the same person with a tear and a heavy chest, labeled 'sad — an ending.'"
     kind: image
     source: original
 duration_minutes: 50

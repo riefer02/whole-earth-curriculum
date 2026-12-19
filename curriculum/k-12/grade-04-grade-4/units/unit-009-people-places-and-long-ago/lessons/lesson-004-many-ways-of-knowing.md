@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what does this tradition know, and how did people learn it?" rather than telling
 assets:
   - path: assets/images/L.04.009.04-many-ways-of-knowing.svg
-    alt: "Three labeled panels show three knowledge traditions side by side. The first shows a healing plant labeled herbal medicine. The second shows a star chart above a canoe labeled star navigation. The third shows a storyteller with listeners labeled oral history. Under each is the word 'knowledge, kept and passed on.' Labels and shapes, not color, carry the meaning, so it prints in grayscale."
+    alt: "Three labeled panels show three knowledge traditions side by side. The first shows a healing plant labeled herbal medicine. The second shows a star chart above a canoe labeled star navigation. The third shows a storyteller with listeners labeled oral history. Under each is the word 'knowledge, kept and passed on.'"
     kind: image
     source: original
 duration_minutes: 50

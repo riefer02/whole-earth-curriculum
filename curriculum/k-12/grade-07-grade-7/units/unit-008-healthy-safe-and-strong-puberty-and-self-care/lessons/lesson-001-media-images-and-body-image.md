@@ -53,7 +53,7 @@ context_variants:
     note: Talk through the diagram from memory and description; find three things in the world around you that are not edited — a tree, a cloud, your own hands — and name the difference
 assets:
   - path: assets/images/L.07.008.01-media-image-pipeline.svg
-    alt: "Two side-by-side panels. Left panel labeled Real people — every body is different shows five simple figures of different heights, widths, and skin tones, one using a wheelchair. Right panel labeled What media often shows shows three identical tall thin figures under a sparkle-and-filter icon. Caption: Media images are chosen, edited, and repeated — not a picture of every body."
+    alt: "Two side-by-side panels. Left panel labeled Real people — every body is different shows five simple figures of different heights, widths, and skin tones, one using a wheelchair. Right panel labeled What media often shows shows three identical tall thin figures under a sparkle-and-filter icon."
     kind: image
     source: original
 duration_minutes: 50

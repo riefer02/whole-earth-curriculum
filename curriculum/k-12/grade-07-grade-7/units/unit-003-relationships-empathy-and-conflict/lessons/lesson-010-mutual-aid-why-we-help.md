@@ -58,7 +58,7 @@ context_variants:
     note: Plan and begin a real outdoor action — a shared cleanup or a path cleared together — and reflect on motives afterward; no paper needed
 assets:
   - path: assets/images/L.07.003.10-mutual-aid-why-we-help.svg
-    alt: "Four panels, each showing people working together. Harambee, Kenya: neighbors pulling together. Gotong royong, Indonesia: villagers sharing building work. Mink'a/minga, the Andes: neighbors farming terraces together. Barn raising, North America: neighbors raising a barn in a day. Below: why do people help? care, duty, recognition — and often more than one at once."
+    alt: "Four panels, each showing people working together. Harambee, Kenya: neighbors pulling together. Gotong royong, Indonesia: villagers sharing building work. Mink'a/minga, the Andes: neighbors farming terraces together. Barn raising, North America: neighbors raising a barn in a day. Below: why do people help?"
     kind: image
     source: original
 duration_minutes: 55

@@ -58,7 +58,7 @@ context_variants:
     note: Notate in the earth or on stone with a stick, using marks for long and short sounds and high and low pitches; sing the melody back to a partner who follows the marks
 assets:
   - path: assets/images/L.06.007.03-notation-followable.svg
-    alt: "A notation poster titled 'Notate it so others can follow.' At the top, a beat grid shows four boxes; the first holds one filled note labeled 'ta — one sound on a beat,' the second holds two beamed notes labeled 'ti-ti — two sounds on a beat.' Below, a five-step pitch ladder is labeled, bottom to top, 'do re mi sol la,' and a worked example melody of noteheads on the ladder steps reads across the grid, with a caption 'same beat grid, plus a pitch ladder — a melody anyone can read.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A notation poster titled 'Notate it so others can follow.' At the top, a beat grid shows four boxes; the first holds one filled note labeled 'ta — one sound on a beat,' the second holds two beamed notes labeled 'ti-ti — two sounds on a beat.'"
     kind: image
     source: original
 duration_minutes: 50

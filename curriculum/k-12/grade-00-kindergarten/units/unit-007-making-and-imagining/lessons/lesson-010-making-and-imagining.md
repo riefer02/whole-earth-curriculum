@@ -59,13 +59,7 @@ context_variants:
     note: Lay the unit's work — drawings, songs, movements, and builds — out on the ground and walk the gallery under the open sky
 assets:
   - path: assets/images/L.00.007.10-making-and-imagining.svg
-    alt: >-
-      Four panels show the four ways of making and imagining: a hand with a pencil
-      drawing a circle on paper ("make — draw"), two hands clapping beside a music
-      note ("sing — clap"), a child with arms raised dancing ("move — dance"), and
-      a stack of blocks ("build"). Teaches that drawing, music, movement, and
-      building are all ways of making and imagining; the labels carry the meaning,
-      so it prints clearly in grayscale.
+    alt: "Four panels show the four ways of making and imagining: a hand with a pencil drawing a circle on paper (\"make — draw\"), two hands clapping beside a music note (\"sing — clap\"), a child with arms raised dancing (\"move — dance\"), and a stack of blocks (\"build\")."
     kind: image
     source: original
 duration_minutes: 45

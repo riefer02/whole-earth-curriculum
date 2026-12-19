@@ -52,7 +52,7 @@ context_variants:
     note: Group by comfort with storytelling; every group shares one example, with confident speakers modeling first
 assets:
   - path: assets/images/L.03.003.08-how-we-help-each-other.svg
-    alt: Many hands — big and small, of different skin tones — lift together to raise the roof beam of one family's house while neighbors pass food and hold a ladder. Around the scene, small labeled examples float — "harvesting together," "sharing food," "watching each other's children," "rebuilding after a storm." Beneath reads "helping one another is how communities survive." The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "Many hands — big and small, of different skin tones — lift together to raise the roof beam of one family's house while neighbors pass food and hold a ladder. Around the scene, small labeled examples float — \"harvesting together,\" \"sharing food,\" \"watching each other's children,\" \"rebuilding after a storm.\""
     kind: image
     source: original
 duration_minutes: 45

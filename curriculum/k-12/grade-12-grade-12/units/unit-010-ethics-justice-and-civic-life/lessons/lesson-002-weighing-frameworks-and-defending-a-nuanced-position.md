@@ -50,7 +50,7 @@ context_variants:
     note: Take the three framework cards and a local dilemma, and weigh them in a circle — each person speaks from one lens
 assets:
   - path: assets/images/L.12.010.02-weighing-frameworks-and-defending-a-nuanced-position.svg
-    alt: "Three overlapping circles labeled 'consequences,' 'duties,' and 'character,' each with one guiding question written inside. In the overlap at center, a box reads 'defend a nuanced position.' Below: 'weigh all three — notice where they conflict, and name what each leaves out.' Labels carry the meaning, so it prints in grayscale."
+    alt: "Three overlapping circles labeled 'consequences,' 'duties,' and 'character,' each with one guiding question written inside. In the overlap at center, a box reads 'defend a nuanced position.' Below: 'weigh all three — notice where they conflict, and name what each leaves out.'"
     kind: image
     source: original
 duration_minutes: 55

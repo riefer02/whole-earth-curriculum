@@ -66,7 +66,7 @@ context_variants:
     note: Older learners scribe or help younger ones draw each box while the younger learner gives the idea
 assets:
   - path: assets/images/L.02.010.10-fairness-and-our-shared-rules-all-together.svg
-    alt: "A five-part page gathers the whole unit. The boxes are: a right choice and its reason (a checkmark and a because-bubble), same is not always fair (a ramp, a tall box, and a plain box), a right every child has (a book and a ball), our fair decision and a helping hand (a vote chart and a helping hand), and a peaceful solve and a real apology (an ear, two faces, and a repaired heart). Each box has a dashed draw-or-write area, and labels carry the meaning."
+    alt: "A five-part page gathers the whole unit. The boxes are: a right choice and its reason (a checkmark and a because-bubble), same is not always fair (a ramp, a tall box, and a plain box), a right every child has (a book and a ball), our fair decision and a helping hand (a vote chart and a helping hand)…"
     kind: image
     source: original
 duration_minutes: 50

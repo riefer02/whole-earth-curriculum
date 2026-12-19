@@ -56,12 +56,7 @@ context_variants:
     note: Mix crushed flower, berry, or earth colors in water on a stone, and paint the new color with a finger or twig brush
 assets:
   - path: assets/images/L.02.007.01-mixing-colors.svg
-    alt: >-
-      A color-mixing chart with three labeled starting colors (red, yellow, blue)
-      at the top, arrows showing red plus yellow makes orange, yellow plus blue makes
-      green, and blue plus red makes purple, and a small picture below using the new
-      colors — an orange sun, green leaves, purple flower — so the mixes read in
-      grayscale by their labels and position. Prints clearly in grayscale.
+    alt: "A color-mixing chart with three labeled starting colors (red, yellow, blue) at the top, arrows showing red plus yellow makes orange, yellow plus blue makes green, and blue plus red makes purple, and a small picture below using the new colors — an orange sun, green leaves, purple flower…"
     kind: image
     source: original
 duration_minutes: 45

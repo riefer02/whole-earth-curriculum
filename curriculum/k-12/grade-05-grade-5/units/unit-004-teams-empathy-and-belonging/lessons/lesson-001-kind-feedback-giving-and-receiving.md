@@ -56,7 +56,7 @@ context_variants:
     note: In pairs, one shows a found or made thing (a leaf arrangement, a stone tower) while the other gives one kind, specific comment aloud; then swap
 assets:
   - path: assets/images/L.05.004.01-kind-feedback.svg
-    alt: 'Two speech bubbles side by side. The left bubble, marked with a green check, reads "This part is clear — the second step could be labeled" and is labeled "kind and about the work." The right bubble, marked with a red X, reads "that''s sloppy" and is labeled "hurtful, about the person." Below, a person with a gentle, open face holds a paper and a speech bubble reads "Thank you — I''ll think about that," labeled "receiving with openness." Check and X marks, not color alone, carry the meaning.'
+    alt: "Two speech bubbles side by side. The left bubble, marked with a green check, reads \"This part is clear — the second step could be labeled\" and is labeled \"kind and about the work.\" The right bubble, marked with a red X, reads \"that's sloppy\" and is labeled \"hurtful, about the person.\""
     kind: image
     source: original
 duration_minutes: 45

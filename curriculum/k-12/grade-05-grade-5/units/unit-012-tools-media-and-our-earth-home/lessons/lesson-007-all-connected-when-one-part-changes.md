@@ -55,7 +55,7 @@ context_variants:
     note: Find a real chain nearby (a plant, an insect, a bird, a worm) and ask aloud what would happen if one part disappeared; no paper needed
 assets:
   - path: assets/images/L.05.012.07-all-connected-one-part-changes.svg
-    alt: "A ripple diagram about how living things depend on one another. Four boxes sit in a row connected by arrows: 'water plants,' 'small animals (snails, insects),' 'fish and frogs,' and 'birds.' Below, a dashed 'what if?' box reads 'if the water plants die: small animals lose food, then fish and frogs decline, then birds have less to eat.' A closing caption reads 'Every part depends on the parts around it. Change one, and the rest feel it.' Labels, arrows, and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A ripple diagram about how living things depend on one another. Four boxes sit in a row connected by arrows: 'water plants,' 'small animals (snails, insects),' 'fish and frogs,' and 'birds.' Below, a dashed 'what if?'"
     kind: image
     source: original
 duration_minutes: 55

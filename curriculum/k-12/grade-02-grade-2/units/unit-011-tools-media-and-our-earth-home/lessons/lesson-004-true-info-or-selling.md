@@ -54,7 +54,7 @@ context_variants:
     note: Learners who finish early explain why a grown-up buys things they need even when a message sells; others sort one message
 assets:
   - path: assets/images/L.02.011.04-true-info-or-selling.svg
-    alt: "Two message cards are compared. The left card, labeled true information, says brushing your teeth twice a day helps keep them clean, with no price and no buy. The right card, labeled selling, says buy Sparkle Paste, the best ever, only five coins, buy now, with a price tag. Clues are listed: true information tells facts and asks for nothing; selling asks you to buy and shows a price. Word labels carry the meaning so it prints in grayscale."
+    alt: "Two message cards are compared. The left card, labeled true information, says brushing your teeth twice a day helps keep them clean, with no price and no buy. The right card, labeled selling, says buy Sparkle Paste, the best ever, only five coins, buy now, with a price tag."
     kind: image
     source: original
 duration_minutes: 45

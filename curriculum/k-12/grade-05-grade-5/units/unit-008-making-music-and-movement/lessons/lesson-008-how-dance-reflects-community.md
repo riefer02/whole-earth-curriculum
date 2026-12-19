@@ -54,7 +54,7 @@ context_variants:
     note: Discuss how a community's dance might grow from its land — flat plains, steep hills, forest or shore — and try one movement idea outdoors
 assets:
   - path: assets/images/L.05.008.08-dance-reflects-community.svg
-    alt: A three-panel diagram titled "Dance reflects place, history, and community." The left panel, labeled "haka (Aotearoa)," shows a figure in a strong wide stance with wide eyes and a chant line, with the note "strong stance and chant — welcome and strength." The middle panel, labeled "Bharatanatyam (South India)," shows a figure with precise hand gestures and a calm face, with the note "hand gestures and expression tell stories." The right panel, labeled "capoeira (Brazil)," shows two figures moving low inside a circle while another holds an instrument, with the note "a circle, music, and movement born of resistance." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A three-panel diagram titled \"Dance reflects place, history, and community.\" The left panel, labeled \"haka (Aotearoa),\" shows a figure in a strong wide stance with wide eyes and a chant line, with the note \"strong stance and chant — welcome and strength.\""
     kind: image
     source: original
 duration_minutes: 50

@@ -56,7 +56,7 @@ context_variants:
     note: Each learner names a real outdoor part — gather stones, mark a path, carry water — does it, and reports back; the pass of a stone marks each promise and its completion
 assets:
   - path: assets/images/L.05.004.04-follow-through.svg
-    alt: 'A three-step path drawn as three circles connected by arrows, labeled "make the promise," "do my part," and "check in." In the first circle a child points to a job list. In the second the same child is doing the job, smiling. In the third, two children give a high five, and a speech bubble reads "I finished my part — are you stuck? Can I help?" A caption reads "Reliable teammates keep their promises." Labels and arrows, not color alone, carry the meaning.'
+    alt: "A three-step path drawn as three circles connected by arrows, labeled \"make the promise,\" \"do my part,\" and \"check in.\" In the first circle a child points to a job list. In the second the same child is doing the job, smiling."
     kind: image
     source: original
 duration_minutes: 45

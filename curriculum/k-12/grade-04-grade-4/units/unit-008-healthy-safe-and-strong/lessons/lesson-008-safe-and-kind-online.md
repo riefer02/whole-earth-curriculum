@@ -57,7 +57,7 @@ context_variants:
     note: Learners who can explain why private information must stay private teach it back; others match each card to "private" or "okay to share" with support
 assets:
   - path: assets/images/L.04.008.08-safe-and-kind-online.svg
-    alt: A device screen split into two areas — a locked box labeled private holding a full name, address, school, and password, and an open area labeled okay to share holding a favorite game and color — with a listening trusted adult below and the words stop and tell a trusted adult, carried by shape and word, printing clearly in grayscale.
+    alt: "A device screen split into two areas — a locked box labeled private holding a full name, address, school, and password, and an open area labeled okay to share holding a favorite game and color — with a listening trusted adult below and the words stop and tell a trusted adult, carried by shape and word…"
     kind: image
     source: original
 duration_minutes: 50

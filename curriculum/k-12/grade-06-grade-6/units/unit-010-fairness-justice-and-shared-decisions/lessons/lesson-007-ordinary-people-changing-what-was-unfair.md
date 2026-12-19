@@ -55,7 +55,7 @@ context_variants:
     note: Walk a 'before' spot to an 'after' spot, naming at each step what ordinary people did together to move the change along
 assets:
   - path: assets/images/L.06.010.07-collective-change.svg
-    alt: "A before-and-after change diagram. The left panel, labeled 'before,' shows a bare hillside with a caption 'forest being cut down.' An arrow labeled 'ordinary people worked together' leads to the right panel, labeled 'after,' showing the same hillside with many small planted trees and a caption 'trees replanted, land cared for.' Below, four labeled steps run left to right: 'see the unfair thing,' 'join together,' 'act over time,' 'the change holds.' Arrows, labels, and shapes carry the meaning, not color alone."
+    alt: "A before-and-after change diagram. The left panel, labeled 'before,' shows a bare hillside with a caption 'forest being cut down.' An arrow labeled 'ordinary people worked together' leads to the right panel…"
     kind: image
     source: original
 duration_minutes: 45

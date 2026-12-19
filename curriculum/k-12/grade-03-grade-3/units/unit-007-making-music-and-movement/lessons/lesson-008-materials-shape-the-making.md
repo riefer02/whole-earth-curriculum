@@ -53,12 +53,7 @@ context_variants:
     note: Make a little container or shelter with grass, then with sticks and mud, and compare how each material shaped the result
 assets:
   - path: assets/images/L.03.007.08-materials-shape-the-making.svg
-    alt: >-
-      Two panels show the same idea — a container — made from two materials. The left
-      panel shows a folded paper cup labeled "paper: folds and holds light things." The
-      right panel shows a woven stick basket labeled "sticks: woven and strong." An
-      arrow between them reads "same idea, different material." Labels and the two
-      shapes carry all meaning, so the picture prints clearly in grayscale.
+    alt: "Two panels show the same idea — a container — made from two materials. The left panel shows a folded paper cup labeled \"paper: folds and holds light things.\" The right panel shows a woven stick basket labeled \"sticks: woven and strong.\" An arrow between them reads \"same idea, different material.\""
     kind: image
     source: original
 duration_minutes: 45

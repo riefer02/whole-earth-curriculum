@@ -55,7 +55,7 @@ context_variants:
     note: Learners who need more support match each way of deciding to its picture; learners ready for more compare two *other* places with each other, not just with home
 assets:
   - path: assets/images/L.04.010.05-decisions-and-leaders-here-and-there.svg
-    alt: "A two-column comparison of ways to make decisions. The left column, labeled 'here: my community,' shows a group sitting in a circle talking and, beside it, a show of hands, with the caption 'we talk, and sometimes vote.' The right column, labeled 'one other place: the Haudenosaunee council,' shows a circle of leaders reaching agreement by talking until all consent, with the caption 'leaders chosen by clan mothers; decisions by consensus.' A bottom note reads 'many places, many fair ways — none is the only right one.' Labels, the two columns, and the captions, not color, carry the meaning."
+    alt: "A two-column comparison of ways to make decisions. The left column, labeled 'here: my community,' shows a group sitting in a circle talking and, beside it, a show of hands, with the caption 'we talk, and sometimes vote.'"
     kind: image
     source: original
 duration_minutes: 45

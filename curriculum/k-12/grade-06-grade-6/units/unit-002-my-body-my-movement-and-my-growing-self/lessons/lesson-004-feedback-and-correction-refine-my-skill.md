@@ -56,7 +56,7 @@ context_variants:
     note: In pairs, one steps while the other gives one specific, kind tip aloud, then they swap; no paper needed
 assets:
   - path: assets/images/L.06.002.04-feedback-correction-loop.svg
-    alt: A circular flow diagram with four labeled boxes connected by arrows. The boxes read "practice the step," "a partner observes," "specific tip — cross behind, not in front," and "correct and try again." The arrows show the cycle returning to "practice the step." A caption reads "Feedback and correction refine a skill." Labels, not color alone, carry the meaning.
+    alt: "A circular flow diagram with four labeled boxes connected by arrows. The boxes read \"practice the step,\" \"a partner observes,\" \"specific tip — cross behind, not in front,\" and \"correct and try again.\" The arrows show the cycle returning to \"practice the step.\" A caption reads \"Feedback and correction refine a skill.\""
     kind: image
     source: original
 duration_minutes: 45

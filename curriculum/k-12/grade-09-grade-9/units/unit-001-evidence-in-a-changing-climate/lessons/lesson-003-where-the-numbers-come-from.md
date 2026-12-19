@@ -57,12 +57,7 @@ context_variants:
     note: Use a homemade rain gauge — who reads it, how often, where is it kept, and who would pay for a hundred years of readings
 assets:
   - path: assets/images/L.09.001.03-where-numbers-come-from.svg
-    alt: >-
-      Five boxes joined by arrows show the chain behind a published number: an
-      instrument (tide gauge or satellite altimeter), a station network, a dataset, an
-      assessment by IPCC authors, and a summary reporting 0.20 metres with a likely
-      range. Each box names who works at that link. A footer asks who, how, and who
-      paid at every link.
+    alt: "Five boxes joined by arrows show the chain behind a published number: an instrument (tide gauge or satellite altimeter), a station network, a dataset, an assessment by IPCC authors, and a summary reporting 0.20 metres with a likely range. Each box names who works at that link."
     kind: image
     source: original
 duration_minutes: 55

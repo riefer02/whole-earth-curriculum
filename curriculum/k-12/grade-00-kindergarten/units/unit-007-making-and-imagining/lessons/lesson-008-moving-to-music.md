@@ -52,13 +52,7 @@ context_variants:
     note: Dance outside to the sounds around you — wind, birds, your own feet — and let the natural music lead
 assets:
   - path: assets/images/L.00.007.08-moving-to-music.svg
-    alt: >-
-      Three panels of bodies moving to music with varied skin tones: a child
-      moving big and fast with raised arms and legs apart, a child dancing slowly
-      from a chair with one swaying arm, and a child frozen still like a statue
-      with a sparkle above the head. Each panel is labeled "fast", "slow", or
-      "freeze", so it prints clearly in grayscale and teaches that dance is
-      listening with the whole body.
+    alt: "Three panels of bodies moving to music with varied skin tones: a child moving big and fast with raised arms and legs apart, a child dancing slowly from a chair with one swaying arm, and a child frozen still like a statue with a sparkle above the head."
     kind: image
     source: original
 duration_minutes: 45

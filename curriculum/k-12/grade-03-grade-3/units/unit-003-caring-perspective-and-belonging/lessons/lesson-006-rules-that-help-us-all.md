@@ -55,7 +55,7 @@ context_variants:
     note: Group by comfort with explaining; every group sorts the same rules, and confident speakers model the first answer
 assets:
   - path: assets/images/L.03.003.06-rules-that-help-us-all.svg
-    alt: Two panels. The left panel shows a jumbled crowd around one water pump — many hands, elbows, and upset faces, with no order. The right panel shows the same pump with a neat line where each person waits for one turn, and a small sign reading "one turn each." Beneath reads "a fair rule gives everyone a turn — not just the biggest or loudest." The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "Two panels. The left panel shows a jumbled crowd around one water pump — many hands, elbows, and upset faces, with no order. The right panel shows the same pump with a neat line where each person waits for one turn, and a small sign reading \"one turn each.\""
     kind: image
     source: original
 duration_minutes: 45

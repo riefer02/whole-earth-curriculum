@@ -66,7 +66,7 @@ context_variants:
     note: Gather in a circle outside; each learner presents, and listeners paraphrase one point back and ask one clarifying question
 assets:
   - path: assets/images/L.05.005.15-present-my-report.svg
-    alt: A learner stands before a small seated audience, holding a report page. A speech bubble shows the learner saying "My report, in my own words." Three labels mark the presentation's parts — "main idea," "facts from sources," and "conclusion." A listener in the audience has a question mark bubble labeled "ask a clarifying question," and another has a bubble labeled "paraphrase it back." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A learner stands before a small seated audience, holding a report page. A speech bubble shows the learner saying \"My report, in my own words.\" Three labels mark the presentation's parts — \"main idea,\" \"facts from sources,\" and \"conclusion.\""
     kind: image
     source: original
 duration_minutes: 60

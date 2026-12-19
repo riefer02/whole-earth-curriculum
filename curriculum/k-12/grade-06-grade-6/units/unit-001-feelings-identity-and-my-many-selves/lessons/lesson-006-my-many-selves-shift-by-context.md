@@ -54,7 +54,7 @@ context_variants:
     note: Step between three circles drawn on the ground, naming the part of you that comes forward in each; no paper needed
 assets:
   - path: assets/images/L.06.001.06-shifting-selves.svg
-    alt: Three panels, each showing the same person in a different context. Panel one is "with family — I speak my home language." Panel two is "at school — I am the careful one." Panel three is "with friends — I am the one who makes jokes." A banner reads "Different contexts bring different parts of me forward — all of them are me."
+    alt: "Three panels, each showing the same person in a different context. Panel one is \"with family — I speak my home language.\" Panel two is \"at school — I am the careful one.\" Panel three is \"with friends — I am the one who makes jokes.\""
     kind: image
     source: original
 duration_minutes: 45

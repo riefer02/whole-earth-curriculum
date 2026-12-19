@@ -51,7 +51,7 @@ context_variants:
     note: Lay the chain cards on the ground in order; learners stand at each stop and call out who benefits and who is harmed there
 assets:
   - path: assets/images/L.11.011.03-who-benefits-who-is-harmed.svg
-    alt: "A phone at center with two arrows. The left arrow points to a box labeled 'benefits: connection, information, work — mostly near the buyer.' The right arrow points to a box labeled 'harms: mining that pollutes, low unsafe pay, e-waste dumps — often far from the buyer.' Labels carry the meaning, so it prints in grayscale."
+    alt: "A phone at center with two arrows. The left arrow points to a box labeled 'benefits: connection, information, work — mostly near the buyer.' The right arrow points to a box labeled 'harms: mining that pollutes, low unsafe pay, e-waste dumps — often far from the buyer.'"
     kind: image
     source: original
 duration_minutes: 55

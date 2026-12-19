@@ -57,7 +57,7 @@ context_variants:
     note: Find a parent plant and its nearby young (or seeds) and list the traits the young share with the parent
 assets:
   - path: assets/images/L.05.007.03-traits-parents-offspring.svg
-    alt: "A heredity diagram. On the left a mother dog with floppy ears and a brown coat is labeled mother; on the right a father dog with pointed ears and a spotted coat is labeled father. Arrows labeled 'instructions for traits' point from both parents down to a puppy at the bottom, labeled offspring, which has floppy ears (from the mother) and a spotted coat (from the father). Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A heredity diagram. On the left a mother dog with floppy ears and a brown coat is labeled mother; on the right a father dog with pointed ears and a spotted coat is labeled father. Arrows labeled 'instructions for traits' point from both parents down to a puppy at the bottom, labeled offspring…"
     kind: image
     source: original
 duration_minutes: 50

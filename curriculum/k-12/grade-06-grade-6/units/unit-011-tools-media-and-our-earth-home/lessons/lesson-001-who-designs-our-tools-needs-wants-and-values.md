@@ -56,7 +56,7 @@ context_variants:
     note: Find one designed thing outdoors (a fence, a path, a well, a boat) and name its need, want, and value aloud; no paper needed
 assets:
   - path: assets/images/L.06.011.01-tools-design-needs-wants-values.svg
-    alt: "A diagram of how a design carries needs, wants, and values. Three stacked boxes are labeled NEED (carry people and goods farther and faster than walking), WANT (a smooth, comfortable, fast ride), and VALUE (clean travel, no fuel burned, no smoke). Below them is a drawing of a person riding a bicycle, and a caption reads 'A bicycle carries a need, a want, and a value all at once.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram of how a design carries needs, wants, and values. Three stacked boxes are labeled NEED (carry people and goods farther and faster than walking), WANT (a smooth, comfortable, fast ride), and VALUE (clean travel, no fuel burned, no smoke)."
     kind: image
     source: original
 duration_minutes: 50

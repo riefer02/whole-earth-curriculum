@@ -58,7 +58,7 @@ context_variants:
     note: Draw the four boxes on the ground and step to each in turn, demonstrating the map, the release, the step, and a teamwork word aloud
 assets:
   - path: assets/images/L.06.002.08-my-body-toolkit.svg
-    alt: A page divided into four labeled boxes like a kit. Box one "my tension map" shows a small body with a shaded spot; box two "my release technique" shows an open hand labeled "squeeze, then let go"; box three "my skill log" shows tally marks and four footprints; box four "my teamwork reflection" shows four figures in a circle. A header reads "My body toolkit." Labels, not color alone, carry the meaning.
+    alt: "A page divided into four labeled boxes like a kit. Box one \"my tension map\" shows a small body with a shaded spot; box two \"my release technique\" shows an open hand labeled \"squeeze, then let go\"; box three \"my skill log\" shows tally marks and four footprints…"
     kind: image
     source: original
 duration_minutes: 55

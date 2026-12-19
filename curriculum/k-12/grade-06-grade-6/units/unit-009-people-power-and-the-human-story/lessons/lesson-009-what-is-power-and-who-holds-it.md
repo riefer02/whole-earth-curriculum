@@ -58,7 +58,7 @@ context_variants:
     note: Stand in a line (one decides for others) and then in a circle (deciding together), and name which feels like power over and which like power with
 assets:
   - path: assets/images/L.06.009.09-what-is-power.svg
-    alt: "A diagram about power. The top defines power as the ability to influence or decide for yourself and others. The left panel, labeled 'POWER OVER,' shows one figure standing above three smaller figures, labeled 'one person or group decides for others.' The right panel, labeled 'POWER WITH,' shows four equal figures in a circle holding hands, labeled 'people deciding together.' A bottom line asks 'Who holds power in a community?' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram about power. The top defines power as the ability to influence or decide for yourself and others. The left panel, labeled 'POWER OVER,' shows one figure standing above three smaller figures, labeled 'one person or group decides for others.'"
     kind: image
     source: original
 duration_minutes: 50

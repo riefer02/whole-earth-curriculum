@@ -56,7 +56,7 @@ context_variants:
     note: Use the salt-and-water picture and a spoken sort to hold the same idea with no paper, emphasizing inside-the-body effects only
 assets:
   - path: assets/images/L.05.009.04-too-much-over-time.svg
-    alt: A three-panel diagram titled "too much, over time — about the inside, never about size or shape." The first panel shows a tooth and a jagged up-and-down energy line, labeled "too much added sugar — tooth decay, energy spikes and crashes." The second shows a heart and a wavy blood-vessel line, labeled "too much salt — strain on the heart and blood vessels." The third shows a blood vessel with a small build-up, labeled "too much saturated fat, over time — build-up in blood vessels." A bottom caption reads "Patterns over time matter; every body deserves respect, whatever its size or shape." Labels and pictures, not color alone, carry the meaning.
+    alt: "A three-panel diagram titled \"too much, over time — about the inside, never about size or shape.\" The first panel shows a tooth and a jagged up-and-down energy line, labeled \"too much added sugar — tooth decay, energy spikes and crashes.\""
     kind: image
     source: original
 duration_minutes: 45

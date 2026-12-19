@@ -58,7 +58,7 @@ context_variants:
     note: Trace sunlight → plant growth (chemical) → food → motion → heat in a real garden or field, naming each step aloud
 assets:
   - path: assets/images/L.06.006.08-energy-transformations-chain.svg
-    alt: "A diagram of two energy transformation chains. The top chain shows a plate of food labeled 'chemical energy,' an arrow to a running person labeled 'kinetic energy,' and an arrow to a wavy heat symbol labeled 'thermal energy (waste heat).' The bottom chain shows the Sun labeled 'light energy,' an arrow to a leaf labeled 'chemical energy (photosynthesis),' an arrow to a battery and bulb labeled 'electrical energy,' and an arrow to a lit bulb labeled 'light + heat.' A caption reads: at every step, energy changes form, and some always leaves as heat. Labels, arrows, and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram of two energy transformation chains. The top chain shows a plate of food labeled 'chemical energy,' an arrow to a running person labeled 'kinetic energy,' and an arrow to a wavy heat symbol labeled 'thermal energy (waste heat).'"
     kind: image
     source: original
 duration_minutes: 50

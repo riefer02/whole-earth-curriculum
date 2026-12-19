@@ -58,7 +58,7 @@ context_variants:
     note: Listen to the sounds of the local environment and discuss how a community's music might grow from the sounds around it
 assets:
   - path: assets/images/L.05.008.06-music-reflects-place.svg
-    alt: A three-panel listening map titled "Music reflects place, history, and community." The left panel, labeled "steppe — khoomei (Mongolia)," shows a wide open horizon with a single figure and long horizontal sound waves, with the note "long, held notes — wide open land." The middle panel, labeled "Andes — siku panpipes," shows two figures on a mountain playing pipes together, with the note "two players share one melody — cooperation." The right panel, labeled "West Africa — djembe drumming," shows a circle of drummers, with the note "layered rhythms and call and response — gathering together." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A three-panel listening map titled \"Music reflects place, history, and community.\" The left panel, labeled \"steppe — khoomei (Mongolia),\" shows a wide open horizon with a single figure and long horizontal sound waves, with the note \"long, held notes — wide open land.\""
     kind: image
     source: original
 duration_minutes: 50

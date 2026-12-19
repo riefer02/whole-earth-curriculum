@@ -52,7 +52,7 @@ context_variants:
     note: Older learners scribe the strengths a younger learner names, then share one strength they notice in their partner
 assets:
   - path: assets/images/L.02.001.06-my-strengths.svg
-    alt: 'A page titled "My Strengths" with five large empty stars, each with a small label idea around it — helping a friend, drawing and making, running and moving, listening, being kind — and a note at the bottom that says a strength is something you can do well, and everyone has some. The stars are blank so the learner fills in their own, and the note says no strength is better than another.'
+    alt: "A page titled \"My Strengths\" with five large empty stars, each with a small label idea around it — helping a friend, drawing and making, running and moving, listening, being kind — and a note at the bottom that says a strength is something you can do well, and everyone has some."
     kind: image
     source: original
 duration_minutes: 50

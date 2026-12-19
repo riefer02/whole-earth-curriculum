@@ -56,7 +56,7 @@ context_variants:
     note: Use natural acoustics — an open space, a wall that echoes, a slope — and perform with claps, steps, and voices, then have a listening partner describe what they heard; no device needed
 assets:
   - path: assets/images/L.07.007.04-dynamics-phrasing-ensemble.svg
-    alt: "A three-part reference titled 'Three tools of a performer.' 'Dynamics' shows dots growing from a small one labeled 'p — soft' to a large one labeled 'f — loud,' with 'soft → building → loud' between. 'Phrasing' shows a row of notes under a curved breath mark labeled 'notes shaped like a breath.' 'Ensemble' shows two rows of notes, one blue and one green, above a dashed shared-beat line labeled 'many parts, one shared beat.' Labels and shapes carry the meaning so it prints in grayscale."
+    alt: "A three-part reference titled 'Three tools of a performer.' 'Dynamics' shows dots growing from a small one labeled 'p — soft' to a large one labeled 'f — loud,' with 'soft → building → loud' between. 'Phrasing' shows a row of notes under a curved breath mark labeled 'notes shaped like a breath.'"
     kind: image
     source: original
 duration_minutes: 55

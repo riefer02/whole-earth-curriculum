@@ -53,7 +53,7 @@ context_variants:
     note: Group by comfort with speaking; every group lists welcome ways and reasons, and confident speakers model the "why belonging matters" sentence
 assets:
   - path: assets/images/L.04.003.06-welcoming-newcomers.svg
-    alt: A circle of children opens a space for one new child stepping in. A banner above reads "Welcome". Four small labels circle the scene — "greet by name", "show around", "invite to play", "learn their words" — with the words "everyone belongs" beneath. The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "A circle of children opens a space for one new child stepping in. A banner above reads \"Welcome\". Four small labels circle the scene — \"greet by name\", \"show around\", \"invite to play\", \"learn their words\" — with the words \"everyone belongs\" beneath."
     kind: image
     source: original
 duration_minutes: 45

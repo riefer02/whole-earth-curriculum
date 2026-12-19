@@ -49,7 +49,7 @@ context_variants:
     note: Name one living thing or place and tell two ways of knowing it — how it works, and what it means to your people — and hold both
 assets:
   - path: assets/images/L.12.009.05-multiple-knowledge-traditions-side-by-side.svg
-    alt: "Three equal columns side by side, no column raised above the others — herbal medicine, scientific biomedicine, and Indigenous ecological knowledge — each labeled 'what it asks' and 'what it offers.' A shared row below reads 'held side by side, none ranked above another.' Labels carry the meaning, so it prints in grayscale."
+    alt: "Three equal columns side by side, no column raised above the others — herbal medicine, scientific biomedicine, and Indigenous ecological knowledge — each labeled 'what it asks' and 'what it offers.' A shared row below reads 'held side by side, none ranked above another.'"
     kind: image
     source: original
 duration_minutes: 55

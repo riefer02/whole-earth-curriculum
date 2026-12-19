@@ -58,7 +58,7 @@ context_variants:
     note: Learners who finish early compare two habitats (desert and pond) and why their living things differ; others describe one habitat
 assets:
   - path: assets/images/L.02.011.05-a-habitat-is-a-home.svg
-    alt: "A pond habitat is drawn with water, mud, and a sun. A reed is the plant and a frog is the animal. Labels point to water, mud, plant, and animal. A note explains the reed grows in wet mud and the frog's wet skin suits the water, teaching that each living thing fits its home. Word labels carry the meaning so it prints in grayscale."
+    alt: "A pond habitat is drawn with water, mud, and a sun. A reed is the plant and a frog is the animal. Labels point to water, mud, plant, and animal. A note explains the reed grows in wet mud and the frog's wet skin suits the water, teaching that each living thing fits its home."
     kind: image
     source: original
 duration_minutes: 45

@@ -52,7 +52,7 @@ context_variants:
     note: Watch ripples on water interfere (peaks and troughs meeting) and connect it to how light and matter can behave like waves
 assets:
   - path: assets/images/L.11.006.10-quantum-surprises.svg
-    alt: A three-panel diagram. Panel one shows an electron jumping between fixed energy levels, labeled energy comes in allowed steps. Panel two shows a wave and a particle drawn as the same thing, labeled wave and particle at once. Panel three shows a blurred position with a question mark, labeled you cannot know both position and speed exactly.
+    alt: "A three-panel diagram. Panel one shows an electron jumping between fixed energy levels, labeled energy comes in allowed steps. Panel two shows a wave and a particle drawn as the same thing, labeled wave and particle at once."
     kind: image
     source: original
 duration_minutes: 55

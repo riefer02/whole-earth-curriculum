@@ -57,7 +57,7 @@ context_variants:
     note: Find a slope or steps outdoors; call the middle "0," mark steps above and below, and place real places by their elevation
 assets:
   - path: assets/images/L.06.005.03-positive-negative-numbers.svg
-    alt: 'A vertical number line with zero in the middle. Above zero, positive numbers show warm temperature (plus 30 degrees Celsius, a hot day) and high elevation (plus 5,895 meters, a mountain peak). Below zero, negative numbers show cold temperature (minus 10 degrees Celsius) and low elevation (minus 430 meters, the Dead Sea below sea level). Labels, numbers, and position on the line, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A vertical number line with zero in the middle. Above zero, positive numbers show warm temperature (plus 30 degrees Celsius, a hot day) and high elevation (plus 5,895 meters, a mountain peak). Below zero…"
     kind: image
     source: original
 duration_minutes: 50

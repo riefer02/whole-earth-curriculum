@@ -56,7 +56,7 @@ context_variants:
     note: Dictate your report aloud to a partner while looking at your notes — then write down only what you actually said
 assets:
   - path: assets/images/L.05.005.12-report-in-my-own-words.svg
-    alt: A three-step flow. Step one shows a source card labeled "source" with the sentence "The tamarind tree can live over a hundred years." Step two shows a learner with a pencil writing "own words — tamarind trees can grow for more than a century" with the copied words crossed out. Step three shows a credit line "sources — the gardener, the tree book." An arrow links the three steps. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A three-step flow. Step one shows a source card labeled \"source\" with the sentence \"The tamarind tree can live over a hundred years.\" Step two shows a learner with a pencil writing \"own words — tamarind trees can grow for more than a century\" with the copied words crossed out."
     kind: image
     source: original
 duration_minutes: 50

@@ -57,7 +57,7 @@ context_variants:
     note: Draw a four-quadrant grid in the dirt or chalk; walk to each vertex and stretch string to make the polygon
 assets:
   - path: assets/images/L.06.005.11-polygons-coordinate-position.svg
-    alt: 'A four-quadrant coordinate plane with axes from minus 4 to 4. A rectangle is drawn with vertices at (minus 3, 2), (2, 2), (2, minus 2), and (minus 3, minus 2), each vertex labeled. The rectangle crosses two quadrants. The axes are labeled x and y, and the quadrants are numbered I, II, III, IV. Labels, numbers, and position, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A four-quadrant coordinate plane with axes from minus 4 to 4. A rectangle is drawn with vertices at (minus 3, 2), (2, 2), (2, minus 2), and (minus 3, minus 2), each vertex labeled. The rectangle crosses two quadrants. The axes are labeled x and y, and the quadrants are numbered I, II, III, IV."
     kind: image
     source: original
 duration_minutes: 50

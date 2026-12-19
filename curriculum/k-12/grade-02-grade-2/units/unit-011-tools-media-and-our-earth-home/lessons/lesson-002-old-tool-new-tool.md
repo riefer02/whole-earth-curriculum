@@ -55,7 +55,7 @@ context_variants:
     note: Learners who finish early explain why the old tool still matters (it works without electricity); others match one pair
 assets:
   - path: assets/images/L.02.011.02-old-tool-new-tool.svg
-    alt: "Two columns compare tools for the same job of grinding grain. The old tool is a stone mortar and pestle, worked by hand and needing no power. The new tool is an electric grinder that plugs in. Both grind grain; the new one is faster but needs electricity. The note says new is not better, just different. Word labels carry the meaning so it prints in grayscale."
+    alt: "Two columns compare tools for the same job of grinding grain. The old tool is a stone mortar and pestle, worked by hand and needing no power. The new tool is an electric grinder that plugs in. Both grind grain; the new one is faster but needs electricity. The note says new is not better, just different."
     kind: image
     source: original
 duration_minutes: 45

@@ -63,7 +63,7 @@ context_variants:
     note: Lay a stick through a scatter of stones to fit a line, then debate a real "one thing rises with another" claim from the news
 assets:
   - path: assets/images/L.08.005.11-line-of-fit-causation.svg
-    alt: A scatter plot of ice-cream sales and drownings, both rising in summer, with a line of best fit drawn through the points and a caption reading "they rise together, but ice cream does not cause drowning — a common cause, summer heat, explains both," and a second small panel showing a line of fit with points scattered near and far to show judging the fit
+    alt: "A scatter plot of ice-cream sales and drownings, both rising in summer, with a line of best fit drawn through the points and a caption reading \"they rise together, but ice cream does not cause drowning — a common cause, summer heat, explains both,\" and a second small panel showing a line of fit with points scattered…"
     kind: image
     source: original
 duration_minutes: 50

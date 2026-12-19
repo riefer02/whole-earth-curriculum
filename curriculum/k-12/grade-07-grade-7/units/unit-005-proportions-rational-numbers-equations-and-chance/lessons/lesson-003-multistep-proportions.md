@@ -56,7 +56,7 @@ context_variants:
     note: Use found objects and a marked line outdoors to scale a real quantity, then apply a percentage aloud
 assets:
   - path: assets/images/L.07.005.03-multistep-proportions.svg
-    alt: 'A multi-step proportion diagram. A double number line shows a recipe scaled from "4 people : 2 cups rice" to "10 people : 5 cups rice" with matching arrows, and a second step shows a 10% reduction shaded on a bar, ending at "4.5 cups." A caption reads "scale first, then apply the percent — each step keeps the proportion." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A multi-step proportion diagram. A double number line shows a recipe scaled from \"4 people : 2 cups rice\" to \"10 people : 5 cups rice\" with matching arrows, and a second step shows a 10% reduction shaded on a bar, ending at \"4.5 cups.\""
     kind: image
     source: original
 duration_minutes: 50

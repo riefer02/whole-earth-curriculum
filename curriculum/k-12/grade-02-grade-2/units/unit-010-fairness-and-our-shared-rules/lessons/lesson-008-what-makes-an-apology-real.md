@@ -53,7 +53,7 @@ context_variants:
     note: Older learners model the real apology; younger learners try saying what they did and how the other felt
 assets:
   - path: assets/images/L.02.010.08-what-makes-an-apology-real.svg
-    alt: "Two panels and a four-step strip teach what makes an apology real. Left, labeled not yet real: one child says 'sorry' while turning away, but the block tower is still broken and the other child is still sad. Right, labeled real apology: the same two children rebuild the tower together and both smile. A four-step strip reads: say what you did, say how they felt, mean it, and fix the harm. Labels, the broken-then-rebuilt blocks, and the steps, not color, carry the meaning."
+    alt: "Two panels and a four-step strip teach what makes an apology real. Left, labeled not yet real: one child says 'sorry' while turning away, but the block tower is still broken and the other child is still sad. Right, labeled real apology: the same two children rebuild the tower together and both smile."
     kind: image
     source: original
 duration_minutes: 45

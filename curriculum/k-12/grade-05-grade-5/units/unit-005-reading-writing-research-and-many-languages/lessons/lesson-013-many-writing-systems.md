@@ -56,7 +56,7 @@ context_variants:
     note: Hunt for scripts in the world around you — on signs, packaging, and clothing — and name any you can identify
 assets:
   - path: assets/images/L.05.005.13-many-writing-systems.svg
-    alt: A five-panel grid, one panel per writing system. Panel one shows "A a B b" labeled "Latin — alphabet." Panel two shows the Arabic word "سلام" labeled "Arabic — abjad (right-to-left)." Panel three shows the Devanagari word "नमस्ते" labeled "Devanagari — abugida." Panel four shows the Chinese character "水" labeled "Chinese — character script." Panel five shows the Korean word "한글" labeled "Hangul — alphabet in blocks." Each panel notes how it encodes language. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A five-panel grid, one panel per writing system. Panel one shows \"A a B b\" labeled \"Latin — alphabet.\" Panel two shows the Arabic word \"سلام\" labeled \"Arabic — abjad (right-to-left).\" Panel three shows the Devanagari word \"नमस्ते\" labeled \"Devanagari — abugida.\""
     kind: image
     source: original
 duration_minutes: 50

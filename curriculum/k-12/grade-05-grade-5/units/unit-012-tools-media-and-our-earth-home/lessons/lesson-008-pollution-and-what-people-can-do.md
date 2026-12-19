@@ -57,7 +57,7 @@ context_variants:
     note: Find one piece of litter or one sign of habitat change outside, name its path, and decide one action; no paper needed
 assets:
   - path: assets/images/L.05.012.08-pollution-and-action.svg
-    alt: "A pathway diagram about plastic pollution and what people can do. A top row of five boxes connected by arrows reads: 'plastic bag or bottle,' 'dropped or blown away,' 'into the river,' 'out to the ocean,' and 'an animal mistakes it for food, or gets tangled.' A bottom band reads 'what people can do — REFUSE single-use plastic, REUSE bags and bottles, RECYCLE, join a clean-up.' A caption reads 'The problem is real, and so are the fixes.' Labels, arrows, and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A pathway diagram about plastic pollution and what people can do. A top row of five boxes connected by arrows reads: 'plastic bag or bottle,' 'dropped or blown away,' 'into the river,' 'out to the ocean,' and 'an animal mistakes it for food, or gets tangled.'"
     kind: image
     source: original
 duration_minutes: 50

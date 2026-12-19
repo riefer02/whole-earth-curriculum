@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what was happening in X while Y was happening in Z?" rather than telling
 assets:
   - path: assets/images/L.04.009.02-at-the-same-time.svg
-    alt: "A dated timeline runs left to right, and one band around 250 to 200 BCE is highlighted. On that band, three cards sit side by side: a stone pillar labeled India, a long wall labeled China, and a building of scrolls labeled Egypt. Above them the words 'at the same time, in three places' appear. Labels and dates, not color, carry the meaning, so it prints in grayscale."
+    alt: "A dated timeline runs left to right, and one band around 250 to 200 BCE is highlighted. On that band, three cards sit side by side: a stone pillar labeled India, a long wall labeled China, and a building of scrolls labeled Egypt. Above them the words 'at the same time, in three places' appear."
     kind: image
     source: original
 duration_minutes: 50

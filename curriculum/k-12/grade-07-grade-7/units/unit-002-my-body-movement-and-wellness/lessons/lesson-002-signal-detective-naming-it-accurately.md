@@ -55,7 +55,7 @@ context_variants:
     note: "After physical activity, pause: is what you feel fatigue or thirst? Check for both and name which is which; no paper needed"
 assets:
   - path: assets/images/L.07.002.02-signal-detective.svg
-    alt: "A three-row detective chart. Row one: hunger, shown as an empty stomach, easily confused with thirst and boredom. Row two: fatigue, shown as heavy eyelids and drooping shoulders, easily confused with stress. Row three: stress, shown as a fast heart and tight chest, easily confused with excitement. Each row has a checkmark on the accurate reading."
+    alt: "A three-row detective chart. Row one: hunger, shown as an empty stomach, easily confused with thirst and boredom. Row two: fatigue, shown as heavy eyelids and drooping shoulders, easily confused with stress. Row three: stress, shown as a fast heart and tight chest, easily confused with excitement."
     kind: image
     source: original
 duration_minutes: 50

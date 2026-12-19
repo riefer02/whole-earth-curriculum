@@ -52,7 +52,7 @@ context_variants:
     note: Learners ready to extend sort a fuller set of cousin feelings (mad/frustrated, sad/disappointed, scared/nervous) by clue
 assets:
   - path: assets/images/L.02.012.01-feelings-that-look-alike.svg
-    alt: "Four feeling faces in a two-by-two grid. The top pair shows mad (hot and tight, wants to push) beside frustrated (stuck and blocked, trying again), and the bottom pair shows sad (a loss, slow and heavy) beside disappointed (a hope that did not come true). Each face has a different brow and mouth shape, and each is labeled with a word plus a body-sense hint, with 'same look? different feeling' between each pair, teaching that telling two alike feelings apart takes a closer look at the body."
+    alt: "Four feeling faces in a two-by-two grid. The top pair shows mad (hot and tight, wants to push) beside frustrated (stuck and blocked, trying again), and the bottom pair shows sad (a loss, slow and heavy) beside disappointed (a hope that did not come true)."
     kind: image
     source: original
 duration_minutes: 45

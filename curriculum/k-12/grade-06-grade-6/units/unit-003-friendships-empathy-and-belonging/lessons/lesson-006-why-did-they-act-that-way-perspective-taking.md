@@ -56,7 +56,7 @@ context_variants:
     note: Walk to the other side of a marked spot and look back at your own place, naming what the other person might see; no paper needed
 assets:
   - path: assets/images/L.06.003.06-perspective-taking.svg
-    alt: Two figures of different skin tones look at the same scene from opposite sides of a divide. Above the left figure, a thought bubble reads "they ignored me — they must be angry." Above the right figure, a thought bubble reads "I just got bad news and couldn't speak." A caption reads "What else might be true? Step into their shoes." Labels, thought bubbles, and position, not color alone, carry the meaning.
+    alt: "Two figures of different skin tones look at the same scene from opposite sides of a divide. Above the left figure, a thought bubble reads \"they ignored me — they must be angry.\" Above the right figure, a thought bubble reads \"I just got bad news and couldn't speak.\" A caption reads \"What else might be true?"
     kind: image
     source: original
 duration_minutes: 45

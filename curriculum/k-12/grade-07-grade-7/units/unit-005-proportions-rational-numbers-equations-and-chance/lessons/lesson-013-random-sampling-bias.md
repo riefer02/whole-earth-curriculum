@@ -56,7 +56,7 @@ context_variants:
     note: Sample a patch of ground by tossing a blind marker; a deliberate (non-random) choice shows the bias
 assets:
   - path: assets/images/L.07.005.13-random-sampling-bias.svg
-    alt: 'A random sampling and bias diagram. A large grid of 100 dots (the population) has 30 dark dots and 70 light dots. A dashed circle (random sample) encloses a scattered mix that roughly matches the 30/70 split, labeled "random sample: representative." A second solid outline (biased sample) encloses only a corner full of dark dots, labeled "biased sample: misleading." A caption reads "a random sample reflects the whole; a biased one does not." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A random sampling and bias diagram. A large grid of 100 dots (the population) has 30 dark dots and 70 light dots. A dashed circle (random sample) encloses a scattered mix that roughly matches the 30/70 split, labeled \"random sample: representative.\""
     kind: image
     source: original
 duration_minutes: 50

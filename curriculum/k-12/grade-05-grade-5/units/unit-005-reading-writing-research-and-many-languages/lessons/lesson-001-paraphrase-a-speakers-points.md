@@ -55,7 +55,7 @@ context_variants:
     note: Partners stand a few steps apart and practice "say it back" across a distance, as if relaying a message in a field or market
 assets:
   - path: assets/images/L.05.005.01-paraphrase-a-speakers-points.svg
-    alt: A two-person scene. On the left, a speaker with an open hand says, "Walk to the mango tree, turn left at the blue gate." On the right, a listener with a thoughtful face says back, "So I go to the mango tree, turn left at the blue gate, then the second door." An arrow between them is labeled "same meaning," and the listener's bubble is labeled "my own words." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A two-person scene. On the left, a speaker with an open hand says, \"Walk to the mango tree, turn left at the blue gate.\" On the right, a listener with a thoughtful face says back, \"So I go to the mango tree, turn left at the blue gate, then the second door.\""
     kind: image
     source: original
 duration_minutes: 45

@@ -53,12 +53,7 @@ context_variants:
     note: Solve a problem two ways outside — two stick bridges, two leaf boats — and choose one, saying why
 assets:
   - path: assets/images/L.02.007.08-two-ways-to-make.svg
-    alt: >-
-      Two ways to solve the same making problem sit side by side: way A, a bridge
-      made of a single stick that sags, and way B, a bridge of two sticks bound
-      together that holds, with a check mark on way B and a speech bubble labeled
-      "why: it is stronger." Labels and shapes carry all meaning, so the picture
-      prints clearly in grayscale.
+    alt: "Two ways to solve the same making problem sit side by side: way A, a bridge made of a single stick that sags, and way B, a bridge of two sticks bound together that holds, with a check mark on way B and a speech bubble labeled \"why: it is stronger.\""
     kind: image
     source: original
 duration_minutes: 45

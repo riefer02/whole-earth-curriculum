@@ -62,7 +62,7 @@ context_variants:
     note: Choose a real outdoor structure or object — a path, a gate, a shade, a bench — and evaluate it through the three lenses on the spot
 assets:
   - path: assets/images/L.06.007.08-three-lenses-critique.svg
-    alt: "A poster titled 'Evaluate through three lenses.' In the center is a simple drawing of a building entrance with a staircase and a heavy door. Three labeled lenses point to it: 'Does it work?' (function — it shelters and lets people in), 'Who is left out?' (access and equity — a figure in a wheelchair faces the steps and a person with a cane faces the heavy door), and 'Effect on the environment?' (materials, energy, waste — concrete and glass, lights left on). A footer reads 'a good critique names what works, who is left out, and the cost to the Earth.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A poster titled 'Evaluate through three lenses.' In the center is a simple drawing of a building entrance with a staircase and a heavy door. Three labeled lenses point to it: 'Does it work?' (function — it shelters and lets people in), 'Who is left out?'"
     kind: image
     source: original
 duration_minutes: 55

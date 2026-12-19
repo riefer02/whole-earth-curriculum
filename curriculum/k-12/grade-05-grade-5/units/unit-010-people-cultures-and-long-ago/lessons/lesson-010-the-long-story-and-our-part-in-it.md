@@ -63,7 +63,7 @@ context_variants:
     note: Lay the artifacts on a cloth on the ground as a "story path," and walk it together, each learner saying one connection aloud; no poster needed
 assets:
   - path: assets/images/L.05.010.10-long-story.svg
-    alt: "A web diagram titled 'One long human story.' At the center, a circle reads 'peoples, cultures, and long ago.' Seven threads connect outward to labeled circles: 'time and timelines,' 'tools that changed life,' 'origin stories,' 'great achievements,' 'migration,' 'trade and exchange,' and 'fairness and dignity.' At the bottom, a figure stands with an open hand beside the note 'and our part in it.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A web diagram titled 'One long human story.' At the center, a circle reads 'peoples, cultures, and long ago.' Seven threads connect outward to labeled circles: 'time and timelines,' 'tools that changed life,' 'origin stories,' 'great achievements,' 'migration,' 'trade and exchange,' and 'fairness and dignity.'"
     kind: image
     source: original
 duration_minutes: 60

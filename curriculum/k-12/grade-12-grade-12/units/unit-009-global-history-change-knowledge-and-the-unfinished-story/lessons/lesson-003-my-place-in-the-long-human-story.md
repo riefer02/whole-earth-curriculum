@@ -49,7 +49,7 @@ context_variants:
     note: Pace the long story out on the ground — from one landmark to another — and stand where writing, cities, and your own life would fall
 assets:
   - path: assets/images/L.12.009.03-my-place-in-the-long-human-story.svg
-    alt: "A long horizontal strip running left to right. Near the far left a small figure labeled 'first humans in Africa, roughly 300,000 years ago'; about three-quarters across a marker labeled 'writing, roughly 5,000 years ago'; near the very end a small dot labeled 'you.' The strip is proportional, so the vastness before writing is visible. Labels carry the meaning, so it prints in grayscale."
+    alt: "A long horizontal strip running left to right. Near the far left a small figure labeled 'first humans in Africa, roughly 300,000 years ago'; about three-quarters across a marker labeled 'writing, roughly 5,000 years ago'; near the very end a small dot labeled 'you.'"
     kind: image
     source: original
 duration_minutes: 55

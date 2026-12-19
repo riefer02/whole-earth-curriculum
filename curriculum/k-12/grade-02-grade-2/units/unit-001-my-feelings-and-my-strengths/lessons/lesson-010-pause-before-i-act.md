@@ -58,7 +58,7 @@ context_variants:
     note: Learners ready to extend name the choice *and* the likely result of each option, thinking one step ahead
 assets:
   - path: assets/images/L.02.001.10-pause-steps.svg
-    alt: 'A three-step poster titled "Pause Before I Act." Step 1 is a raised open hand labeled "Pause — stop and breathe." Step 2 is a speech bubble labeled "Name — I feel ___." Step 3 is two arrows pointing different ways labeled "Choose — my next step." The steps are connected by arrows from left to right. Shapes and words, not color, carry the meaning.'
+    alt: "A three-step poster titled \"Pause Before I Act.\" Step 1 is a raised open hand labeled \"Pause — stop and breathe.\" Step 2 is a speech bubble labeled \"Name — I feel ___.\" Step 3 is two arrows pointing different ways labeled \"Choose — my next step.\" The steps are connected by arrows from left to right."
     kind: image
     source: original
 duration_minutes: 50

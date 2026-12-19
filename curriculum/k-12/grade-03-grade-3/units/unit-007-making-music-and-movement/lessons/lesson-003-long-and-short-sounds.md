@@ -53,13 +53,7 @@ context_variants:
     note: Strike a hollow log or pot for a long ring and tap two stones for shorts, and play the pattern under the open sky
 assets:
   - path: assets/images/L.03.007.03-long-and-short-sounds.svg
-    alt: >-
-      A rhythm pattern is shown as a row of symbols: a long rectangle, a long
-      rectangle, a small dot, a small dot, and a long rectangle, with the words "long
-      long short short long" written beneath. A key above explains that a long
-      rectangle means a held sound like "ahhh" and a small dot means a quick sound
-      like "ta." Labels and symbol shapes carry all meaning, so the picture prints
-      clearly in grayscale.
+    alt: "A rhythm pattern is shown as a row of symbols: a long rectangle, a long rectangle, a small dot, a small dot, and a long rectangle, with the words \"long long short short long\" written beneath. A key above explains that a long rectangle means a held sound like \"ahhh\" and a small dot means a quick sound like \"ta.\""
     kind: image
     source: original
 duration_minutes: 45

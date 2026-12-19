@@ -53,7 +53,7 @@ context_variants:
     note: Learners ready to extend write a plan with three steps, try the first two, and record two adjustments
 assets:
   - path: assets/images/L.04.012.03-plan-it-try-it-adjust-it.svg
-    alt: "A three-part plan-try-adjust loop. On the left, a child writes numbered steps up a short staircase labeled 'my plan.' In the middle, the child tries the first step and a small wobble is marked 'what happened.' On the right, a curved arrow labeled 'adjust' loops back to the staircase with one step redrawn, showing that when a step doesn't work you change it and try again. A goal flag sits at the top."
+    alt: "A three-part plan-try-adjust loop. On the left, a child writes numbered steps up a short staircase labeled 'my plan.' In the middle, the child tries the first step and a small wobble is marked 'what happened.'"
     kind: image
     source: original
 duration_minutes: 50

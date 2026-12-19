@@ -56,7 +56,7 @@ context_variants:
     note: Use a folded leaf or paper grid, or a real pile of objects, to model each fraction multiplication in the open air
 assets:
   - path: assets/images/L.05.006.05-multiplying-fractions-decimals.svg
-    alt: 'Two multiplication models. Left: a rectangle divided into a 2-by-3 grid (six cells), with one row shaded to show 1/2 and one column crossed to show 1/3; their overlap is one cell, labeled 1/2 of 1/3 equals 1/6. Right: a decimal model showing 0.5 times 6 equals 3, drawn as six half-shaded circles totaling three whole circles, labeled 0.5 × 6 = 3. Labels, shading, and counts, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "Two multiplication models. Left: a rectangle divided into a 2-by-3 grid (six cells), with one row shaded to show 1/2 and one column crossed to show 1/3; their overlap is one cell, labeled 1/2 of 1/3 equals 1/6."
     kind: image
     source: original
 duration_minutes: 50

@@ -55,7 +55,7 @@ context_variants:
     note: Assemble the sandwich aloud in a circle — each learner speaks one piece, the main idea, a reason, or the conclusion
 assets:
   - path: assets/images/L.05.005.04-reasons-and-conclusion.svg
-    alt: A diagram in the shape of a sandwich. The top slice of bread is labeled "main idea." The middle layer holds three labeled blocks — "reason 1," "reason 2," "reason 3" — each pointing up to the main idea. The bottom slice is labeled "conclusion." An arrow on the side shows the flow from top to bottom. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A diagram in the shape of a sandwich. The top slice of bread is labeled \"main idea.\" The middle layer holds three labeled blocks — \"reason 1,\" \"reason 2,\" \"reason 3\" — each pointing up to the main idea. The bottom slice is labeled \"conclusion.\" An arrow on the side shows the flow from top to bottom."
     kind: image
     source: original
 duration_minutes: 50

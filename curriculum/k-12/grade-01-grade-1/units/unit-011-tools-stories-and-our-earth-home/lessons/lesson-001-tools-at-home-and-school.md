@@ -52,7 +52,7 @@ context_variants:
     note: Older learners partner with younger ones to lead the tool hunt and help label each tool's drawing
 assets:
   - path: assets/images/L.01.011.01-tools-at-home-and-school.svg
-    alt: "Two labeled trays sort tools into home and school. The home tray holds a spoon (scoops and eats), a broom (sweeps the floor), and a basket (carries things); the school tray holds scissors (cuts paper), a book (holds words to read), and a watering can (waters the plant). A note says a cup, a spoon, and a cloth live in both places. Word labels carry the meaning so it prints in grayscale, teaching that no place's tools are more important than another's."
+    alt: "Two labeled trays sort tools into home and school. The home tray holds a spoon (scoops and eats), a broom (sweeps the floor), and a basket (carries things); the school tray holds scissors (cuts paper), a book (holds words to read), and a watering can (waters the plant)."
     kind: image
     source: original
 duration_minutes: 45

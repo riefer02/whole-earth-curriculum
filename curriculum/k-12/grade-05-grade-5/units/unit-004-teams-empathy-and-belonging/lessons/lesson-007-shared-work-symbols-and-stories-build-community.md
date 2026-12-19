@@ -55,7 +55,7 @@ context_variants:
     note: Walk to a shared place — a garden, a path, a meeting spot — and name the shared work, symbol, and story that built it; no paper needed
 assets:
   - path: assets/images/L.05.004.07-shared-work-symbols-stories.svg
-    alt: 'Three panels side by side, each labeled at the top. Panel one, "shared work," shows several figures of varied skin tones lifting a roof beam together. Panel two, "symbols," shows a patterned cloth and a crest, labeled "patterns that say who we are." Panel three, "stories," shows people gathered in a circle listening to an elder with a speech bubble, labeled "stories we remember." A caption below reads "Work, symbols, and stories build the ''we.''" Labels and pictures, not color alone, carry the meaning.'
+    alt: "Three panels side by side, each labeled at the top. Panel one, \"shared work,\" shows several figures of varied skin tones lifting a roof beam together. Panel two, \"symbols,\" shows a patterned cloth and a crest, labeled \"patterns that say who we are.\""
     kind: image
     source: original
 duration_minutes: 45

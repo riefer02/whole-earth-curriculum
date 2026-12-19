@@ -53,7 +53,7 @@ context_variants:
     note: Learners ready to extend add *why* each person or place matters to the story of who they are
 assets:
   - path: assets/images/L.03.012.02-the-story-of-my-life.svg
-    alt: "A winding path telling a life story in order, from 'then' to 'now.' Four stops show a baby wrapped in a blanket labeled 'I was born,' a small child labeled 'I learned to walk and talk,' a school-age child with a backpack labeled 'I started school,' and a taller child waving labeled 'me today.' Small icons mark important people and places — a house, a school, a grandparent, and a friend."
+    alt: "A winding path telling a life story in order, from 'then' to 'now.' Four stops show a baby wrapped in a blanket labeled 'I was born,' a small child labeled 'I learned to walk and talk,' a school-age child with a backpack labeled 'I started school,' and a taller child waving labeled 'me today.'"
     kind: image
     source: original
 duration_minutes: 50

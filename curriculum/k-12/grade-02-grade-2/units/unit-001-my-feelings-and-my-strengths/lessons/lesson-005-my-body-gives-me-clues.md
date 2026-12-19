@@ -53,7 +53,7 @@ context_variants:
     note: Learners ready to extend notice a body signal in a real moment during the day and record it on a slip
 assets:
   - path: assets/images/L.02.001.05-body-clues.svg
-    alt: 'A matching chart titled "My body gives me clues" with three rows. Each row shows a body signal on the left — a figure with tense shoulders, a figure with a hand on a fast-beating heart, and a figure with a heavy, drooping chest — and a dashed arrow pointing to a blank box on the right where the learner writes or says the feeling name. The bottom shows the three-step check: Notice, Name, Check. The signal drawings, not color, carry the meaning.'
+    alt: "A matching chart titled \"My body gives me clues\" with three rows. Each row shows a body signal on the left — a figure with tense shoulders, a figure with a hand on a fast-beating heart, and a figure with a heavy, drooping chest…"
     kind: image
     source: original
 duration_minutes: 50

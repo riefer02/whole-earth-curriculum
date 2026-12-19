@@ -56,7 +56,7 @@ context_variants:
     note: Choose a task that can be done outdoors (sorting leaves, counting steps, a memory walk); pause at checkpoints to name what outdoors helped or hurt focus
 assets:
   - path: assets/images/L.05.002.09-focus-helps-hurts.svg
-    alt: A two-column chart titled "What helps and hurts my focus." The left column, marked with a green upward arrow and labeled "helps," shows a quiet room, a water glass, and a written plan. The right column, marked with a dashed downward arrow and labeled "hurts," shows a ringing phone, a noisy crowd, and an empty stomach. Icons differ in shape and label, not color alone, so it prints clearly in grayscale.
+    alt: "A two-column chart titled \"What helps and hurts my focus.\" The left column, marked with a green upward arrow and labeled \"helps,\" shows a quiet room, a water glass, and a written plan. The right column, marked with a dashed downward arrow and labeled \"hurts,\" shows a ringing phone, a noisy crowd, and an empty stomach."
     kind: image
     source: original
 duration_minutes: 45

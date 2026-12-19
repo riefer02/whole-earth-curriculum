@@ -52,7 +52,7 @@ context_variants:
     note: Pair a learner new to a language with one who shares it, so a tradition can be told in a home language and then re-told together
 assets:
   - path: assets/images/L.02.003.06-our-traditions.svg
-    alt: One celebration scene gathers many traditions side by side — a table of food with people eating together, children dancing, a candle being lit, drums and a song, and a harvest of fruits and vegetables. Three labels explain what traditions give a group — "we share", "we remember", "we belong." The written words carry the meaning, not color, so the picture prints clearly in grayscale.
+    alt: "One celebration scene gathers many traditions side by side — a table of food with people eating together, children dancing, a candle being lit, drums and a song, and a harvest of fruits and vegetables. Three labels explain what traditions give a group — \"we share\", \"we remember\", \"we belong.\" The written."
     kind: image
     source: original
 duration_minutes: 45

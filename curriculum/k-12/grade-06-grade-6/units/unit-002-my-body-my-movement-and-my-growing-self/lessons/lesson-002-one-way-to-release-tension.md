@@ -55,7 +55,7 @@ context_variants:
     note: Sit on the ground, squeeze and release the hands and shoulders in time with slow counted breaths; no equipment needed
 assets:
   - path: assets/images/L.06.002.02-squeeze-and-release.svg
-    alt: Two panels side by side. The left panel shows a hand drawn as a tight fist with raised shoulders, labeled "squeeze and hold," with a small "breathe in" arrow. The right panel shows the same hand open and soft with lowered shoulders, labeled "release and let go," with a "breathe out" arrow. A caption reads "Squeeze, then let go — the body learns to release." Labels and arrows, not color alone, carry the meaning.
+    alt: "Two panels side by side. The left panel shows a hand drawn as a tight fist with raised shoulders, labeled \"squeeze and hold,\" with a small \"breathe in\" arrow. The right panel shows the same hand open and soft with lowered shoulders, labeled \"release and let go,\" with a \"breathe out\" arrow."
     kind: image
     source: original
 duration_minutes: 45

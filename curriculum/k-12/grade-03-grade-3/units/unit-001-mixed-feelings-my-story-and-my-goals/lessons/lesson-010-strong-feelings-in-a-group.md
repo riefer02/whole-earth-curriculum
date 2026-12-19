@@ -57,7 +57,7 @@ context_variants:
     note: Practice the signals in an open circle outdoors, stepping to a real calm spot for "I need space"
 assets:
   - path: assets/images/L.03.001.10-strong-feelings-in-a-group.svg
-    alt: 'Three cards in a row, each showing a quiet signal for a strong feeling in a group. Card 1: a hand on the chest labeled "I need a calm breath." Card 2: two fingers raised labeled "I need a turn." Card 3: a small figure stepping to the side labeled "I need some space." A note says these are helpful tools, never a punishment, and they keep the group going and me too.'
+    alt: "Three cards in a row, each showing a quiet signal for a strong feeling in a group. Card 1: a hand on the chest labeled \"I need a calm breath.\" Card 2: two fingers raised labeled \"I need a turn.\" Card 3: a small figure stepping to the side labeled \"I need some space.\""
     kind: image
     source: original
 duration_minutes: 50

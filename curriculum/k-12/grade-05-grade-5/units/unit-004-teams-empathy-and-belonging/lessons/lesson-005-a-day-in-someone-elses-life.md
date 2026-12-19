@@ -55,7 +55,7 @@ context_variants:
     note: Walk the day together — mime waking, chores, learning, play, and rest of a described child's day in sequence, then compare to your own; no paper needed
 assets:
   - path: assets/images/L.05.004.05-a-day-in-a-life.svg
-    alt: 'A day timeline drawn as a circle with four labeled sections — "morning," "midday," "evening," and "night." Around the circle, small pictures show one child''s day: carrying water, learning, playing, and sleeping, with the place label "a high Andes village." Below, a second empty circle is labeled "my day," inviting the learner to fill in their own morning, midday, evening, and night. A caption reads "Every life has a rhythm — the details differ." Labels and pictures, not color alone, carry the meaning.'
+    alt: "A day timeline drawn as a circle with four labeled sections — \"morning,\" \"midday,\" \"evening,\" and \"night.\" Around the circle, small pictures show one child's day: carrying water, learning, playing, and sleeping, with the place label \"a high Andes village.\""
     kind: image
     source: original
 duration_minutes: 45

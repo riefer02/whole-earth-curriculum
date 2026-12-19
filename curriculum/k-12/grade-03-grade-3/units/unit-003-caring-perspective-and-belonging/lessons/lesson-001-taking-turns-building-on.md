@@ -55,7 +55,7 @@ context_variants:
     note: Group by comfort with speaking, not age; every group practices the same starters, and confident speakers model first
 assets:
   - path: assets/images/L.03.003.01-taking-turns-building-on.svg
-    alt: A circle of five children passing a soft ball as a turn marker. Around them, speech bubbles build one on another like the blocks of a tower — "I like what Amara said, and I think…" and "That makes me think…" — with the words "wait, look, then build on" written beneath. The words and shapes carry the meaning, not color, so the picture prints clearly in grayscale.
+    alt: "A circle of five children passing a soft ball as a turn marker. Around them, speech bubbles build one on another like the blocks of a tower — \"I like what Amara said, and I think…\" and \"That makes me think…\" — with the words \"wait, look, then build on\" written beneath."
     kind: image
     source: original
 duration_minutes: 45

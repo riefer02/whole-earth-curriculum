@@ -61,7 +61,7 @@ context_variants:
     note: Solve a real outdoor problem — shade a seedling, keep water from pooling, carry gathered wood — with natural materials, and record the cycle in a drawn or spoken journal
 assets:
   - path: assets/images/L.06.007.07-full-design-cycle.svg
-    alt: "A diagram titled 'The full design cycle.' Four steps are arranged in a loop — 'research' (a magnifying glass and a question mark), 'prototype' (hands on a box), 'test' (a drop of water), and 'improve' (an upward arrow) — with arrows circling from one to the next and a band wrapping around them all labeled 'document every step.' A center worked example reads 'seedlings dry out and get eaten → a shade-and-guard that works.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram titled 'The full design cycle.' Four steps are arranged in a loop — 'research' (a magnifying glass and a question mark), 'prototype' (hands on a box), 'test' (a drop of water), and 'improve' (an upward arrow)…"
     kind: image
     source: original
 duration_minutes: 55

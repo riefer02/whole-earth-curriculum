@@ -56,7 +56,7 @@ context_variants:
     note: Compare two ways of doing one task outdoors (carrying water by hand vs. a pump; walking vs. riding) and list what each uses; no paper needed
 assets:
   - path: assets/images/L.06.011.07-footprints-two-lifestyles.svg
-    alt: "A comparison of two lifestyle footprints, drawn as two footprint outlines of different sizes. The smaller footprint, labeled 'LIFE A,' lists 'walks and rides the bus, grows some food, buys mostly local, reuses and repairs.' The larger footprint, labeled 'LIFE B,' lists 'drives a car daily, buys packaged food flown from far away, replaces things often.' A bottom band reads 'A footprint is a measurement, not a score. Different lives use different amounts — not better or worse. Knowing yours helps you choose.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A comparison of two lifestyle footprints, drawn as two footprint outlines of different sizes. The smaller footprint, labeled 'LIFE A,' lists 'walks and rides the bus, grows some food, buys mostly local, reuses and repairs.'"
     kind: image
     source: original
 duration_minutes: 50

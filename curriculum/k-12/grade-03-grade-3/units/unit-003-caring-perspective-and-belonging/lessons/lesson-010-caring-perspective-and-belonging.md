@@ -66,7 +66,7 @@ context_variants:
     note: Group by comfort with sharing; every learner fills the same eight frames, and each shares in their own way — voice, sign, or drawing
 assets:
   - path: assets/images/L.03.003.10-caring-perspective-and-belonging.svg
-    alt: A celebration collage of eight labeled frames — take turns and build on, an I statement, retell from another's view, a day in someone else's shoes, my community and one far away, a fair rule, a fair group goal, and helping one another — all gathered around three big words in the center — caring, perspective, belonging. The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "A celebration collage of eight labeled frames — take turns and build on, an I statement, retell from another's view, a day in someone else's shoes, my community and one far away, a fair rule, a fair group goal, and helping one another — all gathered around three big words in the center — caring, perspective, belonging."
     kind: image
     source: original
 duration_minutes: 55

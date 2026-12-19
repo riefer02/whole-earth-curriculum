@@ -55,7 +55,7 @@ context_variants:
     note: Step along four stones — notice, name, reframe, act — speaking each aloud for a small comparison; no paper needed
 assets:
   - path: assets/images/L.06.001.08-healthy-comparison.svg
-    alt: A two-panel diagram. The left panel "the comparison trap" shows a figure looking at another person's shining trophy thinking "I'll never be that good." The right panel "a healthy response" shows the same figure turning toward a small ladder of their own progress, thinking "I compare my today to my yesterday." A strip reads "notice — name — reframe — act."
+    alt: "A two-panel diagram. The left panel \"the comparison trap\" shows a figure looking at another person's shining trophy thinking \"I'll never be that good.\" The right panel \"a healthy response\" shows the same figure turning toward a small ladder of their own progress, thinking \"I compare my today to my yesterday.\""
     kind: image
     source: original
 duration_minutes: 45

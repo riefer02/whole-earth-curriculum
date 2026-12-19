@@ -59,7 +59,7 @@ context_variants:
     note: Find real organisms outside (a plant, an insect, a bird, a worm) and arrange them into a living web with string arrows
 assets:
   - path: assets/images/L.05.007.01-food-web.svg
-    alt: "A food-web diagram. At the top, a labeled Sun sends an arrow down to a grass plant labeled producer. The grass sends arrows to a grasshopper and a rabbit (consumers, herbivores). The grasshopper sends an arrow to a frog, the rabbit to a fox, the frog to a snake, and the snake and fox to an eagle (consumers). Dashed arrows lead from the plants and animals down to mushrooms and worms labeled decomposers, and a dashed arrow labeled 'nutrients return' leads back up to the grass. The arrows point from the eaten to the eater to show the direction energy moves. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A food-web diagram. At the top, a labeled Sun sends an arrow down to a grass plant labeled producer. The grass sends arrows to a grasshopper and a rabbit (consumers, herbivores). The grasshopper sends an arrow to a frog, the rabbit to a fox, the frog to a snake, and the snake and fox to an eagle (consumers)."
     kind: image
     source: original
 duration_minutes: 55

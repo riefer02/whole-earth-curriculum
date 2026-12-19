@@ -57,7 +57,7 @@ context_variants:
     note: Stand on two sides of a line and "send" named plants and animals across, then name one change each brought; no paper needed
 assets:
   - path: assets/images/L.06.009.08-columbian-exchange.svg
-    alt: "A two-way diagram titled 'The Columbian Exchange.' The left box, 'AMERICAS,' lists maize, potato, tomato, cacao, chili. The right box, 'AFRICA AND EURASIA,' lists wheat and rice, horses and cattle, sheep and pigs, diseases, and people (many enslaved). A double-headed arrow between them reads 'both ways.' A lower note explains the exchange changed diets and landscapes everywhere and was entangled with colonization and slavery, which harmed many peoples. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-way diagram titled 'The Columbian Exchange.' The left box, 'AMERICAS,' lists maize, potato, tomato, cacao, chili. The right box, 'AFRICA AND EURASIA,' lists wheat and rice, horses and cattle, sheep and pigs, diseases, and people (many enslaved). A double-headed arrow between them reads 'both ways.'"
     kind: image
     source: original
 duration_minutes: 55

@@ -56,7 +56,7 @@ context_variants:
     note: Unfold a found box outdoors and lay its faces flat on the ground; count and sum the faces
 assets:
   - path: assets/images/L.06.005.10-surface-area-nets.svg
-    alt: 'A net of a rectangular prism shown as six unfolded faces: a top and bottom pair, a front and back pair, and a left and right pair, each face labeled with its dimensions (length 4, width 2, height 3). A small folded box sits to the right. A caption reads "surface area = sum of the 6 faces = 2(lw) + 2(lh) + 2(wh)." Labels, numbers, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A net of a rectangular prism shown as six unfolded faces: a top and bottom pair, a front and back pair, and a left and right pair, each face labeled with its dimensions (length 4, width 2, height 3). A small folded box sits to the right. A caption reads \"surface area = sum of the 6 faces = 2(lw) + 2(lh) + 2(wh).\""
     kind: image
     source: original
 duration_minutes: 50

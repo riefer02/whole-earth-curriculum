@@ -55,7 +55,7 @@ context_variants:
     note: Group by comfort with storytelling; every group retells the same scene, and confident speakers model first
 assets:
   - path: assets/images/L.03.003.03-through-anothers-eyes.svg
-    alt: The same moment shown twice, side by side. In the left panel the lion looks down at a tiny mouse caught in the trap, thinking "I am strong; this little one cannot help me." In the right panel the mouse, from low on the ground, looks up at the huge lion thinking "He is so big — but I can help him." The words "same story, two points of view" sit beneath. The words and shapes carry the meaning, not color, so it prints clearly in grayscale.
+    alt: "The same moment shown twice, side by side. In the left panel the lion looks down at a tiny mouse caught in the trap, thinking \"I am strong; this little one cannot help me.\" In the right panel the mouse, from low on the ground, looks up at the huge lion thinking \"He is so big — but I can help him.\""
     kind: image
     source: original
 duration_minutes: 45

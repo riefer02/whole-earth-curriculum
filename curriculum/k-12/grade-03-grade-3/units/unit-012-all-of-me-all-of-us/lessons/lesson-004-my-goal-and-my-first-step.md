@@ -52,7 +52,7 @@ context_variants:
     note: Learners ready to extend add a *second* step after the first, and say when they will do it
 assets:
   - path: assets/images/L.03.012.04-my-goal-and-my-first-step.svg
-    alt: "A staircase with a goal flag labeled 'my goal' at the top. A child stands on the bottom step with one foot lifted toward the first step, which is labeled 'my first step.' The middle step reads 'then the next step,' and the bottom step reads 'today — where I begin.' A dotted line climbs from today up to the goal, teaching that a goal feels big but the first step makes it reachable."
+    alt: "A staircase with a goal flag labeled 'my goal' at the top. A child stands on the bottom step with one foot lifted toward the first step, which is labeled 'my first step.' The middle step reads 'then the next step,' and the bottom step reads 'today — where I begin.'"
     kind: image
     source: original
 duration_minutes: 45

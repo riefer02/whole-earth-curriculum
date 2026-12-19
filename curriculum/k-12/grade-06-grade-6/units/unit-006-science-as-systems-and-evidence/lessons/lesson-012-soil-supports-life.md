@@ -61,7 +61,7 @@ context_variants:
     note: Examine real soil outdoors, find its mineral grains and living matter, and name the life it supports right there
 assets:
   - path: assets/images/L.06.006.12-soil-supports-life.svg
-    alt: "A cross-section diagram of soil supporting life. At the top, a plant grows with roots reaching down, labeled 'plants grow in soil.' A small animal and a worm are shown in the soil, labeled 'soil is home to many living things.' The soil itself is drawn in layers: the dark top layer is labeled 'humus — decayed remains of living things,' and the lighter lower layer is labeled 'minerals — broken-down rock.' Small arrows loop between the plant, the worm, and the soil, labeled 'nutrients cycle.' A caption at the bottom reads: soil is rock and life, working together to feed everything above. Labels, layers, and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A cross-section diagram of soil supporting life. At the top, a plant grows with roots reaching down, labeled 'plants grow in soil.' A small animal and a worm are shown in the soil, labeled 'soil is home to many living things.'"
     kind: image
     source: original
 duration_minutes: 55

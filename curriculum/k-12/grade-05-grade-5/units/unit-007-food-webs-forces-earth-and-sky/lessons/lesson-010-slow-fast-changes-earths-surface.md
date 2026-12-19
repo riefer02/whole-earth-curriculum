@@ -62,7 +62,7 @@ context_variants:
     note: Find a real slope, gully, or rock face and identify signs of slow change; discuss what a sudden earthquake would do to the same spot
 assets:
   - path: assets/images/L.05.007.10-earth-surface-processes.svg
-    alt: "A cross-section landscape showing slow and fast changes to Earth's surface. On the left, a volcano erupts with ash and lava, labeled 'volcanic eruption — fast.' In the center, a river cuts a valley through layered rock, labeled 'river erosion — slow.' On the right, a fault line offsets the rock layers, with arrows showing the ground has slipped, labeled 'earthquake at a fault — fast.' At the bottom, an inset shows two plates meeting with arrows, a volcano, and an earthquake symbol, labeled 'most earthquakes and volcanoes happen where plates meet.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A cross-section landscape showing slow and fast changes to Earth's surface. On the left, a volcano erupts with ash and lava, labeled 'volcanic eruption — fast.' In the center, a river cuts a valley through layered rock, labeled 'river erosion — slow.'"
     kind: image
     source: original
 duration_minutes: 55

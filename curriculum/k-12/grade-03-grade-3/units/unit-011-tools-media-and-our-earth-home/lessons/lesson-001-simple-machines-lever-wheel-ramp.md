@@ -60,7 +60,7 @@ context_variants:
     note: Learners who finish early name a second job the same simple machine helps; others match one machine to one job
 assets:
   - path: assets/images/L.03.011.01-simple-machines-lever-wheel-ramp.svg
-    alt: "Three simple machines are shown, each with the job it makes easier. A lever — a stick over a stone — lifts a heavy rock; a wheel on a cart rolls a heavy load so it is easier to move; a ramp slopes up to a step so a load can be rolled instead of lifted. Word labels name each machine and its job, so the meaning does not depend on color and it prints in grayscale."
+    alt: "Three simple machines are shown, each with the job it makes easier. A lever — a stick over a stone — lifts a heavy rock; a wheel on a cart rolls a heavy load so it is easier to move; a ramp slopes up to a step so a load can be rolled instead of lifted. Word labels name each machine and its job, and, ."
     kind: image
     source: original
 duration_minutes: 45

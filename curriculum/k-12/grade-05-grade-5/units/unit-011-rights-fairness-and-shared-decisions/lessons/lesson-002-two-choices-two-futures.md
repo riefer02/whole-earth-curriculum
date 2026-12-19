@@ -55,7 +55,7 @@ context_variants:
     note: Use a real branch in the ground as the fork; walk each path while naming consequences for others, then step down the chosen path
 assets:
   - path: assets/images/L.05.011.02-two-choices-two-futures.svg
-    alt: 'A decision-fork diagram. At the top, a box reads "you find a wallet on the path." Two branches split downward. The left branch, labeled "Choice A: return it," leads to a bubble reading "the owner gets their money and papers back." The right branch, labeled "Choice B: keep it," leads to a bubble reading "the owner loses what they need." Below, a caption reads "compare the consequences for others before you decide." Arrows and labels, not color alone, carry the meaning.'
+    alt: "A decision-fork diagram. At the top, a box reads \"you find a wallet on the path.\" Two branches split downward. The left branch, labeled \"Choice A: return it,\" leads to a bubble reading \"the owner gets their money and papers back.\""
     kind: image
     source: original
 duration_minutes: 45

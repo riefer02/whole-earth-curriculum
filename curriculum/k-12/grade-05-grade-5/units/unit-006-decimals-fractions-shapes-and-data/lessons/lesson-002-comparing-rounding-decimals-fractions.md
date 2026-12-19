@@ -57,7 +57,7 @@ context_variants:
     note: Draw a long number line in the dirt, mark tenths and hundredths with sticks, and stand or place stones at decimals to compare and round them
 assets:
   - path: assets/images/L.05.006.02-comparing-rounding-decimals.svg
-    alt: 'A number line from 0 to 1 marked in tenths with finer hundredths ticks. The point 0.5 is highlighted and labeled with its fraction equivalents 1/2 and 5/10 and 50/100. A second small panel shows rounding: 0.46 is marked and an arrow points to 0.5, labeled "round 0.46 to the nearest tenth gives 0.5." Labels, tick marks, and numbers, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A number line from 0 to 1 marked in tenths with finer hundredths ticks. The point 0.5 is highlighted and labeled with its fraction equivalents 1/2 and 5/10 and 50/100. A second small panel shows rounding: 0.46 is marked and an arrow points to 0.5, labeled \"round 0.46 to the nearest tenth gives 0.5.\""
     kind: image
     source: original
 duration_minutes: 50

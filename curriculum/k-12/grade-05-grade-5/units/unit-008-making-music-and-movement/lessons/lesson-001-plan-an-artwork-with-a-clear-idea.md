@@ -55,7 +55,7 @@ context_variants:
     note: Plan an artwork using found natural materials (leaves, stones, sand), describing the idea and technique aloud; no paper needed
 assets:
   - path: assets/images/L.05.008.01-art-plan.svg
-    alt: A three-part planning page titled "My Art Plan." The top box, labeled "my idea (what I want to show)," shows a small sketch of a stormy sea with a thought bubble. The middle box, labeled "materials I will use," shows simple icons for paper, pencil, scissors, glue, paint, and found objects. The bottom box, labeled "technique I will try," lists the words draw, paint, cut, tear, and fold. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A three-part planning page titled \"My Art Plan.\" The top box, labeled \"my idea (what I want to show),\" shows a small sketch of a stormy sea with a thought bubble. The middle box, labeled \"materials I will use,\" shows simple icons for paper, pencil, scissors, glue, paint, and found objects."
     kind: image
     source: original
 duration_minutes: 50

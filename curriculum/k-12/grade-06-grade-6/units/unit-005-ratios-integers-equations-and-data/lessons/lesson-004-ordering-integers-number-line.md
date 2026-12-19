@@ -57,7 +57,7 @@ context_variants:
     note: Draw a long line on the ground with 0 in the middle, mark integers with chalk, and have learners physically order themselves
 assets:
   - path: assets/images/L.06.005.04-ordering-integers-number-line.svg
-    alt: 'A horizontal number line from minus 5 to plus 5 with tick marks and labels. Dots are placed at minus 4, minus 1, 0, and 3. A caption reads "minus 4 is less than minus 1 is less than 0 is less than 3 — farther left is smaller." The left side is labeled "negative" and the right side "positive." Labels, numbers, and position, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A horizontal number line from minus 5 to plus 5 with tick marks and labels. Dots are placed at minus 4, minus 1, 0, and 3. A caption reads \"minus 4 is less than minus 1 is less than 0 is less than 3 — farther left is smaller.\" The left side is labeled \"negative\" and the right side \"positive.\""
     kind: image
     source: original
 duration_minutes: 50

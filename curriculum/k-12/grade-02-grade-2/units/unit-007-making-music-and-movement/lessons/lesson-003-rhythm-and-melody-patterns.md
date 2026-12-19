@@ -53,12 +53,7 @@ context_variants:
     note: Tap a pattern on a stick or stone, hum a short melody, and repeat it under the open sky
 assets:
   - path: assets/images/L.02.007.03-rhythm-and-melody-patterns.svg
-    alt: >-
-      A rhythm pattern is shown as four symbols in a row — clap, clap, rest, clap —
-      repeated twice with a "repeat" arrow between them, and a melody pattern is
-      shown as four notes rising and falling on a wavy line, with an echo arrow
-      showing it played again the same way. Labels and shapes carry all meaning, so
-      the picture prints clearly in grayscale.
+    alt: "A rhythm pattern is shown as four symbols in a row — clap, clap, rest, clap — repeated twice with a \"repeat\" arrow between them, and a melody pattern is shown as four notes rising and falling on a wavy line, with an echo arrow showing it played again the same way."
     kind: image
     source: original
 duration_minutes: 45

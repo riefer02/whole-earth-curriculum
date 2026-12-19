@@ -58,12 +58,7 @@ context_variants:
     note: Sing or chant the same words near and far, fast and slow, under the sky, and feel how the open space changes the sound
 assets:
   - path: assets/images/L.03.007.04-changing-a-songs-feeling.svg
-    alt: >-
-      Three sliders are shown one above another. The tempo slider goes from a label
-      "slow" on the left to "fast" on the right. The dynamics slider goes from "soft"
-      to "loud." The pitch slider goes from "low" to "high." Beside each slider is a
-      feeling word — "calm" for slow, "excited" for fast, and so on. Labels and slider
-      positions carry all meaning, so the picture prints clearly in grayscale.
+    alt: "Three sliders are shown one above another. The tempo slider goes from a label \"slow\" on the left to \"fast\" on the right. The dynamics slider goes from \"soft\" to \"loud.\" The pitch slider goes from \"low\" to \"high.\" Beside each slider is a feeling word — \"calm\" for slow, \"excited\" for fast, and so on."
     kind: image
     source: original
 duration_minutes: 45

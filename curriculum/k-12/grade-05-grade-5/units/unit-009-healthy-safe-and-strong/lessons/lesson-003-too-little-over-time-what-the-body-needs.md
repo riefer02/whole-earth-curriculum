@@ -56,7 +56,7 @@ context_variants:
     note: Compare a healthy plant and a wilted one, name what the wilted one is missing, and connect it to what a body needs over time
 assets:
   - path: assets/images/L.05.009.03-too-little-over-time.svg
-    alt: A three-panel diagram titled "too little, over time." The first panel shows a drooping figure with a low battery, labeled "too little iron — tired, low energy" with beans and leafy greens drawn beside it. The second shows a bent, soft bone labeled "too little calcium and vitamin D — weaker bones" with a cup and leafy greens. The third shows a person with a dry mouth and a glass of water labeled "too little water — thirsty, headache." A bottom caption reads "The body needs enough of each nutrient — this is about what a body needs, never about a person." Labels and pictures, not color alone, carry the meaning.
+    alt: "A three-panel diagram titled \"too little, over time.\" The first panel shows a drooping figure with a low battery, labeled \"too little iron — tired, low energy\" with beans and leafy greens drawn beside it."
     kind: image
     source: original
 duration_minutes: 45

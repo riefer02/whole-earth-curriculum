@@ -55,7 +55,7 @@ context_variants:
     note: Revise by reading your draft aloud in the open air to a partner, marking the two weakest spots, and publishing the final copy on a clean sheet
 assets:
   - path: assets/images/L.06.004.11-revising-and-publishing-my-argument.svg
-    alt: A before-and-after diagram. On the left, a draft page labeled "before" shows a claim with a muddled order and a crossed-out unsupported reason, with a note "reason not supported." On the right, a page labeled "after" shows the claim, reasons each with an evidence line, and a counterargument with its response, with a checkmark and the note "order — strongest reason first." A checklist beside it lists "claim clear? evidence checkable? counterargument answered?" Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A before-and-after diagram. On the left, a draft page labeled \"before\" shows a claim with a muddled order and a crossed-out unsupported reason, with a note \"reason not supported.\" On the right, a page labeled \"after\" shows the claim, reasons each with an evidence line, and a counterargument with its response…"
     kind: image
     source: original
 duration_minutes: 50

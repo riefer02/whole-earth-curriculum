@@ -56,7 +56,7 @@ context_variants:
     note: Sort real or drawn foods into three marked ground circles, then name the nutrient each circle stands for
 assets:
   - path: assets/images/L.05.009.01-fuel-and-build.svg
-    alt: A body diagram with three labeled arrows. A carbohydrate arrow labeled "fuel — energy" points to the body's arms and legs, with small drawings of rice, maize, and bread. A protein arrow labeled "build and repair" points to the muscles, with beans, fish, and eggs. A fat arrow labeled "store energy and build cells" points to the brain and whole body, with nuts, avocado, and oil. Labels and pictures, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A body diagram with three labeled arrows. A carbohydrate arrow labeled \"fuel — energy\" points to the body's arms and legs, with small drawings of rice, maize, and bread. A protein arrow labeled \"build and repair\" points to the muscles, with beans, fish, and eggs."
     kind: image
     source: original
 duration_minutes: 45

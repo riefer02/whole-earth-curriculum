@@ -54,7 +54,7 @@ context_variants:
     note: Older learners act out a pair while younger learners guess which one it is, using the clue question
 assets:
   - path: assets/images/L.02.001.01-feeling-pairs.svg
-    alt: 'A chart with two rows of look-alike feeling cards. Top row: "mad" (a face with tight brows and a hot, glaring look) beside "frustrated" (a face scrunched with effort, trying and not getting there), each with a one-line clue. Bottom row: "sad" (a face with a frown and a tear) beside "disappointed" (a face with a frown and a dropped balloon, hoping for something that did not happen). A note says the two feelings are alike but not the same, and a clue question helps tell them apart.'
+    alt: "A chart with two rows of look-alike feeling cards. Top row: \"mad\" (a face with tight brows and a hot, glaring look) beside \"frustrated\" (a face scrunched with effort, trying and not getting there), each with a one-line clue."
     kind: image
     source: original
 duration_minutes: 45

@@ -56,7 +56,7 @@ context_variants:
     note: Measure real outdoor objects to the nearest fraction and build the line plot in the dirt with pebbles
 assets:
   - path: assets/images/L.05.006.15-line-plots-fractions.svg
-    alt: 'A line plot showing fractional data. A number line from 0 to 1 is marked in eighths. X marks are stacked above 1/2 (three Xs), 5/8 (two Xs), 3/4 (four Xs), and 7/8 (one X). Labels note the most common value is 3/4, the range from smallest (1/2) to largest (7/8) is 3/8, and there are 10 data points total. Labels and marks, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A line plot showing fractional data. A number line from 0 to 1 is marked in eighths. X marks are stacked above 1/2 (three Xs), 5/8 (two Xs), 3/4 (four Xs), and 7/8 (one X). Labels note the most common value is 3/4, the range from smallest (1/2) to largest (7/8) is 3/8, and there are 10 data points total."
     kind: image
     source: original
 duration_minutes: 50

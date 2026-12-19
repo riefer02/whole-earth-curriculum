@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "why did they move? which reason is that?" rather than telling
 assets:
   - path: assets/images/L.03.009.05-why-people-move.svg
-    alt: "A home with two people sits on the left and a new home with two people on the right, with a dotted arrow labeled 'move' between them. Around the arrow are four labeled reason cards: family (people holding hands), work (a tool and bag), safety (a shield), and environment (sun and rain). Labels and shapes, not color, carry the meaning so it prints in grayscale."
+    alt: "A home with two people sits on the left and a new home with two people on the right, with a dotted arrow labeled 'move' between them. Around the arrow are four labeled reason cards: family (people holding hands), work (a tool and bag), safety (a shield), and environment (sun and rain)."
     kind: image
     source: original
 duration_minutes: 50

@@ -56,7 +56,7 @@ context_variants:
     note: Use a market stall outdoors with real or drawn goods and coin prices; find the "per one" price by sharing the amount into equal piles
 assets:
   - path: assets/images/L.06.005.02-rates-recipes-unit-prices.svg
-    alt: 'A unit-price comparison of two bags of rice. Bag A is 2 kilograms for 8 coins, which is 4 coins per 1 kilogram. Bag B is 3 kilograms for 9 coins, which is 3 coins per 1 kilogram. Arrows point from each bag to its "per 1 kg" rate, and a caption reads "Bag B is the better buy: 3 coins per kg." A small recipe line reads "3 cups of flour for every 2 cups of water." Labels, numbers, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A unit-price comparison of two bags of rice. Bag A is 2 kilograms for 8 coins, which is 4 coins per 1 kilogram. Bag B is 3 kilograms for 9 coins, which is 3 coins per 1 kilogram. Arrows point from each bag to its \"per 1 kg\" rate, and a caption reads \"Bag B is the better buy: 3 coins per kg.\""
     kind: image
     source: original
 duration_minutes: 50

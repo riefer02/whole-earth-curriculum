@@ -55,7 +55,7 @@ context_variants:
     note: Learners who finish early explain why saving water matters most where water is scarce; others name one use and one saving
 assets:
   - path: assets/images/L.02.011.07-water-energy-use-and-save.svg
-    alt: "Two columns compare using and saving. The using column shows a tap pouring water into a cup and a lit light bulb. The saving column shows the same tap turned off and the light bulb off. Labels say using water for a drink, using energy for light, saving water by turning the tap off, and saving energy by turning the light off. Word labels carry the meaning so it prints in grayscale."
+    alt: "Two columns compare using and saving. The using column shows a tap pouring water into a cup and a lit light bulb. The saving column shows the same tap turned off and the light bulb off. Labels say using water for a drink, using energy for light, saving water by turning the tap off…"
     kind: image
     source: original
 duration_minutes: 45

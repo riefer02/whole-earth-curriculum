@@ -55,7 +55,7 @@ context_variants:
     note: Learners who finish early name a second resource and a second way to use less; others trace one resource
 assets:
   - path: assets/images/L.03.011.08-one-resource-using-less.svg
-    alt: "One resource — water — is traced from where it comes from to how to use less. Rain falls, gathers in a river or well, and reaches a tap; a person turns the tap off when done. A note says water comes from rain, rivers, and wells, and one way to use less is to turn off the tap. Word labels carry the meaning so it prints in grayscale."
+    alt: "One resource — water — is traced from where it comes from to how to use less. Rain falls, gathers in a river or well, and reaches a tap; a person turns the tap off when done. A note says water comes from rain, rivers, and wells, and one way to use less is to turn off the tap."
     kind: image
     source: original
 duration_minutes: 45

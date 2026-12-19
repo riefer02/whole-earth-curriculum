@@ -57,7 +57,7 @@ context_variants:
     note: Learners who finish early explain why the old way still matters (it works without electricity); others match one pair
 assets:
   - path: assets/images/L.03.011.02-one-job-then-and-now.svg
-    alt: "Two panels compare the same job of moving water, then and now. The left panel, labeled long ago, shows a person carrying a water jug by hand from a river. The right panel, labeled today, shows a person turning a tap and water flowing from a pipe. The note says the job is the same — getting water — but the tool changed: it is faster and easier, and it needs pipes and power. Word labels carry the meaning so it prints in grayscale."
+    alt: "Two panels compare the same job of moving water, then and now. The left panel, labeled long ago, shows a person carrying a water jug by hand from a river. The right panel, labeled today, shows a person turning a tap and water flowing from a pipe."
     kind: image
     source: original
 duration_minutes: 45

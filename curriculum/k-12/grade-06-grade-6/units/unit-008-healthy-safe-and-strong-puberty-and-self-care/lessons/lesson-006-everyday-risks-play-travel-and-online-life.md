@@ -57,7 +57,7 @@ context_variants:
     note: Play the ground choice game — step to the safer spot for each situation — and name the safer action aloud
 assets:
   - path: assets/images/L.06.008.06-everyday-risks.svg
-    alt: A three-panel diagram titled "everyday risks — choose the safer action." Panel one "play" shows a child warming up before a game with the label "warm up, wear a helmet, play fair." Panel two "travel" shows a child looking both ways before crossing with the label "look, listen, cross safely." Panel three "online" shows a screen with a lock and the labels "keep personal information private" and "tell a trusted adult if something feels wrong." A caption reads "Notice, think, choose the safer way." Labels, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A three-panel diagram titled \"everyday risks — choose the safer action.\" Panel one \"play\" shows a child warming up before a game with the label \"warm up, wear a helmet, play fair.\" Panel two \"travel\" shows a child looking both ways before crossing with the label \"look, listen, cross safely.\""
     kind: image
     source: original
 duration_minutes: 45

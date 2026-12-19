@@ -59,7 +59,7 @@ context_variants:
     note: Gather found lines and shapes from the environment — a straight branch, a jagged stone, a round leaf — and arrange them into a deliberate composition on the ground, then state the feeling it makes
 assets:
   - path: assets/images/L.06.007.01-deliberate-elements.svg
-    alt: "A two-panel poster titled 'Use the elements on purpose.' The left panel, labeled 'calm,' shows horizontal lines, soft rounded shapes, an even balance, and low contrast; small labels read 'horizontal lines — still,' 'round shapes — gentle,' 'even balance — steady,' and 'low contrast — soft.' The right panel, labeled 'storm,' shows diagonal jagged lines, sharp shapes, an off-center balance, and high contrast; labels read 'diagonal jagged lines — energy,' 'sharp shapes — strong,' 'off-center balance — tension,' and 'high contrast — bold.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-panel poster titled 'Use the elements on purpose.' The left panel, labeled 'calm,' shows horizontal lines, soft rounded shapes, an even balance, and low contrast; small labels read 'horizontal lines — still,' 'round shapes — gentle,' 'even balance — steady,' and 'low contrast — soft.'"
     kind: image
     source: original
 duration_minutes: 50

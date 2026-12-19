@@ -61,13 +61,7 @@ context_variants:
     note: Compare how four leaves or cloth scraps hold water from a puddle, keeping leaf size and dip time the same
 assets:
   - path: assets/images/L.05.001.06-fair-test-three-parts.svg
-    alt: >-
-      A three-row plan titled "A fair test has three parts." Row one, "Change," shows
-      two different paper squares and reads "the paper type — one thing only." Row two,
-      "Measure," shows a measuring cup and reads "water absorbed, in millilitres." Row
-      three, "Keep the same," shows a padlock and reads "size, water, soak time,
-      squeeze." A caption warns that if two things change, you cannot tell which one
-      did it.
+    alt: "A three-row plan titled \"A fair test has three parts.\" Row one, \"Change,\" shows two different paper squares and reads \"the paper type — one thing only.\" Row two, \"Measure,\" shows a measuring cup and reads \"water absorbed, in millilitres.\""
     kind: image
     source: original
 duration_minutes: 50

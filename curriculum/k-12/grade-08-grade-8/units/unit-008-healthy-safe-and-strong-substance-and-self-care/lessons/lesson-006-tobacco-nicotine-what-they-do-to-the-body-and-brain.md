@@ -54,7 +54,7 @@ context_variants:
     note: Discuss second-hand smoke in shared outdoor spaces and how to step away politely from smoke
 assets:
   - path: assets/images/L.08.008.06-tobacco-effects.svg
-    alt: "A figure in soft silhouette inside the frame. A leader from the brain reads “nicotine reaches it in about 10 seconds — that is how addiction begins”. A leader from the chest reads “lungs — smoke damages the airways”. A leader from the heart reads “heart and vessels — strained and narrowed by nicotine”. A band at the bottom says second-hand smoke harms the people nearby, too, and most teens do not smoke."
+    alt: "A figure in soft silhouette inside the frame. A leader from the brain reads “nicotine reaches it in about 10 seconds — that is how addiction begins”. A leader from the chest reads “lungs — smoke damages the airways”. A leader from the heart reads “heart and vessels — strained and narrowed by nicotine”."
     kind: image
     source: original
 duration_minutes: 50

@@ -53,7 +53,7 @@ context_variants:
     note: Learners ready to extend explain *why* a tricky moment is frustrated and not mad, in their own words
 assets:
   - path: assets/images/L.02.001.02-mad-or-frustrated.svg
-    alt: 'A comparison card with two faces side by side. Left, "mad": tight brows, open shouting mouth, and hot cheeks, labeled "something blocked me — I want it back now." Right, "frustrated": scrunched brows, tight mouth, and a sweat drop, labeled "I tried and tried — it will not work." Between them a large question mark and the clue question "Did something block me, or did my trying not work?" so a learner can use it to sort real moments.'
+    alt: "A comparison card with two faces side by side. Left, \"mad\": tight brows, open shouting mouth, and hot cheeks, labeled \"something blocked me — I want it back now.\" Right, \"frustrated\": scrunched brows, tight mouth, and a sweat drop, labeled \"I tried and tried — it will not work.\""
     kind: image
     source: original
 duration_minutes: 45

@@ -55,7 +55,7 @@ context_variants:
     note: Practice greetings in an open space and discuss how place and occasion shape which greeting fits; no paper needed
 assets:
   - path: assets/images/L.05.002.04-cultures-situations-express.svg
-    alt: A comparison chart titled "Same feeling, different situation." The left column shows a joyful celebration with dancing and raised arms, labeled "at a festival." The right column shows the same joy shown quietly at a solemn ceremony with bowed heads and folded hands, labeled "at a ceremony." Both columns carry the label "feeling — joy," showing that situation changes how a feeling is shown without changing the feeling itself.
+    alt: "A comparison chart titled \"Same feeling, different situation.\" The left column shows a joyful celebration with dancing and raised arms, labeled \"at a festival.\" The right column shows the same joy shown quietly at a solemn ceremony with bowed heads and folded hands, labeled \"at a ceremony.\""
     kind: image
     source: original
 duration_minutes: 45

@@ -55,7 +55,7 @@ context_variants:
     note: Learners who need more support compare the two paths with pictures; learners ready for more also explain *why* repair helps both people more than punishment alone
 assets:
   - path: assets/images/L.03.010.09-repairing-harm-not-only-punishing.svg
-    alt: "One harm branches into two paths. At the top, a child has knocked over another's block tower. The left path, labeled 'only punish,' shows the child sent away while the tower stays broken and the other child stays sad. The right path, labeled 'repair,' shows the same child helping rebuild the tower while both children smile, with a caption 'listen, take responsibility, make it right.' Labels, the broken-then-rebuilt tower, and the two paths, not color, carry the meaning."
+    alt: "One harm branches into two paths. At the top, a child has knocked over another's block tower. The left path, labeled 'only punish,' shows the child sent away while the tower stays broken and the other child stays sad."
     kind: image
     source: original
 duration_minutes: 45

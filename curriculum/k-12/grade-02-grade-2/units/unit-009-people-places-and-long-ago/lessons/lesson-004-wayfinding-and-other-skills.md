@@ -55,7 +55,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what sign do they read? what does it help them do?" rather than telling
 assets:
   - path: assets/images/L.02.009.04-wayfinding.svg
-    alt: "A sailing canoe with a triangular sail moves across the ocean under a night sky with stars and a crescent moon, with wavy lines for the sea. Arrows point from the stars, the moon, and the waves to the canoe, showing that wayfinders read the stars, the waves, and the sky to know where they are and which way to sail. Labels and shapes, not color, carry the meaning."
+    alt: "A sailing canoe with a triangular sail moves across the ocean under a night sky with stars and a crescent moon, with wavy lines for the sea. Arrows point from the stars, the moon, and the waves to the canoe, showing that wayfinders read the stars, the waves, and the sky to know where they are and which way to sail."
     kind: image
     source: original
 duration_minutes: 50

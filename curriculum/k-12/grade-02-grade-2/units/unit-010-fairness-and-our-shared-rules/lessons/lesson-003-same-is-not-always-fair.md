@@ -50,7 +50,7 @@ context_variants:
     note: Older learners ask "what does each person need?" while younger learners place the supports
 assets:
   - path: assets/images/L.02.010.03-same-is-not-always-fair.svg
-    alt: "Two panels compare 'same for all' and 'what each one needs.' Top, labeled same: a tall child sees over a fence, but a shorter child and a child in a wheelchair each stand on the same small box and still cannot see. Bottom, labeled fair: the tall child stands on the ground, the shorter child stands on a taller box, and the child in a wheelchair uses a ramp, so all three see over. Labels and the heights of the supports, not color, carry the meaning."
+    alt: "Two panels compare 'same for all' and 'what each one needs.' Top, labeled same: a tall child sees over a fence, but a shorter child and a child in a wheelchair each stand on the same small box and still cannot see."
     kind: image
     source: original
 duration_minutes: 45

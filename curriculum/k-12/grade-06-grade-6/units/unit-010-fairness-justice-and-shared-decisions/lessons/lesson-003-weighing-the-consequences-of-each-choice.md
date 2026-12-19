@@ -55,7 +55,7 @@ context_variants:
     note: Use a real balance or two stone piles as the two pans; place a stone per consequence and say who is helped and who is harmed before deciding
 assets:
   - path: assets/images/L.06.010.03-consequence-weighing.svg
-    alt: "A consequence-weighing diagram. A balance scale sits in the center. On the left pan, labeled 'Choice A: keep the secret,' sit two labels: 'helped: the friend (trust kept)' and 'harmed: the person at risk.' On the right pan, labeled 'Choice B: tell a trusted adult,' sit two labels: 'helped: the person at risk' and 'harmed: the friend (trust broken).' The two pans tip to show they weigh differently. A caption reads 'weigh each choice by who is helped and who is harmed.' Labels, shapes, and the tilt carry the meaning, not color alone."
+    alt: "A consequence-weighing diagram. A balance scale sits in the center. On the left pan, labeled 'Choice A: keep the secret,' sit two labels: 'helped: the friend (trust kept)' and 'harmed: the person at risk.'"
     kind: image
     source: original
 duration_minutes: 45

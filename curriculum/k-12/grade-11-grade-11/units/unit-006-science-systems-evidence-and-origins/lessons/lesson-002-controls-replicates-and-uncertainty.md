@@ -54,7 +54,7 @@ context_variants:
     note: Measure a real outdoor quantity — the length of a shadow, the time a leaf falls — several times, and record the spread of the trials
 assets:
   - path: assets/images/L.11.006.02-replicates-and-uncertainty.svg
-    alt: A target-style diagram with two panels. Left panel shows arrows clustered tightly together but off the bullseye, labeled precise but not accurate (systematic error). Right panel shows arrows spread around the bullseye, labeled accurate on average but spread out (random error). Below, a row of repeated measurements shows the mean and the range.
+    alt: "A target-style diagram with two panels. Left panel shows arrows clustered tightly together but off the bullseye, labeled precise but not accurate (systematic error). Right panel shows arrows spread around the bullseye, labeled accurate on average but spread out (random error)."
     kind: image
     source: original
 duration_minutes: 55

@@ -62,7 +62,7 @@ context_variants:
     note: Learners ready to extend say, in their own words, how people in a community help one another, and name one goal and its first step for Grade 4
 assets:
   - path: assets/images/L.03.012.07-our-care-our-celebration.svg
-    alt: "A year-end celebration of care and belonging. In the middle, a child holds up a portfolio page with a star and a sprout while friends clap. On the left, two helping hands pass a cup to a smaller hand, labeled 'how we help one another,' with the note that helping fills a need and warms the helper too. On the right, an arrow points to a flag labeled 'Grade 4' beside a sprout and the words 'one goal ahead.' Portfolio pages hang in an equal row behind everyone. One child uses a wheelchair."
+    alt: "A year-end celebration of care and belonging. In the middle, a child holds up a portfolio page with a star and a sprout while friends clap. On the left, two helping hands pass a cup to a smaller hand, labeled 'how we help one another,' with the note that helping fills a need and warms the helper too."
     kind: image
     source: original
 duration_minutes: 60

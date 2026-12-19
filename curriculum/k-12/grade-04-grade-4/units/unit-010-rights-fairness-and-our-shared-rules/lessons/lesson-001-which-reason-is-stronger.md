@@ -58,7 +58,7 @@ context_variants:
     note: Learners who need more support weigh two reasons with a grown-up model and a sentence frame; learners ready for more compare two reasons that are both strong and defend their pick
 assets:
   - path: assets/images/L.04.010.01-which-reason-is-stronger.svg
-    alt: "A balance scale weighs two single reasons for one choice. The left pan holds a card reading 'I promised to help carry water home'; the right pan holds a card reading 'I want to keep playing.' The left pan sits lower. A line beneath asks 'which reason is stronger, and why?' and a filled-in banner reads 'stronger because it keeps my word to someone who needs help.' Labels, the two pans, the reasons, and the 'why' line, not color, carry the meaning."
+    alt: "A balance scale weighs two single reasons for one choice. The left pan holds a card reading 'I promised to help carry water home'; the right pan holds a card reading 'I want to keep playing.' The left pan sits lower. A line beneath asks 'which reason is stronger, and why?'"
     kind: image
     source: original
 duration_minutes: 45

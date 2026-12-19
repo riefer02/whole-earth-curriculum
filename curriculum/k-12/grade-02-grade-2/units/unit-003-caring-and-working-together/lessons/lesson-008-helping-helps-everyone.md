@@ -52,7 +52,7 @@ context_variants:
     note: Pair learners so each says one way they have been helped and one way they help, in turns
 assets:
   - path: assets/images/L.02.003.08-helping-helps-everyone.svg
-    alt: A circle of five children each hold one point of a yarn web, and arrows flow both ways around the circle showing that help is given and received. In the center is a growing plant being watered by many hands. A label reads "when I help, it comes back to everyone — including me." The written words carry the meaning, not color, so the picture prints clearly in grayscale.
+    alt: "A circle of five children each hold one point of a yarn web, and arrows flow both ways around the circle showing that help is given and received. In the center is a growing plant being watered by many hands. A label reads \"when I help, it comes back to everyone — including me.\" The written."
     kind: image
     source: original
 duration_minutes: 45

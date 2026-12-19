@@ -53,7 +53,7 @@ context_variants:
     note: Older learners model the sentence first, then younger learners try it with their own gentle example
 assets:
   - path: assets/images/L.01.010.07-words-for-my-feelings-in-a-conflict.svg
-    alt: "A three-part sentence strip teaches how to name a feeling in a conflict. 'I feel' shows labeled faces — mad, sad, scared. 'When' shows two children both reaching for one ball. 'I need' shows a child holding a turn marker asking for a turn, with a note that a grown-up's help is another need. A full example sentence runs below: 'I feel mad when I do not get a turn; I need a turn too.' Words carry the meaning, and no one has to speak if they do not want to."
+    alt: "A three-part sentence strip teaches how to name a feeling in a conflict. 'I feel' shows labeled faces — mad, sad, scared. 'When' shows two children both reaching for one ball. 'I need' shows a child holding a turn marker asking for a turn, with a note that a grown-up's help is another need."
     kind: image
     source: original
 duration_minutes: 45

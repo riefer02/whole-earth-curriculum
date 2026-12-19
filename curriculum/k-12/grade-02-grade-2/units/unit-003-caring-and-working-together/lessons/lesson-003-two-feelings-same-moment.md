@@ -52,7 +52,7 @@ context_variants:
     note: Group learners who can already name many feelings with those still learning, and have them pair up to share
 assets:
   - path: assets/images/L.02.003.03-two-feelings-same-moment.svg
-    alt: One scene — rain falling over a playground and a garden — with two children. One child under an umbrella looks sad and says "I'm sad." The other jumps in a puddle and says "I'm glad." A label reads "same rain, two feelings, both true." The written words carry the meaning, not color, so the picture prints clearly in grayscale.
+    alt: "One scene — rain falling over a playground and a garden — with two children. One child under an umbrella looks sad and says \"I'm sad.\" The other jumps in a puddle and says \"I'm glad.\" A label reads \"same rain, two feelings, both true.\" The written."
     kind: image
     source: original
 duration_minutes: 45

@@ -54,7 +54,7 @@ context_variants:
     note: Older learners scribe and count while younger learners give ideas and show their choice
 assets:
   - path: assets/images/L.02.010.05-deciding-fairly-together.svg
-    alt: "A decision circle shows how a group decides fairly. A circle of children sits around a turn marker; one child speaks while others listen, and a chart records two choices being counted with tokens and raised hands. Two labeled ways are shown: talk it through, and take a vote — count the choices. A note says every voice matters, not just the loudest. Labels, the turn marker, and the counting, not color, carry the meaning."
+    alt: "A decision circle shows how a group decides fairly. A circle of children sits around a turn marker; one child speaks while others listen, and a chart records two choices being counted with tokens and raised hands. Two labeled ways are shown: talk it through, and take a vote — count the choices."
     kind: image
     source: original
 duration_minutes: 45

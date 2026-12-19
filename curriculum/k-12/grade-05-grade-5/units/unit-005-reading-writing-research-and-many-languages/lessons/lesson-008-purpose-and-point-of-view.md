@@ -56,7 +56,7 @@ context_variants:
     note: Tell one nearby event from two points of view — a gardener and a bird, a seller and a shopper — and notice what each notices
 assets:
   - path: assets/images/L.05.005.08-purpose-and-point-of-view.svg
-    alt: A figure holding a pen stands beside three labeled doors. The first door reads "to inform" and shows a simple fact sheet. The second reads "to persuade" and shows a poster with a raised hand. The third reads "to entertain" and shows a small open book. Above, a question reads "Why did the author write this?" and below, a lens shape is labeled "whose point of view?" Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A figure holding a pen stands beside three labeled doors. The first door reads \"to inform\" and shows a simple fact sheet. The second reads \"to persuade\" and shows a poster with a raised hand. The third reads \"to entertain\" and shows a small open book. Above, a question reads \"Why did the author write this?\""
     kind: image
     source: original
 duration_minutes: 50

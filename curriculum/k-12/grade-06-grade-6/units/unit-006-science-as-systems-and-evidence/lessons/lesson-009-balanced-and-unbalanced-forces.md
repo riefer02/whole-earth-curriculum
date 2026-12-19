@@ -57,7 +57,7 @@ context_variants:
     note: Use a rock, a branch, and a rope outdoors; hold steady (balanced) versus pull harder on one side (unbalanced) and watch the motion change
 assets:
   - path: assets/images/L.06.006.09-balanced-unbalanced-forces.svg
-    alt: "A diagram of balanced and unbalanced forces. At the top, a book rests on a table with two equal-length arrows, one pushing down labeled 'gravity pulls down' and one pushing up labeled 'table pushes up,' and a caption reads 'balanced forces — equal and opposite, so the book does not move.' Below, a ball on the ground has a long arrow to the right labeled 'kick' and a short arrow to the left labeled 'friction,' with a caption 'unbalanced forces — the kick is stronger, so the ball speeds up.' A third panel shows a cart with two equal opposite arrows labeled 'balanced — steady speed, no change.' Labels, arrow lengths, and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram of balanced and unbalanced forces. At the top, a book rests on a table with two equal-length arrows, one pushing down labeled 'gravity pulls down' and one pushing up labeled 'table pushes up,' and a caption reads 'balanced forces — equal and opposite, so the book does not move.'"
     kind: image
     source: original
 duration_minutes: 50

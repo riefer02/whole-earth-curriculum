@@ -55,7 +55,7 @@ context_variants:
     note: Look at a grove of trees — no two alike — and compare "the trees" as a label to each actual tree as an individual; no paper needed
 assets:
   - path: assets/images/L.07.001.07-label-vs-person.svg
-    alt: "Two panels. The left shows a small box containing the single label 'the quiet one,' with a caption 'a shortcut.' The right shows the same person drawn whole, surrounded by many labeled facets — singer, joker, runner, dreamer, worrier — with a caption 'the whole person.' A not-equal sign sits between the two, and a line below reads 'A label is a shortcut; a person is a story.'"
+    alt: "Two panels. The left shows a small box containing the single label 'the quiet one,' with a caption 'a shortcut.' The right shows the same person drawn whole, surrounded by many labeled facets — singer, joker, runner, dreamer, worrier — with a caption 'the whole person.'"
     kind: image
     source: original
 duration_minutes: 50

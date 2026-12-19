@@ -56,7 +56,7 @@ context_variants:
     note: Walk your own place and record (by memory or in the dirt) one change and one continuity from living memory; no cards needed
 assets:
   - path: assets/images/L.06.009.04-change-and-continuity-note.svg
-    alt: "A worksheet-style frame titled 'Change and continuity note.' At the top are lines for 'My society:' and 'the hundred years:'. Two empty boxes follow: the left labeled 'ONE CHANGE — what became different' and the right labeled 'ONE CONTINUITY — what stayed the same.' A bottom line reads 'Change and continuity happen together.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A worksheet-style frame titled 'Change and continuity note.' At the top are lines for 'My society:' and 'the hundred years:'. Two empty boxes follow: the left labeled 'ONE CHANGE — what became different' and the right labeled 'ONE CONTINUITY — what stayed the same.'"
     kind: worksheet
     source: original
 duration_minutes: 50

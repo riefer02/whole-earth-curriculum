@@ -57,7 +57,7 @@ context_variants:
     note: Act out a peaceful march together, then name a real movement for rights and one thing its people did; no paper needed
 assets:
   - path: assets/images/L.06.009.11-rights-movement.svg
-    alt: "A three-panel strip titled 'A movement for freedom: Indian independence.' The left panel, 'MILLIONS ACTED,' shows a line of people walking together, labeled 'women, workers, students — not one hero, but a whole people.' The middle panel, 'SALT MARCH, 1930,' shows walkers with a sign reading 'make our own salt.' The right panel, 'BOYCOTT,' shows a figure spinning cloth on a wheel, labeled 'spinning our own cloth.' A caption reads that ordinary people acted together, peacefully and with dignity, until India became free in 1947. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A three-panel strip titled 'A movement for freedom: Indian independence.' The left panel, 'MILLIONS ACTED,' shows a line of people walking together, labeled 'women, workers, students — not one hero, but a whole people.' The middle panel, 'SALT MARCH, 1930,' shows walkers with a sign reading 'make our own salt.'"
     kind: image
     source: original
 duration_minutes: 50

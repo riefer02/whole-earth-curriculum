@@ -53,12 +53,7 @@ context_variants:
     note: Make the sequence in a big open space, adding a start and finish pose under the sky
 assets:
   - path: assets/images/L.02.007.05-a-movement-sequence.svg
-    alt: >-
-      Four figures in a row show a movement sequence: a start pose (arms down, ready),
-      two middle moves (arms up; a twist), and an end pose (arms wide, still), with
-      numbered arrows 1, 2, 3, 4 and the words "beginning" and "end." One figure uses
-      a wheelchair to show the sequence can be done seated, and labels carry all
-      meaning so the picture prints clearly in grayscale.
+    alt: "Four figures in a row show a movement sequence: a start pose (arms down, ready), two middle moves (arms up; a twist), and an end pose (arms wide, still), with numbered arrows 1, 2, 3, 4 and the words \"beginning\" and \"end.\" One."
     kind: image
     source: original
 duration_minutes: 45

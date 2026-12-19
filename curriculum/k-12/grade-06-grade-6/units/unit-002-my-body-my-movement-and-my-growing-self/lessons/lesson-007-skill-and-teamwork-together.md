@@ -57,7 +57,7 @@ context_variants:
     note: Mark a circle or line on the ground, and the team performs its sequence together in the open, passing the lead by turning to face the next person
 assets:
   - path: assets/images/L.06.002.07-team-step-sequence.svg
-    alt: Four diverse figures standing in a line, mid-step, each labeled with the move they added to a shared eight-count sequence. Below, eight boxes labeled counts 1 through 8 show the four counts of the traveling step followed by four added moves. A caption reads "One sequence, four contributions — a cooperative game." Labels, not color alone, carry the meaning.
+    alt: "Four diverse figures standing in a line, mid-step, each labeled with the move they added to a shared eight-count sequence. Below, eight boxes labeled counts 1 through 8 show the four counts of the traveling step followed by four added moves. A caption reads \"One sequence, four contributions — a cooperative game.\""
     kind: image
     source: original
 duration_minutes: 50

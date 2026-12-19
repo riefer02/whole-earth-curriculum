@@ -56,7 +56,7 @@ context_variants:
     note: Find a real barrier outside — a path, a gate, a step, a sign — and redesign it with found materials or a drawing in the earth, then describe who it now includes
 assets:
   - path: assets/images/L.07.007.07-accessibility.svg
-    alt: "Two panels comparing two designs for the same doorway. The left panel, 'Design that blocks,' shows a doorway reached only by stairs with a wheelchair user and a cane user stopped below. The right panel, 'Design that includes,' shows the same doorway with a ramp beside the stairs and a wide door, with the wheelchair user, the cane user, and a person carrying a load all entering. Below, text reads 'a ramp helps more than wheelchairs — it helps everyone.' Labels carry the meaning so it prints in grayscale."
+    alt: "Two panels comparing two designs for the same doorway. The left panel, 'Design that blocks,' shows a doorway reached only by stairs with a wheelchair user and a cane user stopped below. The right panel, 'Design that includes,' shows the same doorway with a ramp beside the stairs and a wide door…"
     kind: image
     source: original
 duration_minutes: 55

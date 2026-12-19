@@ -54,7 +54,7 @@ context_variants:
     note: Build the map on the ground with stones and sticks, each object standing for a part of you, then walk and name each part; no paper needed
 assets:
   - path: assets/images/L.05.002.08-identity-map.svg
-    alt: An identity map diagram. In the center is a circle labeled "me" with a friendly face. Around it are connected bubbles labeled "my family," "my culture," "my place," "my history," "my language," and "my interests," each with a small icon. Below, a caption reads "Many parts, one whole self — every family's shape belongs." The map prints clearly in grayscale.
+    alt: "An identity map diagram. In the center is a circle labeled \"me\" with a friendly face. Around it are connected bubbles labeled \"my family,\" \"my culture,\" \"my place,\" \"my history,\" \"my language,\" and \"my interests,\" each with a small icon."
     kind: image
     source: original
 duration_minutes: 45

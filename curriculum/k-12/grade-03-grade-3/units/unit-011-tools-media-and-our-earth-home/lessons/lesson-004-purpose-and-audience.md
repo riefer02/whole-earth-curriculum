@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early make up a new message and name both its purpose and audience; others name both for one given message
 assets:
   - path: assets/images/L.03.011.04-purpose-and-audience.svg
-    alt: "Four message cards each show a message with its purpose and audience labeled. A lunch menu informs students; a toy ad persuades children to want a toy; a cross carefully sign warns walkers; a storybook entertains children. Under each, the purpose word and the audience are printed, so the meaning does not depend on color and it prints in grayscale."
+    alt: "Four message cards each show a message with its purpose and audience labeled. A lunch menu informs students; a toy ad persuades children to want a toy; a cross carefully sign warns walkers; a storybook entertains children. Under each, the purpose word and the audience are printed, and, ."
     kind: image
     source: original
 duration_minutes: 45

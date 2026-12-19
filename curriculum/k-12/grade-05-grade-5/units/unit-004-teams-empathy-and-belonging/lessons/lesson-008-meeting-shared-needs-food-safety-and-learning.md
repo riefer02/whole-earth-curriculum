@@ -55,7 +55,7 @@ context_variants:
     note: Walk the area and identify where food is grown or sold, what keeps people safe, and where learning happens; record by drawing in a shared sand or chalk map
 assets:
   - path: assets/images/L.05.004.08-shared-needs-web.svg
-    alt: 'A web diagram with a community at the center and three spokes leading to labeled circles — "food," "safety," and "learning." Under "food," small pictures show a market stall and a garden, labeled "who grows and sells it." Under "safety," a crossing guard and a helpful neighbor, labeled "who looks out." Under "learning," a school and an elder with a child, labeled "who teaches." A caption reads "Communities meet shared needs together." Labels and pictures, not color alone, carry the meaning.'
+    alt: "A web diagram with a community at the center and three spokes leading to labeled circles — \"food,\" \"safety,\" and \"learning.\" Under \"food,\" small pictures show a market stall and a garden, labeled \"who grows and sells it.\" Under \"safety,\" a crossing guard and a helpful neighbor, labeled \"who looks out.\""
     kind: image
     source: original
 duration_minutes: 45

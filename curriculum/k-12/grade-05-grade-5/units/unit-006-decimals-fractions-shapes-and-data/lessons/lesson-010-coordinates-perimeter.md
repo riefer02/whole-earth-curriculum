@@ -56,7 +56,7 @@ context_variants:
     note: Lay out a real rectangle on a ground grid, pace each side, and add the lengths to find the perimeter
 assets:
   - path: assets/images/L.05.006.10-coordinates-perimeter.svg
-    alt: 'A first-quadrant coordinate grid showing a rectangle with corners at (1,1), (5,1), (5,4), and (1,4). The side lengths are labeled: width 4 units across and height 3 units up. Below the grid, the perimeter is computed as 4 plus 3 plus 4 plus 3 equals 14 units. A dashed path from (1,1) to (5,4) along grid lines is also shown. Labels and counts, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A first-quadrant coordinate grid showing a rectangle with corners at (1,1), (5,1), (5,4), and (1,4). The side lengths are labeled: width 4 units across and height 3 units up. Below the grid, the perimeter is computed as 4 plus 3 plus 4 plus 3 equals 14 units."
     kind: image
     source: original
 duration_minutes: 50

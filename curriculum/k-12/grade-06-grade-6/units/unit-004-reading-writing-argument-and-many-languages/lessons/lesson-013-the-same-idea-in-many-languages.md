@@ -55,7 +55,7 @@ context_variants:
     note: Walk and talk — find one idea (a greeting, a name for a place or plant) and share it in two languages, naming what each carries that the other lacks
 assets:
   - path: assets/images/L.06.004.13-the-same-idea-in-many-languages.svg
-    alt: Three speech bubbles showing one idea — a greeting of peace — in three languages. The first reads the Arabic "السلام عليكم" (as-salaamu alaykum) with a note "adds — a blessing wished on the other person." The second reads the Hebrew "שלום" (shalom) with a note "adds — peace and wholeness, also hello and goodbye." The third reads "peace be with you" with a note "says it plainly, loses the blessing and the wholeness." A bottom line reads "the same idea, and each language keeps something the others let go." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "Three speech bubbles showing one idea — a greeting of peace — in three languages. The first reads the Arabic \"السلام عليكم\" (as-salaamu alaykum) with a note \"adds — a blessing wished on the other person.\" The second reads the Hebrew \"שלום\" (shalom) with a note \"adds — peace and wholeness, also hello and goodbye.\""
     kind: image
     source: original
 duration_minutes: 50

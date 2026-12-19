@@ -51,7 +51,7 @@ context_variants:
     note: All three games adapt to open ground; mark boundaries with natural objects and play the tag-and-chase versions that need no equipment
 assets:
   - path: assets/images/L.07.002.04-teamwork-games-around-the-world.svg
-    alt: Three cards side by side. Card one shows two players chasing one with a held breath, labeled kabaddi, South Asia. Card two shows players chasing each other around a row, labeled kho-kho, South Asia. Card three shows a player kicking a rattan ball over a net, labeled sepak takraw, Southeast Asia. Each card notes the teamwork it needs.
+    alt: "Three cards side by side. Card one shows two players chasing one with a held breath, labeled kabaddi, South Asia. Card two shows players chasing each other around a row, labeled kho-kho, South Asia. Card three shows a player kicking a rattan ball over a net, labeled sepak takraw, Southeast Asia."
     kind: image
     source: original
 duration_minutes: 50

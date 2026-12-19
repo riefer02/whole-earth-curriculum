@@ -49,7 +49,7 @@ context_variants:
     note: Name one freedom tied to a place — the right to walk, gather, or gather on the land — and one way you would stand with those still denied it
 assets:
   - path: assets/images/L.12.009.14-the-unfinished-struggle-for-freedom-and-dignity.svg
-    alt: "A path that is drawn clearly at its beginning and then continues as a dashed line past the right edge of the page, labeled 'the struggle for freedom and dignity — unfinished.' Along the solid part, small markers read 'won here,' 'still fought here,' and a small figure stands on the dashed part labeled 'you.' Labels carry the meaning, so it prints in grayscale."
+    alt: "A path that is drawn clearly at its beginning and then continues as a dashed line past the right edge of the page, labeled 'the struggle for freedom and dignity — unfinished.' Along the solid part, small markers read 'won here,' 'still fought here,' and a small figure stands on the dashed part labeled 'you.'"
     kind: image
     source: original
 duration_minutes: 55

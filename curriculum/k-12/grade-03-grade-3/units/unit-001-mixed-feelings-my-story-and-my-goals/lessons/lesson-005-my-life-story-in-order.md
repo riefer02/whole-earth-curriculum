@@ -55,7 +55,7 @@ context_variants:
     note: Lay five stones or leaves in a line and walk from the first to the last, telling one part of the story at each
 assets:
   - path: assets/images/L.03.001.05-life-story-timeline.svg
-    alt: 'A winding road drawn left to right with five numbered stops. Stop 1 "I was born," stop 2 "a first memory," stop 3 "something I learned," stop 4 "a big change," stop 5 "now." The stops are blank enough for a learner to draw or write their own moment at each one, and a note says "first, next, then — in order — all the way to now."'
+    alt: "A winding road drawn left to right with five numbered stops. Stop 1 \"I was born,\" stop 2 \"a first memory,\" stop 3 \"something I learned,\" stop 4 \"a big change,\" stop 5 \"now.\" The stops are blank enough for a learner to draw or write their own moment at each one…"
     kind: image
     source: original
 duration_minutes: 50

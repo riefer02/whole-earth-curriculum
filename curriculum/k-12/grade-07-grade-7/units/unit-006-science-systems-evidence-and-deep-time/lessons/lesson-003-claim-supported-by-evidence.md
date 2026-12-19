@@ -55,7 +55,7 @@ context_variants:
     note: Evaluate a claim about the natural world ("this stream is safe to drink") by asking what evidence exists and what further evidence would help
 assets:
   - path: assets/images/L.07.006.03-claim-supported-by-evidence.svg
-    alt: 'A three-column evaluation diagram titled "Is the Claim Supported by Evidence?" The left column is "The claim" (Eating breakfast improves memory). The middle column is "Evidence given" (one small study, 20 students, one week, no comparison group). The right column is "Further evidence" (larger sample, control group, repetition, a how/mechanism). A caption asks "Supported? Weak? Not enough to say yet?"'
+    alt: "A three-column evaluation diagram titled \"Is the Claim Supported by Evidence?\" The left column is \"The claim\" (Eating breakfast improves memory). The middle column is \"Evidence given\" (one small study, 20 students, one week, no comparison group)."
     kind: image
     source: original
 duration_minutes: 50

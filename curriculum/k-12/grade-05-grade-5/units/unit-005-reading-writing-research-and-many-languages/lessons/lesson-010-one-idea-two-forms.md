@@ -55,7 +55,7 @@ context_variants:
     note: Re-deliver the same message outdoors to two very different listeners — a peer and an elder — and adjust your words and form each time
 assets:
   - path: assets/images/L.05.005.10-one-idea-two-forms.svg
-    alt: One central idea box labeled "one idea" with two arrows leading to two different documents. The left document is a friendly note with a smile and simple words, labeled "form 1 — note to a friend." The right document is a formal letter with a heading and polite phrases, labeled "form 2 — letter to a visitor." A circle highlights the changed words between the two. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "One central idea box labeled \"one idea\" with two arrows leading to two different documents. The left document is a friendly note with a smile and simple words, labeled \"form 1 — note to a friend.\" The right document is a formal letter with a heading and polite phrases, labeled \"form 2 — letter to a visitor.\""
     kind: image
     source: original
 duration_minutes: 50

@@ -59,13 +59,7 @@ context_variants:
     note: Collect claims from stallholders, signs, or neighbours, say them aloud, and sort them into three groups drawn on the ground
 assets:
   - path: assets/images/L.05.001.05-claim-sorting-mat.svg
-    alt: >-
-      A three-column sorting mat. The first column is headed "Evidence" with the rule
-      "measured or counted" and the example "8 of 10 marks removed." The second is
-      headed "Opinion" with the rule "a judgement or taste" and the example "the best
-      soap in town." The third is headed "Not yet" with the rule "a claim with no test"
-      and the example "lasts twice as long." A magnifier, a speech bubble, and a
-      question mark mark the three columns.
+    alt: "A three-column sorting mat. The first column is headed \"Evidence\" with the rule \"measured or counted\" and the example \"8 of 10 marks removed.\" The second is headed \"Opinion\" with the rule \"a judgement or taste\" and the example \"the best soap in town.\""
     kind: image
     source: original
 duration_minutes: 50

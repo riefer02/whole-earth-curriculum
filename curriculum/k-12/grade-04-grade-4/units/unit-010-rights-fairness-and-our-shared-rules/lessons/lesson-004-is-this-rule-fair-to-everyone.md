@@ -55,7 +55,7 @@ context_variants:
     note: Learners who need more support test a rule with a partner and a sentence frame; learners ready for more propose a fairer version of the rule
 assets:
   - path: assets/images/L.04.010.04-is-this-rule-fair-to-everyone.svg
-    alt: "A rule card at the top reads 'rule: everyone must reach the shelf to get a book.' Below it, a row of three different figures shows who is affected: a tall child who reaches easily, a shorter child who must stretch, and a child in a wheelchair who cannot reach at all. Three check questions run down the side: 'who does it affect?', 'does it treat anyone worse?', 'is there a fairer way?' A judgment banner reads 'not fair to everyone — add a low shelf or a helper.' Labels, the three figures, and the check questions, not color, carry the meaning."
+    alt: "A rule card at the top reads 'rule: everyone must reach the shelf to get a book.' Below it, a row of three different figures shows who is affected: a tall child who reaches easily, a shorter child who must stretch, and a child in a wheelchair who cannot reach at all."
     kind: image
     source: original
 duration_minutes: 45

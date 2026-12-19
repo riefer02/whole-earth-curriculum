@@ -56,7 +56,7 @@ context_variants:
     note: Use found goods and pebbles outdoors; measure a walking or carrying rate in steps per minute
 assets:
   - path: assets/images/L.07.005.01-unit-rates.svg
-    alt: 'A unit-rate comparison diagram. Two boxes are shown: "Offer A — 3 kg for $12" with three weight symbols and twelve coin symbols, and "Offer B — 5 kg for $18" with five weight symbols and eighteen coin symbols. Below each, a unit-rate bar shows the per-one price: $4 per kg for Offer A and $3.60 per kg for Offer B. A caption reads "the unit rate tells the price for one — Offer B is cheaper per kg." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A unit-rate comparison diagram. Two boxes are shown: \"Offer A — 3 kg for $12\" with three weight symbols and twelve coin symbols, and \"Offer B — 5 kg for $18\" with five weight symbols and eighteen coin symbols. Below each, a unit-rate bar shows the per-one price: $4 per kg for Offer A and $3.60 per kg for Offer B."
     kind: image
     source: original
 duration_minutes: 50

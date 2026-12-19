@@ -56,7 +56,7 @@ context_variants:
     note: Use the ground as a stage — a path, a slope, a clearing — and perform with the space itself as a prop; a watching partner gives the feedback
 assets:
   - path: assets/images/L.07.007.06-timing-expression-ensemble.svg
-    alt: "A three-part reference titled 'Three tools of a performer.' 'Expression' shows three simple faces — joyful (upturned mouth), worried (tilted eyebrows), and determined (straight mouth) — each labeled. 'Timing' shows three aligned dots labeled 'together = one strong moment' and three staggered dots labeled 'staggered = one after another.' 'Ensemble' shows a bird's-eye stage with three figures placed to face out and leave space, labeled 'face out, leave space' and 'no one blocks another.' Labels and shapes carry the meaning so it prints in grayscale."
+    alt: "A three-part reference titled 'Three tools of a performer.' 'Expression' shows three simple faces — joyful (upturned mouth), worried (tilted eyebrows), and determined (straight mouth) — each labeled. 'Timing' shows three aligned dots labeled 'together = one strong moment' and three staggered dots labeled…"
     kind: image
     source: original
 duration_minutes: 55

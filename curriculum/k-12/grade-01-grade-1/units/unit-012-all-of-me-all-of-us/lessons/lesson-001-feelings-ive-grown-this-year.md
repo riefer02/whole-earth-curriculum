@@ -55,7 +55,7 @@ context_variants:
     note: Learners ready to extend name a feeling beyond the seven words, drawing on the whole year's growing word bank
 assets:
   - path: assets/images/L.01.012.01-feelings-ive-grown.svg
-    alt: "Seven feeling faces in two rows. The top row shows the three new feelings this year — proud (warm and tall), lonely (quiet and heavy), and excited (buzzy and bright) — and the bottom row the four already known — happy, sad, angry, and scared — each with a word label and a body-sense hint so it reads in grayscale, teaching that a feeling is never wrong."
+    alt: "Seven feeling faces in two rows. The top row shows the three new feelings this year — proud (warm and tall), lonely (quiet and heavy), and excited (buzzy and bright) — and the bottom row the four already known — happy, sad, angry, and scared — each with a word label and a body-sense hint…"
     kind: image
     source: original
 duration_minutes: 45

@@ -55,7 +55,7 @@ context_variants:
     note: Add evidence by pointing to something real outside (a hot stretch, a treeless corner) and answer a partner's honest objection aloud; record it in the dirt or on paper
 assets:
   - path: assets/images/L.06.004.10-evidence-and-the-counterargument.svg
-    alt: A complete-argument diagram. At top, the claim "our neighborhood should plant more shade and fruit trees." Below, two reason boxes each carry an evidence line — reason "shade" with evidence "streets with no trees feel far hotter than shaded streets"; reason "fruit" with evidence "a single mango tree can give many baskets of fruit each year." At bottom, a counterargument box reads "some people say trees cost money and need care," and a response box reads "true — trees do need care, but the shade and fruit give back more each year, and we can share the watering." Arrows show the response answering the counterargument. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A complete-argument diagram. At top, the claim \"our neighborhood should plant more shade and fruit trees.\" Below, two reason boxes each carry an evidence line — reason \"shade\" with evidence \"streets with no trees feel far hotter than shaded streets\"…"
     kind: image
     source: original
 duration_minutes: 50

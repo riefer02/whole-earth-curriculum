@@ -56,7 +56,7 @@ context_variants:
     note: Notice signs in the body while moving or sitting outside, then practice one action (slow breaths, a walk, a drink of water) in the open air
 assets:
   - path: assets/images/L.06.008.07-signs-of-stress.svg
-    alt: A diagram titled "signs of stress in me." A simple body figure has labeled callouts — "tired," "tight shoulders," "racing heart," "worried thoughts," "trouble sleeping," "irritable" — and beside it a "self-care menu" lists "drink water," "breathe slowly," "move," "rest," "talk to someone," "step away." A caption reads "Signs are information, never weakness. Choose one action that helps." Labels, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A diagram titled \"signs of stress in me.\" A simple body figure has labeled callouts — \"tired,\" \"tight shoulders,\" \"racing heart,\" \"worried thoughts,\" \"trouble sleeping,\" \"irritable\" — and beside it a \"self-care menu\" lists \"drink water,\" \"breathe slowly,\" \"move,\" \"rest,\" \"talk to someone,\" \"step away.\""
     kind: image
     source: original
 duration_minutes: 45

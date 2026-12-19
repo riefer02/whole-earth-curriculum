@@ -53,7 +53,7 @@ context_variants:
     note: Find one food sign outdoors, name its claim and appeal, and say what evidence is missing — no paper needed
 assets:
   - path: assets/images/L.07.008.04-evaluating-a-food-ad.svg
-    alt: "A worked example of reading a food ad. A poster reads NEW! SUNNY CRUNCH — Fuels your day! with a smiling sun and the line Everyone loves it! plus tiny fine print. Four callouts label the parts: Claim (Fuels your day), Feeling appeal (happy sun, warm colors), Fine print (tiny text with limits), and No evidence shown (no tests, no amounts)."
+    alt: "A worked example of reading a food ad. A poster reads NEW! SUNNY CRUNCH — Fuels your day! with a smiling sun and the line Everyone loves it! plus tiny fine print. Four callouts label the parts: Claim (Fuels your day), Feeling appeal (happy sun, warm colors), Fine print (tiny text with limits)…"
     kind: image
     source: original
 duration_minutes: 50

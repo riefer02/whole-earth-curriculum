@@ -68,7 +68,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what did you learn about time? about people? about fairness?" rather than telling
 assets:
   - path: assets/images/L.03.009.10-people-places-and-long-ago-capstone.svg
-    alt: "A story page divided into four labeled sections — my timeline, a place changed, two peoples, and a say for all — each with a simple icon. It shows how all the pieces of the unit fit together into one story, and that every learner's story is different and every one belongs. Labels and shapes, not color, carry the meaning."
+    alt: "A story page divided into four labeled sections — my timeline, a place changed, two peoples, and a say for all — each with a simple icon. It shows how all the pieces of the unit fit together into one story, and that every learner's story is different and every one belongs."
     kind: image
     source: original
 duration_minutes: 60

@@ -56,7 +56,7 @@ context_variants:
     note: Try carrying water by hand versus with a simple lever or pulley outside, then talk about before and after; no paper needed
 assets:
   - path: assets/images/L.05.012.01-everyday-tool-before-after.svg
-    alt: "A before-and-after comparison of the mobile phone. The left panel, labeled 'before the phone,' shows a person walking and carrying a rolled note above the caption 'messages traveled only as fast as a person could walk.' The right panel, labeled 'after the phone,' shows a person holding a phone to their ear above the caption 'a call or text reaches someone far away in seconds.' A bottom band reads 'and new needs, too — charging, repairs, cost,' and a closing caption reads 'a tool changes the day.' The two human figures have different skin tones and clothing. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A before-and-after comparison of the mobile phone. The left panel, labeled 'before the phone,' shows a person walking and carrying a rolled note above the caption 'messages traveled only as fast as a person could walk.'"
     kind: image
     source: original
 duration_minutes: 50

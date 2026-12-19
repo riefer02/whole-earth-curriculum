@@ -56,7 +56,7 @@ context_variants:
     note: Stand or mark a line on the ground by a comfortable trait and discuss how the differences are normal; write the reflection in the dirt or speak it aloud
 assets:
   - path: assets/images/L.06.008.02-every-pace-normal.svg
-    alt: A diagram titled "same age, different pace." A row of four standing figures of the same age are drawn at different heights and stages — one shorter with no body hair, one taller, one with a deeper-voice note, one with a skin-change note — each with a small clock showing a different time. A caption reads "Every pace is normal. Do not compare or rank bodies." Labels, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A diagram titled \"same age, different pace.\" A row of four standing figures of the same age are drawn at different heights and stages — one shorter with no body hair, one taller, one with a deeper-voice note, one with a skin-change note — each with a small clock showing a different time."
     kind: image
     source: original
 duration_minutes: 45

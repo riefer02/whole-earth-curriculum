@@ -56,7 +56,7 @@ context_variants:
     note: Walk the sides of a polygon drawn in the dirt, count steps, then confirm the count by subtracting the coordinates
 assets:
   - path: assets/images/L.06.005.12-polygons-coordinate-length.svg
-    alt: 'A four-quadrant coordinate plane with a rectangle whose vertices are (minus 3, 2), (1, 2), (1, minus 1), and (minus 3, minus 1). The horizontal side length is shown as 1 minus (minus 3) equals 4 units, and the vertical side length is shown as 2 minus (minus 1) equals 3 units. The side lengths are labeled along the rectangle. Labels, numbers, and position, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A four-quadrant coordinate plane with a rectangle whose vertices are (minus 3, 2), (1, 2), (1, minus 1), and (minus 3, minus 1). The horizontal side length is shown as 1 minus (minus 3) equals 4 units, and the vertical side length is shown as 2 minus (minus 1) equals 3 units."
     kind: image
     source: original
 duration_minutes: 50

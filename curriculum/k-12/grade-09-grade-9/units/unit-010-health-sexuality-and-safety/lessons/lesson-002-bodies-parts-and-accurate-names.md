@@ -61,7 +61,7 @@ context_variants:
     note: Draw the diagrams with a stick in sand or dirt, or in chalk on the ground, and label them aloud together
 assets:
   - path: assets/images/L.09.010.02-reproductive-anatomy.svg
-    alt: Two clean, labeled line diagrams — one showing the internal organs of a body with a uterus (uterus, ovaries, fallopian tubes, cervix, vagina, and the external vulva with clitoris and labia) and one showing a body with testes (testes, scrotum, penis, urethra, vas deferens) — each part named with a short plain-language job, drawn simply and without shame
+    alt: "Two clean, labeled line diagrams — one showing the internal organs of a body with a uterus (uterus, ovaries, fallopian tubes, cervix, vagina, and the external vulva with clitoris and labia) and one showing a body with testes (testes, scrotum, penis, urethra, vas deferens)…"
     kind: image
     source: original
 duration_minutes: 50

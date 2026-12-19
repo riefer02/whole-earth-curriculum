@@ -49,7 +49,7 @@ context_variants:
     note: Older learners set up a small struggle (a tricky task) and younger learners practice noticing and offering help
 assets:
   - path: assets/images/L.01.003.08-offering-help-consent.svg
-    alt: One child struggles to lift a heavy bag while another offers an open palm and the words "Can I help you?" instead of grabbing. Two panels below show the two answers — "yes, please" (lifting together) and "no, thank you" (a kind step back) — teaching that help is offered, not forced, and a kind "no, thank you" is always okay.
+    alt: "One child struggles to lift a heavy bag while another offers an open palm and the words \"Can I help you?\" instead of grabbing. Two panels below show the two answers — \"yes, please\" (lifting together) and \"no, thank you\" (a kind step back) — teaching that help is offered, not forced…"
     kind: image
     source: original
 duration_minutes: 45

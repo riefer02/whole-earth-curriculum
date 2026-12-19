@@ -57,7 +57,7 @@ context_variants:
     note: Perform in an open space, using the natural acoustics; the audience sits in a circle and gives one kind, specific comment each
 assets:
   - path: assets/images/L.05.008.05-performing-with-care.svg
-    alt: A scene titled "Performing with care." On the left, a group of three performers of different skin tones stands facing right, one clapping, one tapping a desk, one humming, labeled "performers — clear beginning, middle, and end." On the right, three seated audience members watch and smile, labeled "audience — listens with respect." A small line between them separates the stage from the listeners. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A scene titled \"Performing with care.\" On the left, a group of three performers of different skin tones stands facing right, one clapping, one tapping a desk, one humming, labeled \"performers — clear beginning, middle, and end.\""
     kind: image
     source: original
 duration_minutes: 50

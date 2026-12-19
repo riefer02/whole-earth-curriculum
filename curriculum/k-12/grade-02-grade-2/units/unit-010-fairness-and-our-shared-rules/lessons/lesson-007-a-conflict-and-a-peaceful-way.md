@@ -51,7 +51,7 @@ context_variants:
     note: Older learners model describing the conflict and the peaceful way; younger learners try with their own example
 assets:
   - path: assets/images/L.02.010.07-a-conflict-and-a-peaceful-way.svg
-    alt: "Two panels compare a conflict and a peaceful way. Left, labeled conflict: two children pull the same ball and frown, with a caption 'we both want it.' Right, labeled peaceful ways: three labeled ways to solve it — talk it through (two children face each other), take turns (one passes the ball), and get help (an older person stands nearby). Labels, faces, and the actions, not color, carry the meaning."
+    alt: "Two panels compare a conflict and a peaceful way. Left, labeled conflict: two children pull the same ball and frown, with a caption 'we both want it.' Right, labeled peaceful ways: three labeled ways to solve it — talk it through (two children face each other), take turns (one passes the ball)…"
     kind: image
     source: original
 duration_minutes: 45

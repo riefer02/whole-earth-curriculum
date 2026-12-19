@@ -50,7 +50,7 @@ context_variants:
     note: Older learners read a right aloud and explain it; younger learners draw or act it
 assets:
   - path: assets/images/L.02.010.04-the-rights-every-child-has.svg
-    alt: "A wheel shows four children's rights around a smiling child at the center. The child sits with a book. Four labeled spokes point to icons: play (a ball), learn (an open book), safe (a house with a roof), and heard (an ear). A caption reads 'rights every child has,' and a note says a right is something every child should be able to do or have, everywhere on Earth. Labels and icons, not color, carry the meaning."
+    alt: "A wheel shows four children's rights around a smiling child at the center. The child sits with a book. Four labeled spokes point to icons: play (a ball), learn (an open book), safe (a house with a roof), and heard (an ear)."
     kind: image
     source: original
 duration_minutes: 45

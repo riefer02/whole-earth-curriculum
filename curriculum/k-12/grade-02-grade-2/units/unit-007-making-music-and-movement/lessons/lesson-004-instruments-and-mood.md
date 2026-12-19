@@ -53,12 +53,7 @@ context_variants:
     note: Listen to sounds outside — a tapped log, a whistled note, a shaken seed pod — and identify the sound-maker and the mood
 assets:
   - path: assets/images/L.02.007.04-instruments-and-mood.svg
-    alt: >-
-      Four panels show instruments to identify by ear — a drum, a flute, a shaker,
-      and a plucked string instrument — each with sound waves. Below, two mood faces
-      are labeled happy and sad, with a heart, showing that music can feel happy or
-      sad, and shapes and labels carry all meaning so the picture prints clearly in
-      grayscale.
+    alt: "Four panels show instruments to identify by ear — a drum, a flute, a shaker, and a plucked string instrument — each with sound waves. Below, two mood."
     kind: image
     source: original
 duration_minutes: 45

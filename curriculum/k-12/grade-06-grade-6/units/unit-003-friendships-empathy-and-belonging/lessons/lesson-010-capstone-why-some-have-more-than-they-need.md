@@ -58,7 +58,7 @@ context_variants:
     note: Make three unequal piles of found objects and talk through why they differ and how a fair rule or sharing could even them out; no paper needed
 assets:
   - path: assets/images/L.06.003.10-why-some-have-more.svg
-    alt: Three households drawn side by side. The first holds a large pile of food and goods, the second a modest pile, the third a very small pile. Above them, arrows point to labels "where you were born," "a family's work and pay," "illness or disability," "war or displacement," and "unfair rules" — with a banner reading "systems and circumstances shape this, never a person's worth." Below, a caption reads "and fairness — sharing and fair rules — can change it." Labels and arrows, not color alone, carry the meaning.
+    alt: "Three households drawn side by side. The first holds a large pile of food and goods, the second a modest pile, the third a very small pile. Above them, arrows point to labels \"where you were born,\" \"a family's work and pay,\" \"illness or disability,\" \"war or displacement,\" and \"unfair rules\"…"
     kind: image
     source: original
 duration_minutes: 45

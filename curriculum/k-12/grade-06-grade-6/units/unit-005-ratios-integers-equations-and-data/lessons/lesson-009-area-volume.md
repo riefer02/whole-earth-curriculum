@@ -58,7 +58,7 @@ context_variants:
     note: Measure a real rectangle outdoors (a garden bed) and build a prism with stones or soil, counting layers
 assets:
   - path: assets/images/L.06.005.09-area-volume.svg
-    alt: 'Two diagrams side by side. Left: a rectangle 4 by 3 drawn as a grid of 12 unit squares, labeled area equals length times width equals 4 times 3 equals 12 square units. Right: a rectangular prism 4 by 3 by 2 drawn with visible unit cubes, labeled volume equals length times width times height equals 4 times 3 times 2 equals 24 cubic units. Labels, numbers, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "Two diagrams side by side. Left: a rectangle 4 by 3 drawn as a grid of 12 unit squares, labeled area equals length times width equals 4 times 3 equals 12 square units. Right: a rectangular prism 4 by 3 by 2 drawn with visible unit cubes…"
     kind: image
     source: original
 duration_minutes: 50

@@ -53,13 +53,7 @@ context_variants:
     note: Retell the story of the day — the sun, the wind, the rain — with movement only, under the open sky
 assets:
   - path: assets/images/L.03.007.06-story-without-words.svg
-    alt: >-
-      Three panels show a story retold with movement only. Panel one shows a figure
-      raising arms in a circle, labeled "the sun rises." Panel two shows a figure with
-      fingers wiggling downward, labeled "rain falls." Panel three shows a figure
-      growing from a crouch to standing tall, labeled "a seed grows." Beneath each
-      panel is a note about the gesture choice. Labels and figures carry all meaning,
-      so the picture prints clearly in grayscale.
+    alt: "Three panels show a story retold with movement only. Panel one shows a figure raising arms in a circle, labeled \"the sun rises.\" Panel two shows a figure with fingers wiggling downward, labeled \"rain falls.\" Panel three shows a figure growing from a crouch to standing tall, labeled \"a seed grows.\""
     kind: image
     source: original
 duration_minutes: 45

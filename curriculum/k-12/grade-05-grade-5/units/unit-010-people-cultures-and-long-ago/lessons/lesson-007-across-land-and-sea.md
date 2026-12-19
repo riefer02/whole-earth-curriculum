@@ -60,7 +60,7 @@ context_variants:
     note: Use the four ground circles and toss a pebble into the right one for each item; then name one real thing you have seen travel between places
 assets:
   - path: assets/images/L.05.010.07-trade-connected-peoples.svg
-    alt: "A diagram titled 'What moved with trade.' A sailing dhow with a lateen sail rides waves in the center. Four labeled boxes surround it, connected by arrows. The boxes read: 'goods — spices, cloth, timber, gold,' 'ideas — religions, numbers, sailing skills,' 'plants — coconuts, bananas, rice,' and 'animals — cattle, horses.' A caption reads 'Trade moved goods, ideas, plants, and animals — not only things.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram titled 'What moved with trade.' A sailing dhow with a lateen sail rides waves in the center. Four labeled boxes surround it, connected by arrows. The boxes read: 'goods — spices, cloth, timber, gold,' 'ideas — religions, numbers, sailing skills,' 'plants — coconuts, bananas, rice,' and…"
     kind: image
     source: original
 duration_minutes: 50

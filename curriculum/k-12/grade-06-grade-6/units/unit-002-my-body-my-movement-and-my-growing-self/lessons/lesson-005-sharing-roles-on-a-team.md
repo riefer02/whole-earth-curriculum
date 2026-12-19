@@ -56,7 +56,7 @@ context_variants:
     note: Stand in a circle on the ground, name each role aloud, and rotate around the circle as each learner takes a turn
 assets:
   - path: assets/images/L.06.002.05-sharing-roles.svg
-    alt: A circle of four diverse figures, each labeled with a role — "stepper" (a figure stepping), "counter" (counting on fingers), "encourager" (hands cupped to mouth), and "director" (pointing ahead). Curved arrows around the circle show the roles rotating so each person tries each role. A caption reads "A team shares its roles." Labels and arrows, not color alone, carry the meaning.
+    alt: "A circle of four diverse figures, each labeled with a role — \"stepper\" (a figure stepping), \"counter\" (counting on fingers), \"encourager\" (hands cupped to mouth), and \"director\" (pointing ahead). Curved arrows around the circle show the roles rotating so each person tries each role."
     kind: image
     source: original
 duration_minutes: 45

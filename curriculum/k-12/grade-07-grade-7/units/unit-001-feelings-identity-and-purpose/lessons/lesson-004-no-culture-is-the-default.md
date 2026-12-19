@@ -55,7 +55,7 @@ context_variants:
     note: Two learners act the same feeling two ways in the open air; the group places an "=" between them and says "both are real"; no paper needed
 assets:
   - path: assets/images/L.07.001.04-no-default.svg
-    alt: "Two panels side by side. The left shows a group wailing and embracing openly at a loss, labeled 'one way: grief shared aloud.' The right shows a single seated figure with a still face and folded hands, labeled 'another way: grief held quietly.' Between them a large equals sign, and below a caption: 'Two norms, both real — neither is the default.'"
+    alt: "Two panels side by side. The left shows a group wailing and embracing openly at a loss, labeled 'one way: grief shared aloud.' The right shows a single seated figure with a still face and folded hands, labeled 'another way: grief held quietly.'"
     kind: image
     source: original
 duration_minutes: 50

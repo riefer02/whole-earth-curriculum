@@ -56,7 +56,7 @@ context_variants:
     note: Compare natural and made materials found outside — a leaf wrap, a clay pot, a woven basket — and weigh cost, materials, function, and impact for each; no paper needed
 assets:
   - path: assets/images/L.07.007.08-trade-offs.svg
-    alt: "A comparison table titled 'Every design choice is a trade-off,' comparing three water bottles — glass, plastic, and metal — across four columns: cost, materials, function, and environmental impact. Glass: higher cost up front, sand (heavy), reusable with a clean taste, recyclable but heavy to ship. Plastic: very low cost, oil-based, light and cheap, often single-use and polluting. Metal: highest cost up front, mined metal, durable with a long life, recyclable and lasts for years. Below, text reads 'no choice wins every column — a good designer names the trade-offs and chooses on purpose.' Words carry the meaning so it prints in grayscale."
+    alt: "A comparison table titled 'Every design choice is a trade-off,' comparing three water bottles — glass, plastic, and metal — across four columns: cost, materials, function, and environmental impact. Glass: higher cost up front, sand (heavy), reusable with a clean taste, recyclable but heavy to ship."
     kind: image
     source: original
 duration_minutes: 50

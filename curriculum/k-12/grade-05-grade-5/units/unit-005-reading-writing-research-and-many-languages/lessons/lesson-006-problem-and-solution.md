@@ -55,7 +55,7 @@ context_variants:
     note: Find a real problem outside — erosion on a path, a blocked waterway — and propose one solution, saying the signal words aloud
 assets:
   - path: assets/images/L.05.005.06-problem-and-solution.svg
-    alt: A two-box diagram. The left box is labeled "problem" and shows a cracked, dry field with a small sun, captioned "the well runs dry." The right box is labeled "solution" and shows a shared rain barrel collecting water, captioned "a community rain barrel." An arrow between them is labeled "so." Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A two-box diagram. The left box is labeled \"problem\" and shows a cracked, dry field with a small sun, captioned \"the well runs dry.\" The right box is labeled \"solution\" and shows a shared rain barrel collecting water, captioned \"a community rain barrel.\" An arrow between them is labeled \"so.\""
     kind: image
     source: original
 duration_minutes: 50

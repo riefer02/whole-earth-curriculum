@@ -59,7 +59,7 @@ context_variants:
     note: Learners who finish early explain how rain carries litter to the sea; others trace one path
 assets:
   - path: assets/images/L.02.011.08-where-does-litter-go.svg
-    alt: "A piece of litter can take two paths. The top path, dropped on the ground, shows litter being washed by rain into a river and out to the sea, where a fish could mistake it for food. The bottom path, put in the bin, shows the litter being reused, recycled, or composted. Labels and arrows show both paths, teaching that putting litter in the right place keeps water, soil, and animals safe. Word labels carry the meaning so it prints in grayscale."
+    alt: "A piece of litter can take two paths. The top path, dropped on the ground, shows litter being washed by rain into a river and out to the sea, where a fish could mistake it for food. The bottom path, put in the bin, shows the litter being reused, recycled, or composted."
     kind: image
     source: original
 duration_minutes: 45

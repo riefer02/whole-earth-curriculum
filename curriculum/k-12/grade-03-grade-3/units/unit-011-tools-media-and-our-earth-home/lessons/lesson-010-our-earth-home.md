@@ -69,7 +69,7 @@ context_variants:
     note: Learners who finish early add a "new way I want to help" to the Care part; others complete one mark in each of the four parts
 assets:
   - path: assets/images/L.03.011.10-our-earth-home.svg
-    alt: "A big Earth circle divided into four labeled parts. Tools shows a lever, a wheel, and a ramp; Media shows an ad and an information message with purpose and audience; Living shows a food chain with arrows — sun, plant, rabbit, fox; Care shows a tap turned off and a resource used less. The four words Tools, Media, Living, and Care are printed inside each part, so the meaning does not depend on color and it prints in grayscale. The closing line teaches that tools, media, living things, and care all belong to one shared home."
+    alt: "A big Earth circle divided into four labeled parts. Tools shows a lever, a wheel, and a ramp; Media shows an ad and an information message with purpose and audience; Living shows a food chain with arrows — sun, plant, rabbit, fox; Care shows a tap turned off and a resource used less."
     kind: image
     source: original
 duration_minutes: 50

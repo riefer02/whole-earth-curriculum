@@ -56,7 +56,7 @@ context_variants:
     note: Use two patches of ground as 'every child needs this protected' and 'some may want this'; stand a card (spoken or drawn in the dirt) in the right patch
 assets:
   - path: assets/images/L.05.011.03-what-is-a-right.svg
-    alt: 'A scroll-shaped diagram titled "what is a right?" It reads "a right is a shared promise to protect something every child needs." Below are three labeled icons: a child on a swing (play), an open book (learn), and a child under a sheltering roof (be safe). Each icon has a label, so the meaning prints clearly in grayscale, independent of color.'
+    alt: "A scroll-shaped diagram titled \"what is a right?\" It reads \"a right is a shared promise to protect something every child needs.\" Below are three labeled icons: a child on a swing (play), an open book (learn), and a child under a sheltering roof (be safe)."
     kind: image
     source: original
 duration_minutes: 45

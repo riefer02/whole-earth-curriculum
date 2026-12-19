@@ -56,7 +56,7 @@ context_variants:
     note: Fold and shade paper or leaves into equal parts, or share real portions of food, to act out each fraction problem
 assets:
   - path: assets/images/L.05.006.04-adding-subtracting-fractions.svg
-    alt: 'Fraction bar diagrams for adding and subtracting fractions. The top row shows 1/2 plus 1/4: a bar of two equal parts with one shaded labeled 1/2, plus a bar of four equal parts with one shaded labeled 1/4, then a combined bar of four equal parts with three shaded labeled 3/4, with the note that 1/2 equals 2/4. The bottom row shows 3/4 minus 1/4 equals 2/4, or 1/2. Labels, shading, and part counts, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "Fraction bar diagrams for adding and subtracting fractions. The top row shows 1/2 plus 1/4: a bar of two equal parts with one shaded labeled 1/2, plus a bar of four equal parts with one shaded labeled 1/4, then a combined bar of four equal parts with three shaded labeled 3/4, with the note that 1/2 equals 2/4."
     kind: image
     source: original
 duration_minutes: 50

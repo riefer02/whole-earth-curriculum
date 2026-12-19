@@ -56,7 +56,7 @@ context_variants:
     note: Use a marked stone and a spinner made of a twig to run trials and list outcomes aloud
 assets:
   - path: assets/images/L.07.005.14-probability-simple-compound.svg
-    alt: 'A probability diagram. A tree diagram for flipping two coins shows the four outcomes: HH, HT, TH, TT. The probability of the simple event "heads on one coin" is labeled 1/2, and the compound event "both heads" is labeled 1/2 × 1/2 = 1/4, with the four outcomes each shaded as one quarter. A note reads "probability = favourable outcomes ÷ total outcomes." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A probability diagram. A tree diagram for flipping two coins shows the four outcomes: HH, HT, TH, TT. The probability of the simple event \"heads on one coin\" is labeled 1/2, and the compound event \"both heads\" is labeled 1/2 × 1/2 = 1/4, with the four outcomes each shaded as one quarter."
     kind: image
     source: original
 duration_minutes: 50

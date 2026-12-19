@@ -56,7 +56,7 @@ context_variants:
     note: After rain or near a puddle, river, or wet ground, trace where the water came from and where it will go next; no paper needed
 assets:
   - path: assets/images/L.05.012.06-water-cycle.svg
-    alt: "A water-cycle diagram. A Sun sits in the upper left labeled 'the Sun's heat.' An arrow labeled 'evaporation' rises from an ocean toward a cloud labeled 'condensation.' An arrow labeled 'precipitation' points down as rain onto mountains and a river that flows into a lake and into the ground, with labels 'plants,' 'animals and people,' and 'groundwater.' An arrow returns from the ground and lake to the ocean. A caption reads 'Why it cycles: the Sun pushes water up; gravity pulls it down; water is reused, not made new.' Labels and arrows, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A water-cycle diagram. A Sun sits in the upper left labeled 'the Sun's heat.' An arrow labeled 'evaporation' rises from an ocean toward a cloud labeled 'condensation.' An arrow labeled 'precipitation' points down as rain onto mountains and a river that flows into a lake and into the ground, with labels 'plants…"
     kind: image
     source: original
 duration_minutes: 55

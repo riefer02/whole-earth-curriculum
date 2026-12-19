@@ -56,7 +56,7 @@ context_variants:
     note: Describe one shared recent event (a storm, a harvest, a trip) twice — once as someone who was there, once as someone who heard about it later — and notice the difference
 assets:
   - path: assets/images/L.06.009.02-describe-an-event.svg
-    alt: "A two-column graphic about one past event, the voyages of Zheng He. The left column, labeled 'PRIMARY SOURCE,' shows an open scroll titled 'Ma Huan's account (he sailed with the fleet)' with handwriting lines. The right column, labeled 'SECONDARY SOURCE,' shows a closed book titled 'The Treasure Fleets (a book written later).' A shared box reads 'Both describe the same event: Zheng He's voyages across the Indian Ocean.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A two-column graphic about one past event, the voyages of Zheng He. The left column, labeled 'PRIMARY SOURCE,' shows an open scroll titled 'Ma Huan's account (he sailed with the fleet)' with handwriting lines."
     kind: image
     source: original
 duration_minutes: 50

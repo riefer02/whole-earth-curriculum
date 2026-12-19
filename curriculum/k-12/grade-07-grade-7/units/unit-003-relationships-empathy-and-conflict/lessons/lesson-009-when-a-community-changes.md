@@ -56,7 +56,7 @@ context_variants:
     note: Walk to a place that has changed and name what you can see that is new and what you imagine used to be there; no paper needed
 assets:
   - path: assets/images/L.07.003.09-when-a-community-changes.svg
-    alt: "Three panels showing the same place over time. Before: a few houses and a quiet field. Change arrives: a new road, a new building, new families. After: more homes and a shop, with a note that something was lost. Below, a bar reads: change is hard because people lose what they knew, and good because new people and ideas arrive."
+    alt: "Three panels showing the same place over time. Before: a few houses and a quiet field. Change arrives: a new road, a new building, new families. After: more homes and a shop, with a note that something was lost."
     kind: image
     source: original
 duration_minutes: 50

@@ -60,7 +60,7 @@ context_variants:
     note: Learners ready to extend say why helping others helps everyone, in their own words, and name one way they will care in Grade 3
 assets:
   - path: assets/images/L.02.012.07-our-care-our-celebration.svg
-    alt: "A year-end celebration of care and belonging. In the middle, a child holds up a portfolio page with a star and a plant while friends clap. On the left, two helping hands pass a cup to a smaller hand, labeled 'a remembered act of care,' with the line 'helping someone else helps everyone — even me.' On the right, an arrow points forward to 'Grade 3' beside a small sprout. Children vary in skin tone, hair, and dress, and one uses a wheelchair. The closing lines teach that we grew together by caring for each other, with every page shown and every child belonging."
+    alt: "A year-end celebration of care and belonging. In the middle, a child holds up a portfolio page with a star and a plant while friends clap. On the left, two helping hands pass a cup to a smaller hand, labeled 'a remembered act of care,' with the line 'helping someone else helps everyone — even me.'"
     kind: image
     source: original
 duration_minutes: 60

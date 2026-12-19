@@ -55,7 +55,7 @@ context_variants:
     note: Listen to someone make a real case outside — where to plant, which path to take — and name the claim, one detail, and one example aloud
 assets:
   - path: assets/images/L.06.004.01-hear-the-main-argument.svg
-    alt: A tree diagram of one spoken argument. The trunk is labeled "main claim — we should build a shaded rest stop by the field." Three branches are labeled "supporting detail" (people work there all day; there is no shade; a rest stop helps everyone), and scattered leaves are labeled "example" (the old woman who carries water, the children who play at noon, the market seller who naps on his cart). Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A tree diagram of one spoken argument. The trunk is labeled \"main claim — we should build a shaded rest stop by the field.\" Three branches are labeled \"supporting detail\" (people work there all day; there is no shade; a rest stop helps everyone)…"
     kind: image
     source: original
 duration_minutes: 50

@@ -57,7 +57,7 @@ context_variants:
     note: Draw the route on the ground and walk it, stopping at each place to say how paper changed; no paper needed
 assets:
   - path: assets/images/L.06.009.06-paper-spread.svg
-    alt: "A map-style diagram of paper's journey with a dotted path and six numbered stops: China (paper invented, about 105 CE), Korea and Japan, Central Asia, Baghdad (paper mills), North Africa, and Europe (paper by the 1100s). Small labels note how paper changed as it moved. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A map-style diagram of paper's journey with a dotted path and six numbered stops: China (paper invented, about 105 CE), Korea and Japan, Central Asia, Baghdad (paper mills), North Africa, and Europe (paper by the 1100s). Small labels note how paper changed as it moved."
     kind: image
     source: original
 duration_minutes: 50

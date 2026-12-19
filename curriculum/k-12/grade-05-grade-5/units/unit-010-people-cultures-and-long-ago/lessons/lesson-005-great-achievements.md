@@ -56,7 +56,7 @@ context_variants:
     note: Choose one building achievement and sketch it in the sand or with sticks, then say what it shows about the people; no paper needed
 assets:
   - path: assets/images/L.05.010.05-great-achievements.svg
-    alt: "A gallery of four achievements in a row, each labeled. The first, 'Great Zimbabwe — a stone city,' shows tall curving stone walls. The second, 'Timbuktu — a library of learning,' shows an open book and a row of shelves. The third, 'Benin — brass art,' shows a rectangular brass plaque with a carved figure. The fourth, 'Maya — star records,' shows a person sighting a star beside a stack of counting marks. A caption reads 'Great achievements, made by many peoples.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A gallery of four achievements in a row, each labeled. The first, 'Great Zimbabwe — a stone city,' shows tall curving stone walls. The second, 'Timbuktu — a library of learning,' shows an open book and a row of shelves. The third, 'Benin — brass art,' shows a rectangular brass plaque with a carved figure."
     kind: image
     source: original
 duration_minutes: 50

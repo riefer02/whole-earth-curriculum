@@ -56,7 +56,7 @@ context_variants:
     note: Use found objects outdoors (two kinds of leaves or seeds) to build and double fair shares on the ground
 assets:
   - path: assets/images/L.06.005.01-ratios-fair-shares.svg
-    alt: 'A ratio diagram for 2 oranges to 3 apples. The top row shows two orange circles and three apple circles with the label "2 : 3". The middle row shows the same share doubled: four oranges and six apples, labeled "4 : 6". A ratio table on the right lists oranges 2, 4, 6 and apples 3, 6, 9. A caption reads "a ratio stays fair when you multiply both parts by the same number." Labels, counts, and shapes, not color alone, carry the meaning so it prints clearly in grayscale.'
+    alt: "A ratio diagram for 2 oranges to 3 apples. The top row shows two orange circles and three apple circles with the label \"2 : 3\". The middle row shows the same share doubled: four oranges and six apples, labeled \"4 : 6\". A ratio table on the right lists oranges 2, 4, 6 and apples 3, 6, 9."
     kind: image
     source: original
 duration_minutes: 50

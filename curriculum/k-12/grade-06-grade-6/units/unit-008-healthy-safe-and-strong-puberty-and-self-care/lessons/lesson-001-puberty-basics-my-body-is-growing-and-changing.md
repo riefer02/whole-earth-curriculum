@@ -59,7 +59,7 @@ context_variants:
     note: Draw the body outline on the ground, mark each change with a stone or a chalk word, and discuss aloud; questions are spoken or drawn rather than written
 assets:
   - path: assets/images/L.06.008.01-puberty-basics.svg
-    alt: A diagram titled "the basic changes of puberty." A simple standing body figure is surrounded by labeled arrows for the growth spurt, body hair, oilier skin, and a deepening voice, with two smaller boxes below for the reproductive changes — menstruation for bodies with a uterus, and erections with wet dreams for bodies with testes. A caption reads "These changes happen gradually, over several years — not all at once." Labels and arrows, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A diagram titled \"the basic changes of puberty.\" A simple standing body figure is surrounded by labeled arrows for the growth spurt, body hair, oilier skin, and a deepening voice, with two smaller boxes below for the reproductive changes — menstruation for bodies with a uterus…"
     kind: image
     source: original
 duration_minutes: 45

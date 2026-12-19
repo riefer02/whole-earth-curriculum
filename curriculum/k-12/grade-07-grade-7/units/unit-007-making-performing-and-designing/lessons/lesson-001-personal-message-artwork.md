@@ -55,7 +55,7 @@ context_variants:
     note: Gather found objects — a leaf, a stone, a seed — and arrange one that could stand for the learner's message, then say the message aloud; no paper needed
 assets:
   - path: assets/images/L.07.007.01-message-map.svg
-    alt: "A two-step planning diagram titled 'Message Map.' A left box labeled '1. My message' holds the sentence 'I care for living things.' An arrow points to a right box labeled '2. How I will show it,' listing symbol (two hands holding a seedling), color (greens and browns), and composition (centered, held up high). Below, a small sketch shows two hands cupping a seedling. Labels and shapes carry the meaning so it prints in grayscale."
+    alt: "A two-step planning diagram titled 'Message Map.' A left box labeled '1. My message' holds the sentence 'I care for living things.' An arrow points to a right box labeled '2. How I will show it,' listing symbol (two hands holding a seedling), color (greens and browns), and composition (centered, held up high)."
     kind: image
     source: original
 duration_minutes: 50

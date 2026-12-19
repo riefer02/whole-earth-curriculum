@@ -55,7 +55,7 @@ context_variants:
     note: Act out signals in a circle and match them to feelings and responses aloud; use body and voice, no paper
 assets:
   - path: assets/images/L.05.003.02-body-signals.svg
-    alt: Four signal cards in a grid. Card one shows a stomach with butterflies labeled "butterflies" and "excited or nervous." Card two shows heavy, drooping eyes labeled "tiredness" and "rest." Card three shows a warm glowing chest labeled "warm chest" and "happy or safe." Card four shows quick breath lines labeled "quick breath" and "excited." Each card pairs a signal with a feeling and a helpful response. Labels, not color alone, carry the meaning.
+    alt: "Four signal cards in a grid. Card one shows a stomach with butterflies labeled \"butterflies\" and \"excited or nervous.\" Card two shows heavy, drooping eyes labeled \"tiredness\" and \"rest.\" Card three shows a warm glowing chest labeled \"warm chest\" and \"happy or safe.\""
     kind: image
     source: original
 duration_minutes: 45

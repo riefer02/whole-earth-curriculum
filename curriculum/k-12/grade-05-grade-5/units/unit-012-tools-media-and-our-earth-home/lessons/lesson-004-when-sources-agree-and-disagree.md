@@ -57,7 +57,7 @@ context_variants:
     note: Use two remembered or spoken sources on something observable nearby and sort them into overlap and gap aloud; no paper needed
 assets:
   - path: assets/images/L.05.012.04-sources-agree-disagree.svg
-    alt: "A diagram about comparing two sources. Two boxes sit side by side: 'SOURCE A: oceans cover about 71 percent of Earth' and 'SOURCE B: oceans cover about 70 percent of Earth.' A band below reads 'where they AGREE — about seven-tenths of Earth is ocean,' and another reads 'where they DISAGREE — the exact number (71 or 70).' A verdict box reads 'likely TRUE — oceans cover roughly seven-tenths; the exact number is still open.' A note reads 'disagreement is information — note it, do not hide it.' Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A diagram about comparing two sources. Two boxes sit side by side: 'SOURCE A: oceans cover about 71 percent of Earth' and 'SOURCE B: oceans cover about 70 percent of Earth.' A band below reads 'where they AGREE — about seven-tenths of Earth is ocean,' and another reads…"
     kind: image
     source: original
 duration_minutes: 50

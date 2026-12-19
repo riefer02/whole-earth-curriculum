@@ -61,7 +61,7 @@ context_variants:
     note: Use a puddle drying in the sun as evidence — the water "disappears" as particles spread into the air; model it with stones
 assets:
   - path: assets/images/L.05.007.05-matter-particles-states.svg
-    alt: "A particle-model diagram in three panels. The left panel, labeled solid, shows many small circles packed in neat close rows inside a fixed square shape. The middle panel, labeled liquid, shows circles close together but jumbled, taking the bottom shape of their container. The right panel, labeled gas, shows a few circles far apart and spread out to fill the whole space. Arrows labeled 'add heat' point from solid to liquid to gas, and arrows labeled 'cool' point back from gas to liquid to solid. Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale."
+    alt: "A particle-model diagram in three panels. The left panel, labeled solid, shows many small circles packed in neat close rows inside a fixed square shape. The middle panel, labeled liquid, shows circles close together but jumbled, taking the bottom shape of their container."
     kind: image
     source: original
 duration_minutes: 55

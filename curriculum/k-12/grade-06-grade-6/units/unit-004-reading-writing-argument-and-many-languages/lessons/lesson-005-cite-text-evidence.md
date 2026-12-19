@@ -55,7 +55,7 @@ context_variants:
     note: Read a short text aloud outside; for each interpretation, point to the text (held in hand or recalled) and say the exact words that support it
 assets:
   - path: assets/images/L.06.004.05-cite-text-evidence.svg
-    alt: A short passage in a box with one sentence highlighted — "each night the water crept a little higher up the bank." An arrow leads to a speech bubble that reads "I think Amara is worried about a flood, because the text says 'each night the water crept a little higher.'" A second bubble reads "I think she is preparing, because the text says 'the village must move the rice sacks to higher ground.'" Labels and shapes, not color alone, carry the meaning so it prints clearly in grayscale.
+    alt: "A short passage in a box with one sentence highlighted — \"each night the water crept a little higher up the bank.\" An arrow leads to a speech bubble that reads \"I think Amara is worried about a flood, because the text says 'each night the water crept a little higher.'\"."
     kind: image
     source: original
 duration_minutes: 50

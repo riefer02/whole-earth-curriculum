@@ -55,7 +55,7 @@ context_variants:
     note: Draw a body outline on the ground and step to the spot where a named stress shows up, saying the feeling aloud
 assets:
   - path: assets/images/L.06.002.01-stress-tension-in-body.svg
-    alt: A diagram showing a thought bubble reading "so much to do, and a test tomorrow" beside a face, with an arrow pointing to a simple body outline whose shoulders, jaw, and stomach are shaded and labeled "tight shoulders," "clenched jaw," and "tight stomach." A caption reads "Stress in the mind can show up as tension in the body." Labels and arrows, not color alone, carry the meaning.
+    alt: "A diagram showing a thought bubble reading \"so much to do, and a test tomorrow\" beside a face, with an arrow pointing to a simple body outline whose shoulders, jaw, and stomach are shaded and labeled \"tight shoulders,\" \"clenched jaw,\" and \"tight stomach.\""
     kind: image
     source: original
 duration_minutes: 45

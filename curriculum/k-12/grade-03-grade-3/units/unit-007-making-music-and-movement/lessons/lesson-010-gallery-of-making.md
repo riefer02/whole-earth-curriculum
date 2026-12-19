@@ -65,12 +65,7 @@ context_variants:
     note: Lay the unit's work — patterns, rhythm, movement, and builds — out on the ground and walk the gallery under the open sky
 assets:
   - path: assets/images/L.03.007.10-gallery-of-making.svg
-    alt: >-
-      Four panels laid out like a gallery show four ways to make: a repeating pattern
-      (a row of triangles and circles), a rhythm of long and short sounds (rectangles
-      and dots), a movement with levels and shapes (figures high and low), and a design
-      loop (imagine, plan, make, improve), joined by the words "pattern + rhythm +
-      movement + design = making." Prints clearly in grayscale.
+    alt: "Four panels laid out like a gallery show four ways to make: a repeating pattern (a row of triangles and circles), a rhythm of long and short sounds (rectangles and dots), a movement with levels and shapes (figures high and low), and a design loop (imagine, plan, make, improve)…"
     kind: image
     source: original
 duration_minutes: 60

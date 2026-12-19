@@ -55,7 +55,7 @@ context_variants:
     note: Learners who finish early coach peers by asking "what need is this? how do people meet it here?" rather than telling
 assets:
   - path: assets/images/L.02.009.05-needs-from-environment.svg
-    alt: "Four labeled cards show what people need from their environment. Card one is a water drop (water). Card two is a bowl of food with a leaf (food). Card three is a small house (shelter). Card four is a pile of sticks and stone (materials). Around them, small arrows point from the environment to the needs. The labels and shapes, not color, carry the meaning so it prints in grayscale."
+    alt: "Four labeled cards show what people need from their environment. Card one is a water drop (water). Card two is a bowl of food with a leaf (food). Card three is a small house (shelter). Card four is a pile of sticks and stone (materials). Around them, small arrows point from the environment to the needs."
     kind: image
     source: original
 duration_minutes: 45

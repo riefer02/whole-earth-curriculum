@@ -56,7 +56,7 @@ context_variants:
     note: Compare bird calls (pitch), near/far thunder (loudness), and a rainbow or sky colors (wavelength) outdoors
 assets:
   - path: assets/images/L.07.006.10-wave-properties.svg
-    alt: 'Three panels titled "Wave Properties → What We Observe." Pitch: a fast (high-frequency) wave labeled "high pitch" beside a slow wave labeled "low pitch." Loudness: a tall wave labeled "loud" beside a short wave labeled "quiet." Color: a spectrum bar labeled "long wavelength → short wavelength" with "red…orange…blue." A caption reads "pitch = frequency, loudness = amplitude, color = wavelength."'
+    alt: "Three panels titled \"Wave Properties → What We Observe.\" Pitch: a fast (high-frequency) wave labeled \"high pitch\" beside a slow wave labeled \"low pitch.\" Loudness: a tall wave labeled \"loud\" beside a short wave labeled \"quiet.\" Color: a spectrum bar labeled \"long wavelength → short wavelength\" with \"red…orange…blue.\""
     kind: image
     source: original
 duration_minutes: 50

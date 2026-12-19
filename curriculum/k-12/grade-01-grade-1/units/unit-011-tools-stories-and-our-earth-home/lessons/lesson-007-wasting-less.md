@@ -53,7 +53,7 @@ context_variants:
     note: Older learners demonstrate the waste-less actions and coach younger ones in saying the "why" for each
 assets:
   - path: assets/images/L.01.011.07-wasting-less.svg
-    alt: "Four cards show four real ways to waste less: turn off the tap (saves water), reuse a bag or basket (use it again and again), use both sides of paper (save trees), and take only what you need (use just enough). Word labels carry the meaning so it prints in grayscale, teaching that wasting less is using just enough — care and agency, not guilt."
+    alt: "Four cards show four real ways to waste less: turn off the tap (saves water), reuse a bag or basket (use it again and again), use both sides of paper (save trees), and take only what you need (use just enough)."
     kind: image
     source: original
 duration_minutes: 45
