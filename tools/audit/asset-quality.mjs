@@ -294,6 +294,22 @@ function saturationOf(hex) {
 
 const isHex = (s) => typeof s === 'string' && /^#[0-9a-fA-F]{3,6}$/.test(s.trim());
 
+function blendHex(bg, fg, alpha) {
+  const b = hexToRgb(bg);
+  const f = hexToRgb(fg);
+  const mixed = b.map((v, i) => v * (1 - alpha) + f[i] * alpha);
+  return (
+    '#' +
+    mixed
+      .map((v) =>
+        Math.round(Math.max(0, Math.min(1, v)) * 255)
+          .toString(16)
+          .padStart(2, '0'),
+      )
+      .join('')
+  );
+}
+
 function styleHasExternal(attrs) {
   const style = attr(attrs, 'style');
   if (!style) return false;
@@ -309,10 +325,33 @@ function measureSvg(src) {
   const fills = new Set();
   const strokes = new Set();
   const tagCounts = {};
+  // Painted backgrounds (rect/circle/ellipse) in document order. Composited so
+  // a 0.2-opacity tint is judged as the light card it actually is, not as a
+  // saturated fill.
+  const backgrounds = [];
+  const findBackground = (px, py) => {
+    let bg = PAPER;
+    for (const b of backgrounds) {
+      if (px >= b.x && px <= b.x + b.w && py >= b.y && py <= b.y + b.h) {
+        if (b.alpha >= 0.999) bg = b.fill;
+        else if (b.alpha > 0) bg = blendHex(bg, b.fill, b.alpha);
+      }
+    }
+    return bg;
+  };
   let external = false;
 
   const stack = [
-    { dx: 0, dy: 0, skewed: false, size: 16, anchor: 'start', fill: '#222222', bold: false },
+    {
+      dx: 0,
+      dy: 0,
+      skewed: false,
+      size: 16,
+      anchor: 'start',
+      fill: '#222222',
+      bold: false,
+      opacity: 1,
+    },
   ];
 
   TAG_RE.lastIndex = 0;
@@ -344,6 +383,12 @@ function measureSvg(src) {
     const size = numAttr(attrs, 'font-size');
     const weight = attr(attrs, 'font-weight');
     const fill = attr(attrs, 'fill');
+    const opacityAttr = Number.parseFloat(attr(attrs, 'opacity') ?? '1');
+    const fillOpacityAttr = Number.parseFloat(attr(attrs, 'fill-opacity') ?? '1');
+    const opacity =
+      parent.opacity *
+      (Number.isFinite(opacityAttr) ? opacityAttr : 1) *
+      (Number.isFinite(fillOpacityAttr) ? fillOpacityAttr : 1);
     const frame = {
       dx: parent.dx + t.dx,
       dy: parent.dy + t.dy,
@@ -352,6 +397,7 @@ function measureSvg(src) {
       anchor: attr(attrs, 'text-anchor') || parent.anchor,
       fill: fill || parent.fill,
       bold: weight ? weight === 'bold' || Number.parseInt(weight, 10) >= 700 : parent.bold,
+      opacity,
     };
 
     const id = attr(attrs, 'id');
@@ -365,6 +411,40 @@ function measureSvg(src) {
       for (const c of style.match(/#[0-9a-fA-F]{3,6}\b/g) || []) {
         if (style.includes(`fill:${c}`) || style.includes(`fill: ${c}`)) fills.add(c.toLowerCase());
         if (style.includes(`stroke:${c}`) || style.includes(`stroke: ${c}`)) strokes.add(c.toLowerCase());
+      }
+    }
+
+    if (isHex(frame.fill) && !frame.skewed && frame.opacity > 0) {
+      const bg = { fill: frame.fill.toLowerCase(), alpha: Math.min(1, frame.opacity) };
+      if (name === 'rect') {
+        const x = numAttr(attrs, 'x') ?? 0;
+        const y = numAttr(attrs, 'y') ?? 0;
+        const w = numAttr(attrs, 'width');
+        const h = numAttr(attrs, 'height');
+        if (w !== null && h !== null) {
+          backgrounds.push({ x: x + frame.dx, y: y + frame.dy, w, h, ...bg });
+        }
+      } else if (name === 'circle') {
+        const cx = numAttr(attrs, 'cx') ?? 0;
+        const cy = numAttr(attrs, 'cy') ?? 0;
+        const r = numAttr(attrs, 'r');
+        if (r !== null) {
+          backgrounds.push({ x: cx + frame.dx - r, y: cy + frame.dy - r, w: 2 * r, h: 2 * r, ...bg });
+        }
+      } else if (name === 'ellipse') {
+        const cx = numAttr(attrs, 'cx') ?? 0;
+        const cy = numAttr(attrs, 'cy') ?? 0;
+        const rx = numAttr(attrs, 'rx');
+        const ry = numAttr(attrs, 'ry');
+        if (rx !== null && ry !== null) {
+          backgrounds.push({
+            x: cx + frame.dx - rx,
+            y: cy + frame.dy - ry,
+            w: 2 * rx,
+            h: 2 * ry,
+            ...bg,
+          });
+        }
       }
     }
 
@@ -387,6 +467,7 @@ function measureSvg(src) {
             fill: frame.fill,
             bold: frame.bold,
             skewed: frame.skewed,
+            background: findBackground(x + frame.dx, y + frame.dy - frame.size * 0.25),
           });
         }
         TAG_RE.lastIndex = close + '</text>'.length;
@@ -589,8 +670,8 @@ function analyzeStatic(file, src, lessonInfo, history) {
     add('text-overlap', `${collisions.length} likely label collision(s): ${collisions[0]}`);
   }
 
-  // Contrast of text on the paper / white base. Text sitting on its own dark
-  // card is not knowable from the markup alone, so white/paper fills are skipped.
+  // Contrast of text against the paper / white base, or the painted shape behind
+  // it when one is found. Text on its own dark card is judged against that card.
   const lowContrast = [];
   for (const t of runs) {
     if (!isHex(t.fill)) continue;
@@ -598,12 +679,13 @@ function analyzeStatic(file, src, lessonInfo, history) {
     if (fill === WHITE || fill === PAPER) continue;
     const large = t.effective >= 24 || (t.bold && t.effective >= 18.66);
     const need = large ? 3 : 4.5;
-    const cPaper = contrast(fill, PAPER);
-    const cWhite = contrast(fill, WHITE);
-    if (cPaper < need && cWhite < need) {
+    const backgrounds = t.background ? [t.background] : [PAPER, WHITE];
+    const ratios = backgrounds.map((base) => contrast(fill, base));
+    if (ratios.every((ratio) => ratio < need)) {
       lowContrast.push({
         fill,
-        ratio: cPaper,
+        ratio: Math.min(...ratios),
+        background: backgrounds.length === 1 ? backgrounds[0] : 'paper/white',
         text: t.content.slice(0, 24),
         size: t.effective,
       });
@@ -614,7 +696,7 @@ function analyzeStatic(file, src, lessonInfo, history) {
     const fills = [...new Set(lowContrast.map((x) => x.fill))].slice(0, 5);
     add(
       'low-contrast-text',
-      `${lowContrast.length} run(s) below contrast floor on paper/white; ${worst.fill} at ${worst.ratio.toFixed(2)}:1 ("${worst.text}"); fills ${fills.join(' ')}`,
+      `${lowContrast.length} run(s) below contrast floor; ${worst.fill} at ${worst.ratio.toFixed(2)}:1 on ${worst.background} ("${worst.text}"); fills ${fills.join(' ')}`,
     );
   }
 
